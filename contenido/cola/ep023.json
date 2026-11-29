@@ -1484,6 +1484,910 @@
    "tp": "¿Qué músico alemán compuso la «Novena Sinfonía» siendo sordo? ¿Mozart, Bach, Chopin o Ludwig van Beethoven?",
    "tr": "¡Beethoven!",
    "td": "Esa sinfonía incluye el famoso «Himno a la alegría»."
+  },
+  {
+   "n": 81,
+   "tema": "geografía",
+   "p": "¿Qué continente es un enorme desierto cubierto de hielo?",
+   "o": [
+    "Asia",
+    "África",
+    "Oceanía",
+    "Antártida"
+   ],
+   "c": 3,
+   "d": "En la Antártida casi no llueve ni nieva, por eso es el desierto más grande del mundo.",
+   "tp": "¿Qué continente es un enorme desierto cubierto de hielo? ¿Asia, África, Oceanía o Antártida?",
+   "tr": "¡La Antártida!",
+   "td": "En la Antártida casi no llueve ni nieva, por eso es el desierto más grande del mundo."
+  },
+  {
+   "n": 82,
+   "tema": "animales",
+   "p": "¿Qué animal blanco y negro, que come bambú, es el símbolo de la organización WWF?",
+   "o": [
+    "Oso polar",
+    "Oso panda",
+    "Koala",
+    "Cebra"
+   ],
+   "c": 1,
+   "d": "Un panda gigante puede comer más de diez kilos de bambú al día.",
+   "tp": "¿Qué animal blanco y negro, que come bambú, es el símbolo de la organización WWF? ¿Oso polar, Oso panda, Koala o Cebra?",
+   "tr": "¡El oso panda!",
+   "td": "Un panda gigante puede comer más de diez kilos de bambú al día.",
+   "o_fotos": [
+    {
+     "q": "polar bear",
+     "src": "px"
+    },
+    {
+     "q": "giant panda",
+     "src": "px"
+    },
+    {
+     "q": "koala",
+     "src": "px"
+    },
+    {
+     "q": "zebra",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 83,
+   "tema": "animales",
+   "p": "¿Cómo se llama la cría del caballo?",
+   "o": [
+    "Cordero",
+    "Ternero",
+    "Potrillo",
+    "Cabrito"
+   ],
+   "c": 2,
+   "d": "Un potrillo puede ponerse de pie y caminar a las pocas horas de nacer.",
+   "tp": "¿Cómo se llama la cría del caballo? ¿Cordero, Ternero, Potrillo o Cabrito?",
+   "tr": "¡El potrillo!",
+   "td": "Un potrillo puede ponerse de pie y caminar a las pocas horas de nacer.",
+   "o_fotos": [
+    {
+     "q": "lamb",
+     "src": "px"
+    },
+    {
+     "q": "calf",
+     "src": "px"
+    },
+    {
+     "q": "foal",
+     "src": "px"
+    },
+    {
+     "q": "baby goat",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 84,
+   "tema": "cuerpo",
+   "p": "¿Cuántos sentidos principales tenemos las personas?",
+   "o": [
+    "Cinco",
+    "Tres",
+    "Siete",
+    "Diez"
+   ],
+   "c": 0,
+   "d": "Son la vista, el oído, el olfato, el gusto y el tacto.",
+   "tp": "¿Cuántos sentidos principales tenemos las personas? ¿Cinco, Tres, Siete o Diez?",
+   "tr": "¡Cinco!",
+   "td": "Son la vista, el oído, el olfato, el gusto y el tacto."
+  },
+  {
+   "n": 85,
+   "tema": "música",
+   "p": "¿Qué instrumento de viento, de metal dorado, es la estrella del jazz?",
+   "o": [
+    "Arpa",
+    "Tambor",
+    "Saxofón",
+    "Violín"
+   ],
+   "c": 2,
+   "d": "El saxofón lo inventó el belga Adolphe Sax, y por eso lleva su nombre.",
+   "tp": "¿Qué instrumento de viento, de metal dorado, es la estrella del jazz? ¿Arpa, Tambor, Saxofón o Violín?",
+   "tr": "¡El saxofón!",
+   "td": "El saxofón lo inventó el belga Adolphe Sax, y por eso lleva su nombre.",
+   "o_fotos": [
+    {
+     "q": "harp",
+     "src": "px"
+    },
+    {
+     "q": "drum",
+     "src": "px"
+    },
+    {
+     "q": "saxophone",
+     "src": "px"
+    },
+    {
+     "q": "violin",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 86,
+   "tema": "geografía",
+   "ronda": "misteriosa",
+   "p": "¿Qué monumento de París es este, de hierro, construido para la Exposición de 1889?",
+   "o": [
+    "Arco del Triunfo",
+    "Torre Eiffel",
+    "Notre Dame",
+    "El Louvre"
+   ],
+   "c": 1,
+   "img_q": "Eiffel Tower",
+   "img_modo": "pregunta",
+   "d": "La torre mide unos 330 metros y fue la estructura más alta del mundo durante 41 años.",
+   "tp": "¿Qué monumento de París es este, de hierro, construido para la Exposición de mil ochocientos ochenta y nueve? ¿Arco del Triunfo, Torre Eiffel, Notre Dame o El Louvre?",
+   "tr": "¡La Torre Eiffel!",
+   "td": "La torre mide unos trescientos treinta metros y fue la estructura más alta del mundo durante cuarenta y un años."
+  },
+  {
+   "n": 87,
+   "tema": "animales",
+   "ronda": "misteriosa",
+   "p": "¿Qué ave es esta, de plumas rosadas, que descansa parada sobre una pata?",
+   "o": [
+    "Flamenco",
+    "Pelícano",
+    "Cisne",
+    "Garza"
+   ],
+   "c": 0,
+   "img_q": "flamingo",
+   "img_modo": "pregunta",
+   "d": "Los flamencos son rosados por los pigmentos de los camarones y las algas que comen.",
+   "tp": "¿Qué ave es esta, de plumas rosadas, que descansa parada sobre una pata? ¿Flamenco, Pelícano, Cisne o Garza?",
+   "tr": "¡El flamenco!",
+   "td": "Los flamencos son rosados por los pigmentos de los camarones y las algas que comen."
+  },
+  {
+   "n": 88,
+   "tema": "perú",
+   "ronda": "misteriosa",
+   "p": "¿Qué fruta peruana es esta, de piel verde con escamas y pulpa cremosa y dulce?",
+   "o": [
+    "Piña",
+    "Chirimoya",
+    "Granada",
+    "Papaya"
+   ],
+   "c": 1,
+   "img_q": "cherimoya fruit",
+   "img_modo": "pregunta",
+   "d": "La chirimoya es originaria de los valles andinos de Perú y Ecuador.",
+   "tp": "¿Qué fruta peruana es esta, de piel verde con escamas y pulpa cremosa y dulce? ¿Piña, Chirimoya, Granada o Papaya?",
+   "tr": "¡La chirimoya!",
+   "td": "La chirimoya es originaria de los valles andinos de Perú y Ecuador."
+  },
+  {
+   "n": 89,
+   "tema": "historia",
+   "p": "¿Cómo se llamaba la capital del Imperio inca, en los Andes del Perú?",
+   "o": [
+    "Cusco",
+    "Lima",
+    "Arequipa",
+    "Trujillo"
+   ],
+   "c": 0,
+   "d": "Cusco significa «ombligo» en quechua, porque era el centro del imperio.",
+   "tp": "¿Cómo se llamaba la capital del Imperio inca, en los Andes del Perú? ¿Cusco, Lima, Arequipa o Trujillo?",
+   "tr": "¡El Cusco!",
+   "td": "Cusco significa «ombligo» en quechua, porque era el centro del imperio."
+  },
+  {
+   "n": 90,
+   "tema": "ciencia",
+   "p": "¿Cómo se llama el paso del agua de líquida a sólida, cuando se hace hielo?",
+   "o": [
+    "Evaporación",
+    "Fusión",
+    "Condensación",
+    "Congelación"
+   ],
+   "c": 3,
+   "d": "El agua se congela a cero grados centígrados.",
+   "tp": "¿Cómo se llama el paso del agua de líquida a sólida, cuando se hace hielo? ¿Evaporación, Fusión, Condensación o Congelación?",
+   "tr": "¡La congelación!",
+   "td": "El agua se congela a cero grados centígrados."
+  },
+  {
+   "n": 91,
+   "tema": "ciencia",
+   "p": "¿Qué se forma cuando el agua de un charco se calienta y sube al aire?",
+   "o": [
+    "Hielo",
+    "Vapor",
+    "Nieve",
+    "Granizo"
+   ],
+   "c": 1,
+   "d": "El vapor de agua es invisible; lo que vemos en una olla son gotitas que se enfrían.",
+   "tp": "¿Qué se forma cuando el agua de un charco se calienta y sube al aire? ¿Hielo, Vapor, Nieve o Granizo?",
+   "tr": "¡Vapor!",
+   "td": "El vapor de agua es invisible; lo que vemos en una olla son gotitas que se enfrían."
+  },
+  {
+   "n": 92,
+   "tema": "matemáticas",
+   "p": "¿Qué número representa la letra X en los números romanos?",
+   "o": [
+    "Cinco",
+    "Cincuenta",
+    "Diez",
+    "Cien"
+   ],
+   "c": 2,
+   "d": "Los números romanos se siguen usando en relojes, libros y nombres de reyes.",
+   "tp": "¿Qué número representa la letra X en los números romanos? ¿Cinco, Cincuenta, Diez o Cien?",
+   "tr": "¡Diez!",
+   "td": "Los números romanos se siguen usando en relojes, libros y nombres de reyes."
+  },
+  {
+   "n": 93,
+   "tema": "geografía",
+   "p": "¿Qué país sudamericano tiene como capital a Caracas?",
+   "o": [
+    "Venezuela",
+    "Colombia",
+    "Ecuador",
+    "Bolivia"
+   ],
+   "c": 0,
+   "d": "Venezuela tiene el Salto Ángel, la cascada más alta del mundo.",
+   "tp": "¿Qué país sudamericano tiene como capital a Caracas? ¿Venezuela, Colombia, Ecuador o Bolivia?",
+   "tr": "¡Venezuela!",
+   "td": "Venezuela tiene el Salto Ángel, la cascada más alta del mundo.",
+   "o_fotos": [
+    {
+     "flag": "ve"
+    },
+    {
+     "flag": "co"
+    },
+    {
+     "flag": "ec"
+    },
+    {
+     "flag": "bo"
+    }
+   ]
+  },
+  {
+   "n": 94,
+   "tema": "animales",
+   "p": "¿Qué ave de los Andes vuela con alas abiertas de más de tres metros?",
+   "o": [
+    "Colibrí",
+    "Búho",
+    "Cóndor",
+    "Halcón"
+   ],
+   "c": 2,
+   "d": "El cóndor andino es una de las aves voladoras más grandes del mundo.",
+   "tp": "¿Qué ave de los Andes vuela con alas abiertas de más de tres metros? ¿Colibrí, Búho, Cóndor o Halcón?",
+   "tr": "¡El cóndor!",
+   "td": "El cóndor andino es una de las aves voladoras más grandes del mundo.",
+   "o_fotos": [
+    {
+     "q": "hummingbird",
+     "src": "px"
+    },
+    {
+     "q": "owl",
+     "src": "px"
+    },
+    {
+     "q": "andean condor",
+     "src": "px"
+    },
+    {
+     "q": "falcon",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 95,
+   "tema": "idiomas",
+   "p": "¿Qué idioma se habla en Japón?",
+   "o": [
+    "Japonés",
+    "Chino",
+    "Coreano",
+    "Tailandés"
+   ],
+   "c": 0,
+   "d": "El japonés se escribe con tres tipos de signos: hiragana, katakana y kanji.",
+   "tp": "¿Qué idioma se habla en Japón? ¿Japonés, Chino, Coreano o Tailandés?",
+   "tr": "¡Japonés!",
+   "td": "El japonés se escribe con tres tipos de signos: hiragana, katakana y kanji."
+  },
+  {
+   "n": 96,
+   "tema": "ciencia",
+   "ronda": "relampago",
+   "p": "¿Qué mes tiene solo veintiocho días normalmente?",
+   "o": [
+    "Enero",
+    "Febrero",
+    "Marzo",
+    "Abril"
+   ],
+   "c": 1,
+   "d": "Cada cuatro años tiene veintinueve días.",
+   "tp": "¿Qué mes tiene solo veintiocho días normalmente? ¿Enero, Febrero, Marzo o Abril?",
+   "tr": "¡Febrero!",
+   "td": "Cada cuatro años tiene veintinueve días."
+  },
+  {
+   "n": 97,
+   "tema": "ciencia",
+   "ronda": "relampago",
+   "p": "¿Qué color del semáforo es para parar?",
+   "o": [
+    "Verde",
+    "Azul",
+    "Negro",
+    "Rojo"
+   ],
+   "c": 3,
+   "d": "El rojo se ve desde lejos, por eso se usa para detenerse.",
+   "tp": "¿Qué color del semáforo es para parar? ¿Verde, Azul, Negro o Rojo?",
+   "tr": "¡Rojo!",
+   "td": "El rojo se ve desde lejos, por eso se usa para detenerse."
+  },
+  {
+   "n": 98,
+   "tema": "música",
+   "ronda": "relampago",
+   "p": "¿Cuántas personas forman un dúo?",
+   "o": [
+    "Tres",
+    "Cuatro",
+    "Una",
+    "Dos"
+   ],
+   "c": 3,
+   "d": "Un trío son tres, un cuarteto son cuatro.",
+   "tp": "¿Cuántas personas forman un dúo? ¿Tres, Cuatro, Una o Dos?",
+   "tr": "¡Dos!",
+   "td": "Un trío son tres, un cuarteto son cuatro."
+  },
+  {
+   "n": 99,
+   "tema": "animales",
+   "ronda": "relampago",
+   "p": "¿Qué animal dice «quiquiriquí»?",
+   "o": [
+    "Pato",
+    "Vaca",
+    "Gallo",
+    "Perro"
+   ],
+   "c": 2,
+   "d": "El gallo suele cantar al amanecer.",
+   "tp": "¿Qué animal dice «quiquiriquí»? ¿Pato, Vaca, Gallo o Perro?",
+   "tr": "¡El gallo!",
+   "td": "El gallo suele cantar al amanecer."
+  },
+  {
+   "n": 100,
+   "tema": "ciencia",
+   "ronda": "relampago",
+   "p": "¿Qué día sigue al lunes?",
+   "o": [
+    "Domingo",
+    "Miércoles",
+    "Viernes",
+    "Martes"
+   ],
+   "c": 3,
+   "d": "Los nombres de varios días vienen de los astros y dioses romanos.",
+   "tp": "¿Qué día sigue al lunes? ¿Domingo, Miércoles, Viernes o Martes?",
+   "tr": "¡Martes!",
+   "td": "Los nombres de varios días vienen de los astros y dioses romanos."
+  },
+  {
+   "n": 101,
+   "tema": "geografía",
+   "p": "¿Qué país europeo tiene un trébol como símbolo y es famoso por sus campos verdes?",
+   "o": [
+    "Italia",
+    "Irlanda",
+    "Portugal",
+    "Grecia"
+   ],
+   "c": 1,
+   "d": "Irlanda es llamada «la isla esmeralda» por su verde paisaje.",
+   "tp": "¿Qué país europeo tiene un trébol como símbolo y es famoso por sus campos verdes? ¿Italia, Irlanda, Portugal o Grecia?",
+   "tr": "¡Irlanda!",
+   "td": "Irlanda es llamada «la isla esmeralda» por su verde paisaje.",
+   "o_fotos": [
+    {
+     "flag": "it"
+    },
+    {
+     "flag": "ie"
+    },
+    {
+     "flag": "pt"
+    },
+    {
+     "flag": "gr"
+    }
+   ]
+  },
+  {
+   "n": 102,
+   "tema": "historia",
+   "p": "¿Qué cultura antigua del Perú dibujó las enormes líneas del desierto de Nasca?",
+   "o": [
+    "Inca",
+    "Maya",
+    "Nasca",
+    "Azteca"
+   ],
+   "c": 2,
+   "d": "Las figuras de Nasca, como el colibrí y el mono, solo se ven completas desde el aire.",
+   "tp": "¿Qué cultura antigua del Perú dibujó las enormes líneas del desierto de Nasca? ¿Inca, Maya, Nasca o Azteca?",
+   "tr": "¡Los nasca!",
+   "td": "Las figuras de Nasca, como el colibrí y el mono, solo se ven completas desde el aire."
+  },
+  {
+   "n": 103,
+   "tema": "idiomas",
+   "p": "¿Qué letra del abecedario español no suena cuando hablamos?",
+   "o": [
+    "La hache",
+    "La eme",
+    "La ele",
+    "La ese"
+   ],
+   "c": 0,
+   "d": "La hache muda viene del latín y hoy solo se escribe.",
+   "tp": "¿Qué letra del abecedario español no suena cuando hablamos? ¿La hache, La eme, La ele o La ese?",
+   "tr": "¡La hache!",
+   "td": "La hache muda viene del latín y hoy solo se escribe."
+  },
+  {
+   "n": 104,
+   "tema": "inventos",
+   "p": "¿Qué inventó Johannes Gutenberg en el siglo quince, para copiar libros más rápido?",
+   "o": [
+    "La imprenta",
+    "La radio",
+    "El teléfono",
+    "La bicicleta"
+   ],
+   "c": 0,
+   "d": "Gracias a la imprenta, los libros dejaron de copiarse a mano.",
+   "tp": "¿Qué inventó Johannes Gutenberg en el siglo quince, para copiar libros más rápido? ¿La imprenta, La radio, El teléfono o La bicicleta?",
+   "tr": "¡La imprenta!",
+   "td": "Gracias a la imprenta, los libros dejaron de copiarse a mano."
+  },
+  {
+   "n": 105,
+   "tema": "animales",
+   "p": "¿Qué animal africano tiene una trompa larga y grandes orejas?",
+   "o": [
+    "Hipopótamo",
+    "Rinoceronte",
+    "Elefante",
+    "Jirafa"
+   ],
+   "c": 2,
+   "d": "Usa la trompa para beber, oler, saludar y levantar objetos.",
+   "tp": "¿Qué animal africano tiene una trompa larga y grandes orejas? ¿Hipopótamo, Rinoceronte, Elefante o Jirafa?",
+   "tr": "¡El elefante!",
+   "td": "Usa la trompa para beber, oler, saludar y levantar objetos.",
+   "o_fotos": [
+    {
+     "q": "hippopotamus",
+     "src": "px"
+    },
+    {
+     "q": "rhinoceros",
+     "src": "px"
+    },
+    {
+     "q": "elephant",
+     "src": "px"
+    },
+    {
+     "q": "giraffe",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 106,
+   "tema": "geografía",
+   "p": "¿Qué río pasa por las capitales Viena y Budapest?",
+   "o": [
+    "Rin",
+    "Sena",
+    "Danubio",
+    "Támesis"
+   ],
+   "c": 2,
+   "d": "El Danubio cruza diez países, más que ningún otro río del mundo.",
+   "tp": "¿Qué río pasa por las capitales Viena y Budapest? ¿Rin, Sena, Danubio o Támesis?",
+   "tr": "¡El Danubio!",
+   "td": "El Danubio cruza diez países, más que ningún otro río del mundo."
+  },
+  {
+   "n": 107,
+   "tema": "animales",
+   "p": "¿Qué animal duerme gran parte del invierno en su cueva?",
+   "o": [
+    "Oso",
+    "Lobo",
+    "Zorro",
+    "Águila"
+   ],
+   "c": 0,
+   "d": "Antes del invierno, el oso come muchísimo para vivir de su grasa mientras duerme.",
+   "tp": "¿Qué animal duerme gran parte del invierno en su cueva? ¿Oso, Lobo, Zorro o Águila?",
+   "tr": "¡El oso!",
+   "td": "Antes del invierno, el oso come muchísimo para vivir de su grasa mientras duerme.",
+   "o_fotos": [
+    {
+     "q": "brown bear",
+     "src": "px"
+    },
+    {
+     "q": "wolf",
+     "src": "px"
+    },
+    {
+     "q": "fox",
+     "src": "px"
+    },
+    {
+     "q": "eagle",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 108,
+   "tema": "deportes",
+   "p": "¿De qué país es el tenista Rafael Nadal, campeón de Roland Garros?",
+   "o": [
+    "Argentina",
+    "España",
+    "Suiza",
+    "Serbia"
+   ],
+   "c": 1,
+   "d": "Nadal ganó el torneo de Roland Garros catorce veces.",
+   "tp": "¿De qué país es el tenista Rafael Nadal, campeón de Roland Garros? ¿Argentina, España, Suiza o Serbia?",
+   "tr": "¡España!",
+   "td": "Nadal ganó el torneo de Roland Garros catorce veces.",
+   "o_fotos": [
+    {
+     "flag": "ar"
+    },
+    {
+     "flag": "es"
+    },
+    {
+     "flag": "ch"
+    },
+    {
+     "flag": "rs"
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "tema": "música",
+   "p": "¿Qué instrumento de seis cuerdas se toca mucho en serenatas y fiestas?",
+   "o": [
+    "Arpa",
+    "Violín",
+    "Flauta",
+    "Guitarra"
+   ],
+   "c": 3,
+   "d": "La guitarra llegó a América con los españoles y hoy está en casi todos los ritmos latinos.",
+   "tp": "¿Qué instrumento de seis cuerdas se toca mucho en serenatas y fiestas? ¿Arpa, Violín, Flauta o Guitarra?",
+   "tr": "¡La guitarra!",
+   "td": "La guitarra llegó a América con los españoles y hoy está en casi todos los ritmos latinos.",
+   "o_fotos": [
+    {
+     "q": "harp",
+     "src": "px"
+    },
+    {
+     "q": "violin",
+     "src": "px"
+    },
+    {
+     "q": "flute",
+     "src": "px"
+    },
+    {
+     "q": "acoustic guitar",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 110,
+   "tema": "comida",
+   "p": "¿Qué grano americano se revienta en la sartén para hacer palomitas?",
+   "o": [
+    "Trigo",
+    "Maíz",
+    "Arroz",
+    "Avena"
+   ],
+   "c": 1,
+   "d": "Cada grano guarda un poquito de agua que, al calentarse, lo hace estallar.",
+   "tp": "¿Qué grano americano se revienta en la sartén para hacer palomitas? ¿Trigo, Maíz, Arroz o Avena?",
+   "tr": "¡El maíz!",
+   "td": "Cada grano guarda un poquito de agua que, al calentarse, lo hace estallar.",
+   "o_fotos": [
+    {
+     "q": "wheat",
+     "src": "px"
+    },
+    {
+     "q": "corn cob",
+     "src": "px"
+    },
+    {
+     "q": "rice grains",
+     "src": "px"
+    },
+    {
+     "q": "oats",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 111,
+   "tema": "perú",
+   "p": "¿Qué ave de colores vivos de la selva peruana puede imitar palabras?",
+   "o": [
+    "Colibrí",
+    "Guacamayo",
+    "Tucán",
+    "Pelícano"
+   ],
+   "c": 1,
+   "d": "Los guacamayos se juntan por cientos en las collpas, barrancos de arcilla de la Amazonía.",
+   "tp": "¿Qué ave de colores vivos de la selva peruana puede imitar palabras? ¿Colibrí, Guacamayo, Tucán o Pelícano?",
+   "tr": "¡El guacamayo!",
+   "td": "Los guacamayos se juntan por cientos en las collpas, barrancos de arcilla de la Amazonía.",
+   "o_fotos": [
+    {
+     "q": "hummingbird",
+     "src": "px"
+    },
+    {
+     "q": "macaw",
+     "src": "px"
+    },
+    {
+     "q": "toucan",
+     "src": "px"
+    },
+    {
+     "q": "pelican",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 112,
+   "tema": "historia",
+   "p": "¿Qué presidente de EE. UU. está en el billete de cinco dólares y en un monumento sentado?",
+   "o": [
+    "George Washington",
+    "Theodore Roosevelt",
+    "John Kennedy",
+    "Abraham Lincoln"
+   ],
+   "c": 3,
+   "d": "El monumento a Lincoln está en la ciudad de Washington y recibe millones de visitas.",
+   "tp": "¿Qué presidente de Estados Unidos está en el billete de cinco dólares y en un monumento sentado? ¿George Washington, Theodore Roosevelt, John Kennedy o Abraham Lincoln?",
+   "tr": "¡Abraham Lincoln!",
+   "td": "El monumento a Lincoln está en la ciudad de Washington y recibe millones de visitas."
+  },
+  {
+   "n": 113,
+   "tema": "geografía",
+   "p": "¿Cómo se llama el país más pequeño del mundo, dentro de la ciudad de Roma?",
+   "o": [
+    "San Marino",
+    "Mónaco",
+    "Ciudad del Vaticano",
+    "Malta"
+   ],
+   "c": 2,
+   "d": "Tiene menos de medio kilómetro cuadrado y casi ochocientos habitantes.",
+   "tp": "¿Cómo se llama el país más pequeño del mundo, dentro de la ciudad de Roma? ¿San Marino, Mónaco, Ciudad del Vaticano o Malta?",
+   "tr": "¡La Ciudad del Vaticano!",
+   "td": "Tiene menos de medio kilómetro cuadrado y casi ochocientos habitantes.",
+   "o_fotos": [
+    {
+     "flag": "sm"
+    },
+    {
+     "flag": "mc"
+    },
+    {
+     "flag": "va"
+    },
+    {
+     "flag": "mt"
+    }
+   ]
+  },
+  {
+   "n": 114,
+   "tema": "inventos",
+   "p": "¿Qué instrumento usan los exploradores para saber dónde está el norte?",
+   "o": [
+    "Reloj",
+    "Brújula",
+    "Termómetro",
+    "Balanza"
+   ],
+   "c": 1,
+   "d": "La aguja de la brújula apunta al norte porque es un pequeño imán.",
+   "tp": "¿Qué instrumento usan los exploradores para saber dónde está el norte? ¿Reloj, Brújula, Termómetro o Balanza?",
+   "tr": "¡La brújula!",
+   "td": "La aguja de la brújula apunta al norte porque es un pequeño imán.",
+   "o_fotos": [
+    {
+     "q": "wall clock",
+     "src": "px"
+    },
+    {
+     "q": "compass",
+     "src": "px"
+    },
+    {
+     "q": "thermometer",
+     "src": "px"
+    },
+    {
+     "q": "kitchen scale",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 115,
+   "tema": "idiomas",
+   "p": "¿Cómo se dice «buenos días» en francés?",
+   "o": [
+    "Ciao",
+    "Hello",
+    "Guten Tag",
+    "Bonjour"
+   ],
+   "c": 3,
+   "d": "Bonjour también se usa como saludo durante toda la tarde, hasta el atardecer.",
+   "tp": "¿Cómo se dice «buenos días» en francés? ¿Ciao, Hello, Guten Tag o Bonjour?",
+   "tr": "¡Bonjour!",
+   "td": "Bonjour también se usa como saludo durante toda la tarde, hasta el atardecer."
+  },
+  {
+   "n": 116,
+   "tema": "animales",
+   "p": "¿Qué mamífero vuela gracias a sus alas de piel?",
+   "o": [
+    "Ardilla",
+    "Murciélago",
+    "Colibrí",
+    "Mariposa"
+   ],
+   "c": 1,
+   "d": "Es el único mamífero que puede volar de verdad.",
+   "tp": "¿Qué mamífero vuela gracias a sus alas de piel? ¿Ardilla, Murciélago, Colibrí o Mariposa?",
+   "tr": "¡El murciélago!",
+   "td": "Es el único mamífero que puede volar de verdad."
+  },
+  {
+   "n": 117,
+   "tema": "matemáticas",
+   "p": "¿Cuánto es la mitad de cien?",
+   "o": [
+    "Veinticinco",
+    "Setenta",
+    "Cincuenta",
+    "Cuarenta"
+   ],
+   "c": 2,
+   "d": "Cien dividido entre dos da cincuenta.",
+   "tp": "¿Cuánto es la mitad de cien? ¿Veinticinco, Setenta, Cincuenta o Cuarenta?",
+   "tr": "¡Cincuenta!",
+   "td": "Cien dividido entre dos da cincuenta."
+  },
+  {
+   "n": 118,
+   "tema": "geografía",
+   "p": "¿Qué isla del Caribe tiene a La Habana como capital?",
+   "o": [
+    "Cuba",
+    "República Dominicana",
+    "Jamaica",
+    "Haití"
+   ],
+   "c": 0,
+   "d": "Cuba es la isla más grande del Caribe.",
+   "tp": "¿Qué isla del Caribe tiene a La Habana como capital? ¿Cuba, República Dominicana, Jamaica o Haití?",
+   "tr": "¡Cuba!",
+   "td": "Cuba es la isla más grande del Caribe.",
+   "o_fotos": [
+    {
+     "flag": "cu"
+    },
+    {
+     "flag": "do"
+    },
+    {
+     "flag": "jm"
+    },
+    {
+     "flag": "ht"
+    }
+   ]
+  },
+  {
+   "n": 119,
+   "tema": "cine",
+   "p": "¿Qué pez payaso de Disney se pierde en el océano y su papá lo busca?",
+   "o": [
+    "Simba",
+    "Bambi",
+    "Dumbo",
+    "Nemo"
+   ],
+   "c": 3,
+   "d": "La película se llama «Buscando a Nemo» y salió en 2003.",
+   "tp": "¿Qué pez payaso de Disney se pierde en el océano y su papá lo busca? ¿Simba, Bambi, Dumbo o Nemo?",
+   "tr": "¡Nemo!",
+   "td": "La película se llama «Buscando a Nemo» y salió en dos mil tres."
+  },
+  {
+   "n": 120,
+   "tema": "perú",
+   "p": "¿Qué cultura peruana construyó Caral, una de las ciudades más antiguas de América?",
+   "o": [
+    "Moche",
+    "Nasca",
+    "Caral",
+    "Wari"
+   ],
+   "c": 2,
+   "d": "Caral tiene unos 5.000 años y está en el valle de Supe, al norte de Lima.",
+   "tp": "¿Qué cultura peruana construyó Caral, una de las ciudades más antiguas de América? ¿Moche, Nasca, Caral o Wari?",
+   "tr": "¡Caral!",
+   "td": "Caral tiene unos cinco mil años y está en el valle de Supe, al norte de Lima."
   }
  ],
  "extra_tts": {}

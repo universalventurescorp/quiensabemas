@@ -2,7 +2,7 @@
  "id": "ep027",
  "fecha": "2026-12-03",
  "formato": "normal",
- "estado": "en_proceso",
+ "estado": "listo",
  "codigo_sala": "ESPACIO",
  "titulo": "El espacio: planetas, estrellas y astronautas",
  "titulo_youtube": "¿Cuánto sabes del ESPACIO? 100 preguntas para jugar en familia | ¿Quién Sabe Más?",
@@ -19,6 +19,2641 @@
  "reto_miniatura": "¿Llegas a la 100?",
  "objetivo_preguntas": 100,
  "total_anunciado": 100,
- "preguntas": [],
- "extra_tts": {}
+ "preguntas": [
+  {
+   "n": 1,
+   "tema": "espacio",
+   "p": "¿Cómo se llama la persona que viaja al espacio en una nave?",
+   "o": [
+    "Bombero",
+    "Cartero",
+    "Astronauta",
+    "Panadero"
+   ],
+   "c": 2,
+   "d": "La palabra astronauta viene del griego y significa «navegante de las estrellas».",
+   "tp": "¿Cómo se llama la persona que viaja al espacio en una nave? ¿Bombero, Cartero, Astronauta o Panadero?",
+   "tr": "¡Astronauta!",
+   "td": "La palabra astronauta viene del griego y significa «navegante de las estrellas»."
+  },
+  {
+   "n": 2,
+   "tema": "espacio",
+   "p": "¿De qué color se ve la Tierra desde el espacio, gracias a sus océanos?",
+   "o": [
+    "Rojo",
+    "Amarillo",
+    "Café",
+    "Azul"
+   ],
+   "c": 3,
+   "d": "Los océanos cubren cerca del 70 % de la Tierra, por eso la llaman «el planeta azul».",
+   "tp": "¿De qué color se ve la Tierra desde el espacio, gracias a sus océanos? ¿Rojo, Amarillo, Café o Azul?",
+   "tr": "¡Azul!",
+   "td": "Los océanos cubren cerca del setenta por ciento de la Tierra, por eso la llaman «el planeta azul».",
+   "img_q": "Blue Marble Earth from space",
+   "img_modo": "revela"
+  },
+  {
+   "n": 3,
+   "tema": "espacio",
+   "p": "¿Cómo se llama el camino que sigue un planeta alrededor del Sol?",
+   "o": [
+    "Autopista",
+    "Órbita",
+    "Sendero",
+    "Puente"
+   ],
+   "c": 1,
+   "d": "La Tierra recorre su órbita a unos 30 kilómetros por segundo, ¡más rápido que cualquier avión!",
+   "tp": "¿Cómo se llama el camino que sigue un planeta alrededor del Sol? ¿Autopista, Órbita, Sendero o Puente?",
+   "tr": "¡La órbita!",
+   "td": "La Tierra recorre su órbita a unos treinta kilómetros por segundo, ¡más rápido que cualquier avión!"
+  },
+  {
+   "n": 4,
+   "tema": "espacio",
+   "p": "¿Qué hacen los astronautas dentro de la Estación Espacial, por la falta de gravedad?",
+   "o": [
+    "Caminan al revés",
+    "Se vuelven gigantes",
+    "Se hunden",
+    "Flotan"
+   ],
+   "c": 3,
+   "d": "La estación cae alrededor de la Tierra sin parar, y por eso todo dentro de ella flota.",
+   "tp": "¿Qué hacen los astronautas dentro de la Estación Espacial, por la falta de gravedad? ¿Caminan al revés, Se vuelven gigantes, Se hunden o Flotan?",
+   "tr": "¡Flotan!",
+   "td": "La estación cae alrededor de la Tierra sin parar, y por eso todo dentro de ella flota."
+  },
+  {
+   "n": 5,
+   "tema": "espacio",
+   "p": "¿Cómo se llaman los dibujos que imaginamos al unir estrellas, como la Osa Mayor?",
+   "o": [
+    "Galaxias",
+    "Constelaciones",
+    "Cometas",
+    "Eclipses"
+   ],
+   "c": 1,
+   "d": "Hoy se reconocen 88 constelaciones oficiales en todo el cielo.",
+   "tp": "¿Cómo se llaman los dibujos que imaginamos al unir estrellas, como la Osa Mayor? ¿Galaxias, Constelaciones, Cometas o Eclipses?",
+   "tr": "¡Las constelaciones!",
+   "td": "Hoy se reconocen ochenta y ocho constelaciones oficiales en todo el cielo."
+  },
+  {
+   "n": 6,
+   "tema": "geografía",
+   "p": "¿Qué país es conocido como «el país del Sol Naciente»?",
+   "o": [
+    "China",
+    "Japón",
+    "Corea del Sur",
+    "Tailandia"
+   ],
+   "c": 1,
+   "d": "En su bandera hay un círculo rojo: el Sol. Su nombre, Nihon, significa «origen del Sol».",
+   "tp": "¿Qué país es conocido como «el país del Sol Naciente»? ¿China, Japón, Corea del Sur o Tailandia?",
+   "tr": "¡Japón!",
+   "td": "En su bandera hay un círculo rojo: el Sol. Su nombre, Nihon, significa «origen del Sol».",
+   "o_fotos": [
+    {
+     "flag": "cn"
+    },
+    {
+     "flag": "jp"
+    },
+    {
+     "flag": "kr"
+    },
+    {
+     "flag": "th"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "tema": "espacio",
+   "p": "¿Qué planeta lleva el nombre del dios romano de la guerra?",
+   "o": [
+    "Marte",
+    "Venus",
+    "Júpiter",
+    "Mercurio"
+   ],
+   "c": 0,
+   "d": "Sus dos lunas, Fobos y Deimos, significan «miedo» y «terror» en griego antiguo.",
+   "tp": "¿Qué planeta lleva el nombre del dios romano de la guerra? ¿Marte, Venus, Júpiter o Mercurio?",
+   "tr": "¡Marte!",
+   "td": "Sus dos lunas, Fobos y Deimos, significan «miedo» y «terror» en griego antiguo.",
+   "o_fotos": [
+    {
+     "q": "Mars planet Hubble",
+     "src": "cm",
+     "must": "Mars",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Venus planet Mariner 10",
+     "src": "cm",
+     "must": "Venus",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Jupiter planet Cassini",
+     "src": "cm",
+     "must": "Jupiter",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Mercury planet MESSENGER",
+     "src": "cm",
+     "must": "Mercury",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "tema": "espacio",
+   "p": "¿Qué pasa con tu peso si pisas la Luna?",
+   "o": [
+    "Pesas mucho menos",
+    "Pesas el doble",
+    "Pesas igual",
+    "No pesas nada"
+   ],
+   "c": 0,
+   "d": "La gravedad de la Luna es unas 6 veces menor que la de la Tierra: ¡darías saltos enormes!",
+   "tp": "¿Qué pasa con tu peso si pisas la Luna? ¿Pesas mucho menos, Pesas el doble, Pesas igual o No pesas nada?",
+   "tr": "¡Pesarías mucho menos!",
+   "td": "La gravedad de la Luna es unas seis veces menor que la de la Tierra: ¡darías saltos enormes!"
+  },
+  {
+   "n": 9,
+   "tema": "espacio",
+   "p": "¿De qué color se ve el cielo en la Luna, incluso de día?",
+   "o": [
+    "Azul",
+    "Negro",
+    "Rosado",
+    "Verde"
+   ],
+   "c": 1,
+   "d": "La Luna casi no tiene aire, así que no hay atmósfera que haga azul el cielo.",
+   "tp": "¿De qué color se ve el cielo en la Luna, incluso de día? ¿Azul, Negro, Rosado o Verde?",
+   "tr": "¡Negro!",
+   "td": "La Luna casi no tiene aire, así que no hay atmósfera que haga azul el cielo."
+  },
+  {
+   "n": 10,
+   "tema": "espacio",
+   "p": "¿Cómo se llama el conjunto formado por el Sol y los astros que giran a su alrededor?",
+   "o": [
+    "Sistema solar",
+    "Sistema escolar",
+    "Sistema nervioso",
+    "Sistema métrico"
+   ],
+   "c": 0,
+   "d": "En el sistema solar hay ocho planetas, cientos de lunas y millones de asteroides.",
+   "tp": "¿Cómo se llama el conjunto formado por el Sol y los astros que giran a su alrededor? ¿Sistema solar, Sistema escolar, Sistema nervioso o Sistema métrico?",
+   "tr": "¡El sistema solar!",
+   "td": "En el sistema solar hay ocho planetas, cientos de lunas y millones de asteroides."
+  },
+  {
+   "n": 11,
+   "tema": "espacio",
+   "ronda": "misteriosa",
+   "p": "¿Qué planeta es este, de color azul intenso, el más lejano del Sol?",
+   "o": [
+    "Mercurio",
+    "Marte",
+    "Neptuno",
+    "Venus"
+   ],
+   "c": 2,
+   "img_q": "Neptune Voyager 2",
+   "img_modo": "pregunta",
+   "d": "Neptuno es azul por el metano de su atmósfera y tiene vientos de más de 2.000 km/h.",
+   "tp": "¿Qué planeta es este, de color azul intenso, el más lejano del Sol? ¿Mercurio, Marte, Neptuno o Venus?",
+   "tr": "¡Neptuno!",
+   "td": "Neptuno es azul por el metano de su atmósfera y tiene vientos de más de dos mil kilómetros por hora."
+  },
+  {
+   "n": 12,
+   "tema": "geografía",
+   "ronda": "misteriosa",
+   "p": "¿En qué zona de Florida, en EE. UU., despegan los cohetes de la NASA, como en esta foto?",
+   "o": [
+    "Miami",
+    "Orlando",
+    "Tampa",
+    "Cabo Cañaveral"
+   ],
+   "c": 3,
+   "img_q": "Kennedy Space Center launch pad",
+   "img_modo": "pregunta",
+   "d": "Desde esa zona de Florida despegó el Apolo 11 hacia la Luna, en 1969.",
+   "tp": "¿En qué zona de Florida, en Estados Unidos, despegan los cohetes de la NASA, como en esta foto? ¿Miami, Orlando, Tampa o Cabo Cañaveral?",
+   "tr": "¡Cabo Cañaveral!",
+   "td": "Desde esa zona de Florida despegó el Apolo once hacia la Luna, en mil novecientos sesenta y nueve."
+  },
+  {
+   "n": 13,
+   "tema": "ciencia",
+   "ronda": "misteriosa",
+   "p": "¿Qué fenómeno de luces verdes y rosadas es este, que se ve cerca de los polos?",
+   "o": [
+    "Eclipse",
+    "Arcoíris",
+    "Aurora boreal",
+    "Cometa"
+   ],
+   "c": 2,
+   "img_q": "aurora borealis",
+   "img_modo": "pregunta",
+   "d": "Las auroras se forman cuando partículas del Sol chocan con la atmósfera y la hacen brillar.",
+   "tp": "¿Qué fenómeno de luces verdes y rosadas es este, que se ve cerca de los polos? ¿Eclipse, Arcoíris, Aurora boreal o Cometa?",
+   "tr": "¡La aurora boreal!",
+   "td": "Las auroras se forman cuando partículas del Sol chocan con la atmósfera y la hacen brillar."
+  },
+  {
+   "n": 14,
+   "tema": "espacio",
+   "p": "¿Para qué sirve un telescopio?",
+   "o": [
+    "Para oír de lejos",
+    "Para ver lo lejano",
+    "Para medir el calor",
+    "Para pesar planetas"
+   ],
+   "c": 1,
+   "d": "Los primeros telescopios se usaron a principios del siglo diecisiete y cambiaron la astronomía.",
+   "tp": "¿Para qué sirve un telescopio? ¿Para oír de lejos, Para ver lo lejano, Para medir el calor o Para pesar planetas?",
+   "tr": "¡Para ver lo lejano!",
+   "td": "Los primeros telescopios se usaron a principios del siglo diecisiete y cambiaron la astronomía."
+  },
+  {
+   "n": 15,
+   "tema": "espacio",
+   "p": "¿Cómo se llama un grupo enorme de millones de estrellas, como la Vía Láctea?",
+   "o": [
+    "Galaxia",
+    "Planeta",
+    "Cometa",
+    "Cráter"
+   ],
+   "c": 0,
+   "d": "La Vía Láctea tiene cientos de miles de millones de estrellas.",
+   "tp": "¿Cómo se llama un grupo enorme de millones de estrellas, como la Vía Láctea? ¿Galaxia, Planeta, Cometa o Cráter?",
+   "tr": "¡Una galaxia!",
+   "td": "La Vía Láctea tiene cientos de miles de millones de estrellas."
+  },
+  {
+   "n": 16,
+   "tema": "espacio",
+   "p": "¿De qué están hechos, sobre todo, los anillos de Saturno?",
+   "o": [
+    "Hielo",
+    "Fuego",
+    "Arena",
+    "Lava"
+   ],
+   "c": 0,
+   "d": "Los anillos son trozos de hielo de todos los tamaños, desde granitos hasta grandes bloques.",
+   "tp": "¿De qué están hechos, sobre todo, los anillos de Saturno? ¿Hielo, Fuego, Arena o Lava?",
+   "tr": "¡Hielo!",
+   "td": "Los anillos son trozos de hielo de todos los tamaños, desde granitos hasta grandes bloques.",
+   "o_fotos": [
+    {
+     "q": "ice cubes",
+     "src": "px"
+    },
+    {
+     "q": "fire flames",
+     "src": "px"
+    },
+    {
+     "q": "sand dunes",
+     "src": "px"
+    },
+    {
+     "q": "lava flow",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "tema": "ciencia",
+   "p": "¿Qué movimiento de la Tierra produce el día y la noche?",
+   "o": [
+    "Dar vueltas al Sol",
+    "Subir y bajar",
+    "Girar sobre sí misma",
+    "Alejarse del Sol"
+   ],
+   "c": 2,
+   "d": "La Tierra gira sobre su eje una vez cada 24 horas, más o menos.",
+   "tp": "¿Qué movimiento de la Tierra produce el día y la noche? ¿Dar vueltas al Sol, Subir y bajar, Girar sobre sí misma o Alejarse del Sol?",
+   "tr": "¡Girar sobre sí misma!",
+   "td": "La Tierra gira sobre su eje una vez cada veinticuatro horas, más o menos."
+  },
+  {
+   "n": 18,
+   "tema": "espacio",
+   "p": "¿Cuántos días tarda la Tierra en dar una vuelta completa al Sol?",
+   "o": [
+    "30",
+    "100",
+    "365",
+    "500"
+   ],
+   "c": 2,
+   "d": "Cada cuatro años agregamos un día, el 29 de febrero, para ajustar la cuenta.",
+   "tp": "¿Cuántos días tarda la Tierra en dar una vuelta completa al Sol? ¿treinta, cien, trescientos sesenta y cinco o quinientos?",
+   "tr": "¡Trescientos sesenta y cinco!",
+   "td": "Cada cuatro años agregamos un día, el veintinueve de febrero, para ajustar la cuenta."
+  },
+  {
+   "n": 19,
+   "tema": "animales",
+   "p": "¿Qué animal aparece en las películas aullando a la Luna llena?",
+   "o": [
+    "Vaca",
+    "Pingüino",
+    "Jirafa",
+    "Lobo"
+   ],
+   "c": 3,
+   "d": "Los lobos aúllan para comunicarse con su manada; no lo hacen por la Luna.",
+   "tp": "¿Qué animal aparece en las películas aullando a la Luna llena? ¿Vaca, Pingüino, Jirafa o Lobo?",
+   "tr": "¡El lobo!",
+   "td": "Los lobos aúllan para comunicarse con su manada; no lo hacen por la Luna.",
+   "o_fotos": [
+    {
+     "q": "cow",
+     "src": "px"
+    },
+    {
+     "q": "penguin",
+     "src": "px"
+    },
+    {
+     "q": "giraffe",
+     "src": "px"
+    },
+    {
+     "q": "wolf howling",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "tema": "espacio",
+   "p": "¿Qué animal ven en la Luna muchas culturas, como la mexicana, en sus manchas?",
+   "o": [
+    "Gato",
+    "Caballo",
+    "Rana",
+    "Conejo"
+   ],
+   "c": 3,
+   "d": "En México y otras culturas dicen que las manchas de la Luna dibujan un conejo.",
+   "tp": "¿Qué animal ven en la Luna muchas culturas, como la mexicana, en sus manchas? ¿Gato, Caballo, Rana o Conejo?",
+   "tr": "¡Un conejo!",
+   "td": "En México y otras culturas dicen que las manchas de la Luna dibujan un conejo.",
+   "o_fotos": [
+    {
+     "q": "cat",
+     "src": "px"
+    },
+    {
+     "q": "horse",
+     "src": "px"
+    },
+    {
+     "q": "frog",
+     "src": "px"
+    },
+    {
+     "q": "rabbit",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "tema": "geografía",
+   "p": "¿Qué país sudamericano toma su nombre de la línea que divide la Tierra en norte y sur?",
+   "o": [
+    "Perú",
+    "Colombia",
+    "Bolivia",
+    "Ecuador"
+   ],
+   "c": 3,
+   "d": "La línea del ecuador pasa muy cerca de Quito, y por eso el país se llama así.",
+   "tp": "¿Qué país sudamericano toma su nombre de la línea que divide la Tierra en norte y sur? ¿Perú, Colombia, Bolivia o Ecuador?",
+   "tr": "¡Ecuador!",
+   "td": "La línea del ecuador pasa muy cerca de Quito, y por eso el país se llama así.",
+   "o_fotos": [
+    {
+     "flag": "pe"
+    },
+    {
+     "flag": "co"
+    },
+    {
+     "flag": "bo"
+    },
+    {
+     "flag": "ec"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "tema": "espacio",
+   "p": "¿En qué constelación están «Las Tres Marías»?",
+   "o": [
+    "Osa Mayor",
+    "Escorpio",
+    "Leo",
+    "Orión"
+   ],
+   "c": 3,
+   "d": "Las Tres Marías forman el cinturón de Orión, el cazador, y se ven desde casi todo el mundo.",
+   "tp": "¿En qué constelación están «Las Tres Marías»? ¿Osa Mayor, Escorpio, Leo o Orión?",
+   "tr": "¡Orión!",
+   "td": "Las Tres Marías forman el cinturón de Orión, el cazador, y se ven desde casi todo el mundo.",
+   "img_q": "Orion's Belt constellation",
+   "img_modo": "revela"
+  },
+  {
+   "n": 23,
+   "tema": "espacio",
+   "p": "¿Qué constelación del sur aparece en las banderas de Brasil, Australia y Nueva Zelanda?",
+   "o": [
+    "Cruz del Sur",
+    "Osa Mayor",
+    "Orión",
+    "Escorpio"
+   ],
+   "c": 0,
+   "d": "La Cruz del Sur sirvió durante siglos para orientarse en el hemisferio sur.",
+   "tp": "¿Qué constelación del sur aparece en las banderas de Brasil, Australia y Nueva Zelanda? ¿Cruz del Sur, Osa Mayor, Orión o Escorpio?",
+   "tr": "¡La Cruz del Sur!",
+   "td": "La Cruz del Sur sirvió durante siglos para orientarse en el hemisferio sur.",
+   "img_q": "Crux Southern Cross constellation",
+   "img_modo": "revela"
+  },
+  {
+   "n": 24,
+   "tema": "ciencia",
+   "ronda": "vf",
+   "p": "En verano hace calor porque la Tierra está más cerca del Sol.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "Las estaciones se deben a que el eje de la Tierra está inclinado, no a la distancia al Sol.",
+   "tp": "¿Verdadero o falso? En verano hace calor porque la Tierra está más cerca del Sol.",
+   "tr": "¡Falso! Las estaciones dependen de la inclinación de la Tierra.",
+   "td": "Las estaciones se deben a que el eje de la Tierra está inclinado, no a la distancia al Sol."
+  },
+  {
+   "n": 25,
+   "tema": "espacio",
+   "ronda": "vf",
+   "p": "La Luna brilla con luz propia, como el Sol.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "La Luna solo refleja la luz del Sol, como un enorme espejo.",
+   "tp": "¿Verdadero o falso? La Luna brilla con luz propia, como el Sol.",
+   "tr": "¡Falso! La Luna solo refleja la luz del Sol.",
+   "td": "La Luna solo refleja la luz del Sol, como un enorme espejo."
+  },
+  {
+   "n": 26,
+   "tema": "espacio",
+   "ronda": "vf",
+   "p": "Desde la Estación Espacial se ven unos dieciséis amaneceres cada día.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "d": "La estación da una vuelta a la Tierra en una hora y media, ¡así que el Sol sale una y otra vez!",
+   "tp": "¿Verdadero o falso? Desde la Estación Espacial se ven unos dieciséis amaneceres cada día.",
+   "tr": "¡Verdadero! La estación da una vuelta cada hora y media.",
+   "td": "La estación da una vuelta a la Tierra en una hora y media, ¡así que el Sol sale una y otra vez!"
+  },
+  {
+   "n": 27,
+   "tema": "comida",
+   "p": "¿Qué fruta tiene forma de estrella al cortarla en rodajas?",
+   "o": [
+    "Carambola",
+    "Piña",
+    "Mango",
+    "Plátano"
+   ],
+   "c": 0,
+   "d": "La carambola es originaria de Asia y hoy también se cultiva en América Latina.",
+   "tp": "¿Qué fruta tiene forma de estrella al cortarla en rodajas? ¿Carambola, Piña, Mango o Plátano?",
+   "tr": "¡La carambola!",
+   "td": "La carambola es originaria de Asia y hoy también se cultiva en América Latina.",
+   "o_fotos": [
+    {
+     "q": "star fruit carambola",
+     "src": "px"
+    },
+    {
+     "q": "pineapple",
+     "src": "px"
+    },
+    {
+     "q": "mango",
+     "src": "px"
+    },
+    {
+     "q": "banana",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "tema": "comida",
+   "p": "¿Qué alimento mexicano usan los astronautas en vez de pan, porque no suelta migas?",
+   "o": [
+    "Galletas",
+    "Tortillas",
+    "Pan de molde",
+    "Bizcocho"
+   ],
+   "c": 1,
+   "d": "Las migas flotan y pueden dañar los equipos, por eso en la estación se prefieren las tortillas.",
+   "tp": "¿Qué alimento mexicano usan los astronautas en vez de pan, porque no suelta migas? ¿Galletas, Tortillas, Pan de molde o Bizcocho?",
+   "tr": "¡Las tortillas!",
+   "td": "Las migas flotan y pueden dañar los equipos, por eso en la estación se prefieren las tortillas.",
+   "o_fotos": [
+    {
+     "q": "crackers",
+     "src": "px"
+    },
+    {
+     "q": "flour tortilla",
+     "src": "px"
+    },
+    {
+     "q": "sliced bread",
+     "src": "px"
+    },
+    {
+     "q": "sponge cake",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "tema": "espacio",
+   "p": "¿Qué planeta lleva el nombre de la diosa romana del amor?",
+   "o": [
+    "Mercurio",
+    "Júpiter",
+    "Venus",
+    "Saturno"
+   ],
+   "c": 2,
+   "d": "Venus es el planeta más caliente: su superficie pasa de los 460 grados.",
+   "tp": "¿Qué planeta lleva el nombre de la diosa romana del amor? ¿Mercurio, Júpiter, Venus o Saturno?",
+   "tr": "¡Venus!",
+   "td": "Venus es el planeta más caliente: su superficie pasa de los cuatrocientos sesenta grados.",
+   "o_fotos": [
+    {
+     "q": "Mercury planet MESSENGER",
+     "src": "cm",
+     "must": "Mercury",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Jupiter planet Cassini",
+     "src": "cm",
+     "must": "Jupiter",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Venus planet Mariner 10",
+     "src": "cm",
+     "must": "Venus",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Saturn planet Cassini",
+     "src": "cm",
+     "must": "Saturn",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "tema": "animales",
+   "p": "¿Qué animal era Ham, que viajó al espacio en 1961, antes que el primer humano?",
+   "o": [
+    "Una jirafa",
+    "Una foca",
+    "Un loro",
+    "Un chimpancé"
+   ],
+   "c": 3,
+   "d": "Ham volvió sano y salvo; su misión ayudó a preparar los vuelos de los primeros astronautas.",
+   "tp": "¿Qué animal era Ham, que viajó al espacio en mil novecientos sesenta y uno, antes que el primer humano? ¿Una jirafa, Una foca, Un loro o Un chimpancé?",
+   "tr": "¡Un chimpancé!",
+   "td": "Ham volvió sano y salvo; su misión ayudó a preparar los vuelos de los primeros astronautas.",
+   "o_fotos": [
+    {
+     "q": "giraffe",
+     "src": "px"
+    },
+    {
+     "q": "seal",
+     "src": "px"
+    },
+    {
+     "q": "parrot",
+     "src": "px"
+    },
+    {
+     "q": "chimpanzee",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "tema": "espacio",
+   "p": "¿Cómo duermen los astronautas en la Estación Espacial?",
+   "o": [
+    "Acostados en camas",
+    "De pie en el piso",
+    "Colgados como murciélagos",
+    "Amarrados en bolsas"
+   ],
+   "c": 3,
+   "d": "Como allí todo flota, duermen sujetos a la pared para no ir de un lado a otro.",
+   "tp": "¿Cómo duermen los astronautas en la Estación Espacial? ¿Acostados en camas, De pie en el piso, Colgados como murciélagos o Amarrados en bolsas?",
+   "tr": "¡Amarrados en bolsas de dormir!",
+   "td": "Como allí todo flota, duermen sujetos a la pared para no ir de un lado a otro."
+  },
+  {
+   "n": 32,
+   "tema": "espacio",
+   "p": "¿Para qué hacen ejercicio los astronautas unas dos horas al día?",
+   "o": [
+    "Cuidar músculos y huesos",
+    "Para bajar de peso",
+    "Para calentarse",
+    "Para dormir mejor"
+   ],
+   "c": 0,
+   "d": "Sin gravedad, los músculos y los huesos se debilitan; por eso entrenan todos los días.",
+   "tp": "¿Para qué hacen ejercicio los astronautas unas dos horas al día? ¿Cuidar músculos y huesos, Para bajar de peso, Para calentarse o Para dormir mejor?",
+   "tr": "¡Para cuidar músculos y huesos!",
+   "td": "Sin gravedad, los músculos y los huesos se debilitan; por eso entrenan todos los días."
+  },
+  {
+   "n": 33,
+   "tema": "historia",
+   "p": "¿Qué dos países competían en la «carrera espacial» del siglo veinte?",
+   "o": [
+    "Perú y Chile",
+    "Francia y España",
+    "EE. UU. y la URSS",
+    "Brasil y México"
+   ],
+   "c": 2,
+   "d": "La rivalidad empezó con el Sputnik en 1957 y llegó hasta la Luna en 1969.",
+   "tp": "¿Qué dos países competían en la «carrera espacial» del siglo veinte? ¿Perú y Chile, Francia y España, Estados Unidos y la Unión Soviética o Brasil y México?",
+   "tr": "¡Estados Unidos y la Unión Soviética!",
+   "td": "La rivalidad empezó con el Sputnik en mil novecientos cincuenta y siete y llegó hasta la Luna en mil novecientos sesenta y nueve."
+  },
+  {
+   "n": 34,
+   "tema": "ciencia",
+   "p": "¿Qué provoca las mareas del mar, sobre todo?",
+   "o": [
+    "El viento",
+    "La atracción de la Luna",
+    "Los peces",
+    "Las nubes"
+   ],
+   "c": 1,
+   "d": "La Luna jala el agua de los océanos, y por eso el mar sube y baja dos veces al día.",
+   "tp": "¿Qué provoca las mareas del mar, sobre todo? ¿El viento, La atracción de la Luna, Los peces o Las nubes?",
+   "tr": "¡La Luna!",
+   "td": "La Luna jala el agua de los océanos, y por eso el mar sube y baja dos veces al día."
+  },
+  {
+   "n": 35,
+   "tema": "espacio",
+   "p": "¿Qué país logró en 2019 posarse por primera vez en la cara oculta de la Luna?",
+   "o": [
+    "India",
+    "China",
+    "Japón",
+    "Rusia"
+   ],
+   "c": 1,
+   "d": "La sonda Chang'e 4 se posó en el cráter Von Kármán, en la cara oculta de la Luna.",
+   "tp": "¿Qué país logró en dos mil diecinueve posarse por primera vez en la cara oculta de la Luna? ¿India, China, Japón o Rusia?",
+   "tr": "¡China!",
+   "td": "La sonda Chang'e cuatro se posó en el cráter Von Kármán, en la cara oculta de la Luna.",
+   "o_fotos": [
+    {
+     "flag": "in"
+    },
+    {
+     "flag": "cn"
+    },
+    {
+     "flag": "jp"
+    },
+    {
+     "flag": "ru"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "tema": "espacio",
+   "p": "¿Qué mide un «año luz»?",
+   "o": [
+    "Una distancia",
+    "Un tiempo",
+    "Un peso",
+    "Una temperatura"
+   ],
+   "c": 0,
+   "d": "Un año luz es lo que recorre la luz en un año: casi 9,5 billones de kilómetros.",
+   "tp": "¿Qué mide un «año luz»? ¿Una distancia, Un tiempo, Un peso o Una temperatura?",
+   "tr": "¡Una distancia!",
+   "td": "Un año luz es lo que recorre la luz en un año: casi nueve coma cinco billones de kilómetros."
+  },
+  {
+   "n": 37,
+   "tema": "espacio",
+   "p": "¿A qué distancia está la Luna de la Tierra, más o menos?",
+   "o": [
+    "38.400 km",
+    "3.840.000 km",
+    "384.000 km",
+    "38 millones de km"
+   ],
+   "c": 2,
+   "d": "Un auto a 100 km por hora tardaría más de cinco meses en llegar a la Luna.",
+   "tp": "¿A qué distancia está la Luna de la Tierra, más o menos? ¿treinta y ocho mil cuatrocientos kilómetros, tres millones ochocientos cuarenta mil kilómetros, trescientos ochenta y cuatro mil kilómetros o treinta y ocho millones de kilómetros?",
+   "tr": "¡Unos trescientos ochenta y cuatro mil kilómetros!",
+   "td": "Un auto a cien kilómetros por hora tardaría más de cinco meses en llegar a la Luna."
+  },
+  {
+   "n": 38,
+   "tema": "animales",
+   "p": "¿Qué ave de pico grande y colorido da nombre a una constelación del cielo del sur?",
+   "o": [
+    "Tucán",
+    "Pingüino",
+    "Colibrí",
+    "Flamenco"
+   ],
+   "c": 0,
+   "d": "La constelación del Tucán, cerca del polo sur celeste, contiene la Pequeña Nube de Magallanes.",
+   "tp": "¿Qué ave de pico grande y colorido da nombre a una constelación del cielo del sur? ¿Tucán, Pingüino, Colibrí o Flamenco?",
+   "tr": "¡El tucán!",
+   "td": "La constelación del Tucán, cerca del polo sur celeste, contiene la Pequeña Nube de Magallanes.",
+   "o_fotos": [
+    {
+     "q": "toucan",
+     "src": "px"
+    },
+    {
+     "q": "penguin",
+     "src": "px"
+    },
+    {
+     "q": "hummingbird",
+     "src": "px"
+    },
+    {
+     "q": "flamingo",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "tema": "espacio",
+   "p": "¿Qué misión a la Luna, en 1970, regresó a salvo tras una explosión a bordo?",
+   "o": [
+    "Apolo 11",
+    "Apolo 8",
+    "Apolo 13",
+    "Apolo 17"
+   ],
+   "c": 2,
+   "d": "La tripulación usó el módulo lunar como bote salvavidas y volvió sana y salva.",
+   "tp": "¿Qué misión a la Luna, en mil novecientos setenta, regresó a salvo tras una explosión a bordo? ¿Apolo once, Apolo ocho, Apolo trece o Apolo diecisiete?",
+   "tr": "¡El Apolo trece!",
+   "td": "La tripulación usó el módulo lunar como bote salvavidas y volvió sana y salva."
+  },
+  {
+   "n": 40,
+   "tema": "espacio",
+   "p": "¿De qué país es Arnaldo Tamayo, el primer latinoamericano en el espacio?",
+   "o": [
+    "México",
+    "Argentina",
+    "Chile",
+    "Cuba"
+   ],
+   "c": 3,
+   "d": "Tamayo voló en 1980 en una nave Soyuz y pasó casi ocho días en órbita.",
+   "tp": "¿De qué país es Arnaldo Tamayo, el primer latinoamericano en el espacio? ¿México, Argentina, Chile o Cuba?",
+   "tr": "¡Cuba!",
+   "td": "Tamayo voló en mil novecientos ochenta en una nave Soyuz y pasó casi ocho días en órbita.",
+   "o_fotos": [
+    {
+     "flag": "mx"
+    },
+    {
+     "flag": "ar"
+    },
+    {
+     "flag": "cl"
+    },
+    {
+     "flag": "cu"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "tema": "espacio",
+   "ronda": "relampago",
+   "p": "¿Cuántos planetas del sistema solar son rocosos?",
+   "o": [
+    "Cuatro",
+    "Dos",
+    "Seis",
+    "Ocho"
+   ],
+   "c": 0,
+   "d": "Son Mercurio, Venus, la Tierra y Marte.",
+   "tp": "¿Cuántos planetas del sistema solar son rocosos? ¿Cuatro, Dos, Seis o Ocho?",
+   "tr": "¡Cuatro!",
+   "td": "Son Mercurio, Venus, la Tierra y Marte."
+  },
+  {
+   "n": 42,
+   "tema": "espacio",
+   "ronda": "relampago",
+   "p": "¿Qué planeta es el octavo desde el Sol?",
+   "o": [
+    "Urano",
+    "Saturno",
+    "Neptuno",
+    "Júpiter"
+   ],
+   "c": 2,
+   "d": "Es el planeta más alejado del Sol.",
+   "tp": "¿Qué planeta es el octavo desde el Sol? ¿Urano, Saturno, Neptuno o Júpiter?",
+   "tr": "¡Neptuno!",
+   "td": "Es el planeta más alejado del Sol."
+  },
+  {
+   "n": 43,
+   "tema": "espacio",
+   "ronda": "relampago",
+   "p": "¿Qué astro orbita alrededor de la Tierra?",
+   "o": [
+    "Luna",
+    "Sol",
+    "Marte",
+    "Venus"
+   ],
+   "c": 0,
+   "d": "La Luna tarda casi un mes en darle la vuelta.",
+   "tp": "¿Qué astro orbita alrededor de la Tierra? ¿Luna, Sol, Marte o Venus?",
+   "tr": "¡Luna!",
+   "td": "La Luna tarda casi un mes en darle la vuelta."
+  },
+  {
+   "n": 44,
+   "tema": "espacio",
+   "ronda": "relampago",
+   "p": "¿Qué planeta viene después de Júpiter?",
+   "o": [
+    "Marte",
+    "Urano",
+    "Venus",
+    "Saturno"
+   ],
+   "c": 3,
+   "d": "Saturno es el sexto planeta desde el Sol.",
+   "tp": "¿Qué planeta viene después de Júpiter? ¿Marte, Urano, Venus o Saturno?",
+   "tr": "¡Saturno!",
+   "td": "Saturno es el sexto planeta desde el Sol."
+  },
+  {
+   "n": 45,
+   "tema": "ciencia",
+   "ronda": "relampago",
+   "p": "¿Qué viaja más rápido: la luz o el sonido?",
+   "o": [
+    "Sonido",
+    "Cohete",
+    "Luz",
+    "Avión"
+   ],
+   "c": 2,
+   "d": "La luz es casi un millón de veces más rápida que el sonido.",
+   "tp": "¿Qué viaja más rápido: la luz o el sonido? ¿Sonido, Cohete, Luz o Avión?",
+   "tr": "¡La luz!",
+   "td": "La luz es casi un millón de veces más rápida que el sonido."
+  },
+  {
+   "n": 46,
+   "tema": "espacio",
+   "p": "¿Qué país llegó en 2023 cerca del polo sur de la Luna con la misión Chandrayaan-3?",
+   "o": [
+    "India",
+    "China",
+    "Japón",
+    "Rusia"
+   ],
+   "c": 0,
+   "d": "La Chandrayaan-3 se posó en agosto de 2023, cerca del polo sur lunar.",
+   "tp": "¿Qué país llegó en dos mil veintitrés cerca del polo sur de la Luna con la misión Chandrayaan tres? ¿India, China, Japón o Rusia?",
+   "tr": "¡India!",
+   "td": "La Chandrayaan tres se posó en agosto de dos mil veintitrés, cerca del polo sur lunar.",
+   "o_fotos": [
+    {
+     "flag": "in"
+    },
+    {
+     "flag": "cn"
+    },
+    {
+     "flag": "jp"
+    },
+    {
+     "flag": "ru"
+    }
+   ]
+  },
+  {
+   "n": 47,
+   "tema": "espacio",
+   "p": "¿Qué país trajo a la Tierra muestras del asteroide Ryugu, en 2020?",
+   "o": [
+    "Japón",
+    "China",
+    "India",
+    "Corea del Sur"
+   ],
+   "c": 0,
+   "d": "La sonda Hayabusa2 viajó seis años y trajo unos cinco gramos de polvo y piedras.",
+   "tp": "¿Qué país trajo a la Tierra muestras del asteroide Ryugu, en dos mil veinte? ¿Japón, China, India o Corea del Sur?",
+   "tr": "¡Japón!",
+   "td": "La sonda Hayabusa dos viajó seis años y trajo unos cinco gramos de polvo y piedras.",
+   "o_fotos": [
+    {
+     "flag": "jp"
+    },
+    {
+     "flag": "cn"
+    },
+    {
+     "flag": "in"
+    },
+    {
+     "flag": "kr"
+    }
+   ]
+  },
+  {
+   "n": 48,
+   "tema": "espacio",
+   "p": "¿Cómo se llamó la primera astronauta estadounidense, que viajó al espacio en 1983?",
+   "o": [
+    "Sally Ride",
+    "Amelia Earhart",
+    "Rosa Parks",
+    "Marie Curie"
+   ],
+   "c": 0,
+   "d": "Sally Ride tenía 32 años cuando despegó en el transbordador Challenger.",
+   "tp": "¿Cómo se llamó la primera astronauta estadounidense, que viajó al espacio en mil novecientos ochenta y tres? ¿Sally Ride, Amelia Earhart, Rosa Parks o Marie Curie?",
+   "tr": "¡Sally Ride!",
+   "td": "Sally Ride tenía treinta y dos años cuando despegó en el transbordador Challenger."
+  },
+  {
+   "n": 49,
+   "tema": "espacio",
+   "p": "¿De qué país es Franklin Chang-Díaz, astronauta que viajó siete veces al espacio?",
+   "o": [
+    "Panamá",
+    "Costa Rica",
+    "Guatemala",
+    "Nicaragua"
+   ],
+   "c": 1,
+   "d": "Chang-Díaz igualó el récord de siete vuelos espaciales con la NASA.",
+   "tp": "¿De qué país es Franklin Chang-Díaz, astronauta que viajó siete veces al espacio? ¿Panamá, Costa Rica, Guatemala o Nicaragua?",
+   "tr": "¡Costa Rica!",
+   "td": "Chang-Díaz igualó el récord de siete vuelos espaciales con la NASA.",
+   "o_fotos": [
+    {
+     "flag": "pa"
+    },
+    {
+     "flag": "cr"
+    },
+    {
+     "flag": "gt"
+    },
+    {
+     "flag": "ni"
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "tema": "historia",
+   "p": "¿Qué pirámide maya de México muestra en los equinoccios la sombra de una serpiente?",
+   "o": [
+    "Machu Picchu",
+    "Pirámides de Guiza",
+    "Teotihuacán",
+    "Chichén Itzá"
+   ],
+   "c": 3,
+   "d": "El Castillo de Chichén Itzá tiene escaleras con cabezas de serpiente, y la sombra parece bajar por ellas.",
+   "tp": "¿Qué pirámide maya de México muestra en los equinoccios la sombra de una serpiente? ¿Machu Picchu, Pirámides de Guiza, Teotihuacán o Chichén Itzá?",
+   "tr": "¡Chichén Itzá!",
+   "td": "El Castillo de Chichén Itzá tiene escaleras con cabezas de serpiente, y la sombra parece bajar por ellas.",
+   "o_fotos": [
+    {
+     "q": "Machu Picchu",
+     "src": "cm",
+     "must": "Machu",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Giza pyramids",
+     "src": "cm",
+     "must": "Giza",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Teotihuacan Pyramid of the Sun",
+     "src": "cm",
+     "must": "Teotihuac",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Chichen Itza El Castillo",
+     "src": "cm",
+     "must": "Chichen",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 51,
+   "tema": "espacio",
+   "p": "¿Qué nave, lanzada en 1977, ya salió del sistema solar y lleva un disco de oro?",
+   "o": [
+    "Cassini",
+    "Hubble",
+    "Sputnik",
+    "Voyager"
+   ],
+   "c": 3,
+   "d": "Cada Voyager lleva un disco de oro con sonidos y saludos en 55 idiomas.",
+   "tp": "¿Qué nave, lanzada en mil novecientos setenta y siete, ya salió del sistema solar y lleva un disco de oro? ¿Cassini, Hubble, Sputnik o Voyager?",
+   "tr": "¡Las Voyager!",
+   "td": "Cada Voyager lleva un disco de oro con sonidos y saludos en cincuenta y cinco idiomas.",
+   "o_fotos": [
+    {
+     "q": "Cassini spacecraft",
+     "src": "cm",
+     "must": "Cassini",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Hubble Space Telescope",
+     "src": "cm",
+     "must": "Hubble",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Sputnik 1 satellite",
+     "src": "cm",
+     "must": "Sputnik",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Voyager spacecraft",
+     "src": "cm",
+     "must": "Voyager",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 52,
+   "tema": "espacio",
+   "p": "¿Qué nave pasó en 2015 muy cerca de Plutón y nos mandó fotos de su superficie?",
+   "o": [
+    "Voyager 2",
+    "Hubble",
+    "New Horizons",
+    "Cassini"
+   ],
+   "c": 2,
+   "d": "New Horizons viajó casi diez años antes de llegar a Plutón.",
+   "tp": "¿Qué nave pasó en dos mil quince muy cerca de Plutón y nos mandó fotos de su superficie? ¿Voyager dos, Hubble, New Horizons o Cassini?",
+   "tr": "¡New Horizons!",
+   "td": "New Horizons viajó casi diez años antes de llegar a Plutón."
+  },
+  {
+   "n": 53,
+   "tema": "espacio",
+   "p": "¿Qué sonda estudió Saturno y sus lunas durante trece años, hasta 2017?",
+   "o": [
+    "Cassini",
+    "Galileo",
+    "Voyager",
+    "Pioneer"
+   ],
+   "c": 0,
+   "d": "Cassini terminó su misión lanzándose a propósito a la atmósfera de Saturno, en 2017.",
+   "tp": "¿Qué sonda estudió Saturno y sus lunas durante trece años, hasta dos mil diecisiete? ¿Cassini, Galileo, Voyager o Pioneer?",
+   "tr": "¡Cassini!",
+   "td": "Cassini terminó su misión lanzándose a propósito a la atmósfera de Saturno, en dos mil diecisiete."
+  },
+  {
+   "n": 54,
+   "tema": "espacio",
+   "p": "¿Qué sonda de la NASA entró en la atmósfera exterior del Sol, en 2021?",
+   "o": [
+    "Voyager 1",
+    "Parker Solar Probe",
+    "Hubble",
+    "Cassini"
+   ],
+   "c": 1,
+   "d": "La sonda «tocó» el Sol al entrar en su atmósfera exterior, ¡y siguió funcionando!",
+   "tp": "¿Qué sonda de la NASA entró en la atmósfera exterior del Sol, en dos mil veintiuno? ¿Voyager uno, Parker Solar Probe, Hubble o Cassini?",
+   "tr": "¡La Parker Solar Probe!",
+   "td": "La sonda «tocó» el Sol al entrar en su atmósfera exterior, ¡y siguió funcionando!",
+   "img_q": "Parker Solar Probe",
+   "img_modo": "revela"
+  },
+  {
+   "n": 55,
+   "tema": "espacio",
+   "p": "¿A qué velocidad viaja la Estación Espacial Internacional alrededor de la Tierra?",
+   "o": [
+    "2.800 km/h",
+    "28.000 km/h",
+    "280 km/h",
+    "280.000 km/h"
+   ],
+   "c": 1,
+   "d": "Es tan veloz que en un día da unas dieciséis vueltas a la Tierra.",
+   "tp": "¿A qué velocidad viaja la Estación Espacial Internacional alrededor de la Tierra? ¿dos mil ochocientos kilómetros por hora, veintiocho mil kilómetros por hora, doscientos ochenta kilómetros por hora o doscientos ochenta mil kilómetros por hora?",
+   "tr": "¡Veintiocho mil kilómetros por hora!",
+   "td": "Es tan veloz que en un día da unas dieciséis vueltas a la Tierra.",
+   "img_q": "International Space Station",
+   "img_modo": "revela"
+  },
+  {
+   "n": 56,
+   "tema": "espacio",
+   "p": "¿A qué altura sobre la Tierra orbita, más o menos, la Estación Espacial?",
+   "o": [
+    "40 km",
+    "4.000 km",
+    "40.000 km",
+    "400 km"
+   ],
+   "c": 3,
+   "d": "Está tan «cerca» que a veces se ve desde la Tierra como una estrella que cruza el cielo.",
+   "tp": "¿A qué altura sobre la Tierra orbita, más o menos, la Estación Espacial? ¿cuarenta kilómetros, cuatro mil kilómetros, cuarenta mil kilómetros o cuatrocientos kilómetros?",
+   "tr": "¡Unos cuatrocientos kilómetros!",
+   "td": "Está tan «cerca» que a veces se ve desde la Tierra como una estrella que cruza el cielo."
+  },
+  {
+   "n": 57,
+   "tema": "espacio",
+   "p": "¿Qué nave rusa lleva astronautas a la Estación Espacial desde hace décadas?",
+   "o": [
+    "Apolo",
+    "Dragon",
+    "Orión",
+    "Soyuz"
+   ],
+   "c": 3,
+   "d": "Soyuz significa «unión» en ruso, y es una de las naves que más veces ha volado.",
+   "tp": "¿Qué nave rusa lleva astronautas a la Estación Espacial desde hace décadas? ¿Apolo, Dragon, Orión o Soyuz?",
+   "tr": "¡La Soyuz!",
+   "td": "Soyuz significa «unión» en ruso, y es una de las naves que más veces ha volado.",
+   "o_fotos": [
+    {
+     "q": "Apollo command module",
+     "src": "cm",
+     "must": "Apollo",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Crew Dragon spacecraft",
+     "src": "cm",
+     "must": "Dragon",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Orion spacecraft",
+     "src": "cm",
+     "must": "Orion",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Soyuz spacecraft",
+     "src": "cm",
+     "must": "Soyuz",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 58,
+   "tema": "espacio",
+   "p": "¿Qué par de planetas no tiene ninguna luna?",
+   "o": [
+    "Marte y Tierra",
+    "Mercurio y Venus",
+    "Júpiter y Saturno",
+    "Urano y Neptuno"
+   ],
+   "c": 1,
+   "d": "Todos los demás planetas tienen al menos una luna.",
+   "tp": "¿Qué par de planetas no tiene ninguna luna? ¿Marte y Tierra, Mercurio y Venus, Júpiter y Saturno o Urano y Neptuno?",
+   "tr": "¡Mercurio y Venus!",
+   "td": "Todos los demás planetas tienen al menos una luna."
+  },
+  {
+   "n": 59,
+   "tema": "geografía",
+   "p": "¿Desde qué territorio de Sudamérica despegan cohetes europeos como el Ariane?",
+   "o": [
+    "Surinam",
+    "Guayana Francesa",
+    "Paraguay",
+    "Uruguay"
+   ],
+   "c": 1,
+   "d": "La base de Kourou está cerca del ecuador, donde el giro de la Tierra da un empujón extra a los cohetes.",
+   "tp": "¿Desde qué territorio de Sudamérica despegan cohetes europeos como el Ariane? ¿Surinam, Guayana Francesa, Paraguay o Uruguay?",
+   "tr": "¡La Guayana Francesa!",
+   "td": "La base de Kourou está cerca del ecuador, donde el giro de la Tierra da un empujón extra a los cohetes."
+  },
+  {
+   "n": 60,
+   "tema": "espacio",
+   "p": "¿Qué planeta descubrió el astrónomo William Herschel con su telescopio, en 1781?",
+   "o": [
+    "Urano",
+    "Saturno",
+    "Marte",
+    "Júpiter"
+   ],
+   "c": 0,
+   "d": "Herschel quiso llamarlo «Georgio», en honor al rey de Inglaterra.",
+   "tp": "¿Qué planeta descubrió el astrónomo William Herschel con su telescopio, en mil setecientos ochenta y uno? ¿Urano, Saturno, Marte o Júpiter?",
+   "tr": "¡Urano!",
+   "td": "Herschel quiso llamarlo «Georgio», en honor al rey de Inglaterra.",
+   "o_fotos": [
+    {
+     "q": "Uranus planet Voyager 2",
+     "src": "cm",
+     "must": "Uranus",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Saturn planet Cassini",
+     "src": "cm",
+     "must": "Saturn",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Mars planet Hubble",
+     "src": "cm",
+     "must": "Mars",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Jupiter planet Cassini",
+     "src": "cm",
+     "must": "Jupiter",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 61,
+   "tema": "espacio",
+   "p": "¿Qué luna de Saturno lanza chorros de agua helada desde su polo sur?",
+   "o": [
+    "Titán",
+    "Encélado",
+    "Ganímedes",
+    "Europa"
+   ],
+   "c": 1,
+   "d": "Los chorros de Encélado salen de un océano oculto bajo su hielo y alimentan uno de los anillos de Saturno.",
+   "tp": "¿Qué luna de Saturno lanza chorros de agua helada desde su polo sur? ¿Titán, Encélado, Ganímedes o Europa?",
+   "tr": "¡Encélado!",
+   "td": "Los chorros de Encélado salen de un océano oculto bajo su hielo y alimentan uno de los anillos de Saturno.",
+   "o_fotos": [
+    {
+     "q": "Titan moon Cassini",
+     "src": "cm",
+     "must": "Titan",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Enceladus Cassini",
+     "src": "cm",
+     "must": "Enceladus",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Ganymede moon Galileo",
+     "src": "cm",
+     "must": "Ganymede",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Europa moon Galileo",
+     "src": "cm",
+     "must": "Europa",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 62,
+   "tema": "espacio",
+   "p": "¿Hacia dónde apunta siempre la cola de un cometa?",
+   "o": [
+    "Hacia el Sol",
+    "Hacia la Tierra",
+    "Lejos del Sol",
+    "Hacia arriba"
+   ],
+   "c": 2,
+   "d": "El viento solar empuja el gas y el polvo, incluso cuando el cometa se aleja del Sol.",
+   "tp": "¿Hacia dónde apunta siempre la cola de un cometa? ¿Hacia el Sol, Hacia la Tierra, Lejos del Sol o Hacia arriba?",
+   "tr": "¡Lejos del Sol!",
+   "td": "El viento solar empuja el gas y el polvo, incluso cuando el cometa se aleja del Sol."
+  },
+  {
+   "n": 63,
+   "tema": "espacio",
+   "p": "¿Qué lluvia de estrellas de agosto es conocida como «las lágrimas de San Lorenzo»?",
+   "o": [
+    "Gemínidas",
+    "Leónidas",
+    "Líridas",
+    "Perseidas"
+   ],
+   "c": 3,
+   "d": "Las Perseidas son restos de un cometa que cruzan la atmósfera y se ven como rayas de luz.",
+   "tp": "¿Qué lluvia de estrellas de agosto es conocida como «las lágrimas de San Lorenzo»? ¿Gemínidas, Leónidas, Líridas o Perseidas?",
+   "tr": "¡Las Perseidas!",
+   "td": "Las Perseidas son restos de un cometa que cruzan la atmósfera y se ven como rayas de luz."
+  },
+  {
+   "n": 64,
+   "tema": "espacio",
+   "p": "¿Cómo se llama la capa externa del Sol, que se ve como un halo en los eclipses totales?",
+   "o": [
+    "Corona",
+    "Fotosfera",
+    "Mancha solar",
+    "Cráter"
+   ],
+   "c": 0,
+   "d": "La corona es más caliente que la superficie del Sol: ¡supera el millón de grados!",
+   "tp": "¿Cómo se llama la capa externa del Sol, que se ve como un halo en los eclipses totales? ¿Corona, Fotosfera, Mancha solar o Cráter?",
+   "tr": "¡La corona!",
+   "td": "La corona es más caliente que la superficie del Sol: ¡supera el millón de grados!",
+   "img_q": "solar corona total eclipse",
+   "img_modo": "revela"
+  },
+  {
+   "n": 65,
+   "tema": "espacio",
+   "p": "¿Cómo se llama la gigantesca explosión con la que mueren algunas estrellas muy grandes?",
+   "o": [
+    "Nebulosa",
+    "Cometa",
+    "Eclipse",
+    "Supernova"
+   ],
+   "c": 3,
+   "d": "Una supernova puede brillar tanto como toda una galaxia durante unos días.",
+   "tp": "¿Cómo se llama la gigantesca explosión con la que mueren algunas estrellas muy grandes? ¿Nebulosa, Cometa, Eclipse o Supernova?",
+   "tr": "¡Una supernova!",
+   "td": "Una supernova puede brillar tanto como toda una galaxia durante unos días.",
+   "img_q": "Crab Nebula",
+   "img_modo": "revela"
+  },
+  {
+   "n": 66,
+   "tema": "espacio",
+   "ronda": "misteriosa",
+   "p": "¿Qué planeta enano es este, con una gran región clara en forma de corazón?",
+   "o": [
+    "Ceres",
+    "Eris",
+    "Plutón",
+    "Makemake"
+   ],
+   "c": 2,
+   "img_q": "Pluto New Horizons heart",
+   "img_modo": "pregunta",
+   "d": "Plutón fue considerado un planeta desde 1930 hasta 2006.",
+   "tp": "¿Qué planeta enano es este, con una gran región clara en forma de corazón? ¿Ceres, Eris, Plutón o Makemake?",
+   "tr": "¡Plutón!",
+   "td": "Plutón fue considerado un planeta desde mil novecientos treinta hasta dos mil seis."
+  },
+  {
+   "n": 67,
+   "tema": "geografía",
+   "ronda": "misteriosa",
+   "p": "¿En qué país está este cráter de casi 1.200 metros de ancho, hecho por un meteorito?",
+   "o": [
+    "México",
+    "Australia",
+    "EE. UU.",
+    "Perú"
+   ],
+   "c": 2,
+   "img_q": "Meteor Crater Arizona",
+   "img_modo": "pregunta",
+   "d": "El cráter de Arizona se formó hace unos 50.000 años por un meteorito de hierro.",
+   "tp": "¿En qué país está este cráter de casi mil doscientos metros de ancho, hecho por un meteorito? ¿México, Australia, Estados Unidos o Perú?",
+   "tr": "¡Estados Unidos!",
+   "td": "El cráter de Arizona se formó hace unos cincuenta mil años por un meteorito de hierro."
+  },
+  {
+   "n": 68,
+   "tema": "espacio",
+   "ronda": "misteriosa",
+   "p": "¿Qué aparato es este, que da vueltas alrededor de la Tierra y envía señales?",
+   "o": [
+    "Un submarino",
+    "Un tractor",
+    "Un satélite",
+    "Un globo"
+   ],
+   "c": 2,
+   "img_q": "artificial satellite in orbit",
+   "img_modo": "pregunta",
+   "d": "Hay miles de satélites en órbita: nos dan GPS, televisión, mapas y pronóstico del tiempo.",
+   "tp": "¿Qué aparato es este, que da vueltas alrededor de la Tierra y envía señales? ¿Un submarino, Un tractor, Un satélite o Un globo?",
+   "tr": "¡Un satélite!",
+   "td": "Hay miles de satélites en órbita: nos dan GPS, televisión, mapas y pronóstico del tiempo."
+  },
+  {
+   "n": 69,
+   "tema": "espacio",
+   "p": "¿Qué edad tiene el Sol, aproximadamente?",
+   "o": [
+    "4.600 millones de años",
+    "460 millones de años",
+    "46 millones de años",
+    "4.600 años"
+   ],
+   "c": 0,
+   "d": "Al Sol le queda más o menos la mitad de su vida: ¡unos 5.000 millones de años más!",
+   "tp": "¿Qué edad tiene el Sol, aproximadamente? ¿cuatro mil seiscientos millones de años, cuatrocientos sesenta millones de años, cuarenta y seis millones de años o cuatro mil seiscientos años?",
+   "tr": "¡Unos cuatro mil seiscientos millones de años!",
+   "td": "Al Sol le queda más o menos la mitad de su vida: ¡unos cinco mil millones de años más!"
+  },
+  {
+   "n": 70,
+   "tema": "espacio",
+   "p": "¿En qué se convertirá el Sol dentro de miles de millones de años?",
+   "o": [
+    "Agujero negro",
+    "Supernova",
+    "Gigante roja",
+    "Cometa gigante"
+   ],
+   "c": 2,
+   "d": "Se hinchará tanto que se tragará a Mercurio y a Venus, y quizá hasta a la Tierra.",
+   "tp": "¿En qué se convertirá el Sol dentro de miles de millones de años? ¿Agujero negro, Supernova, Gigante roja o Cometa gigante?",
+   "tr": "¡Una gigante roja!",
+   "td": "Se hinchará tanto que se tragará a Mercurio y a Venus, y quizá hasta a la Tierra."
+  },
+  {
+   "n": 71,
+   "tema": "ciencia",
+   "p": "¿Qué gas de los globos de fiesta se descubrió primero en el Sol?",
+   "o": [
+    "Oxígeno",
+    "Helio",
+    "Neón",
+    "Hidrógeno"
+   ],
+   "c": 1,
+   "d": "Su nombre viene de «helios», Sol en griego: ¡se halló en la luz solar antes que en la Tierra!",
+   "tp": "¿Qué gas de los globos de fiesta se descubrió primero en el Sol? ¿Oxígeno, Helio, Neón o Hidrógeno?",
+   "tr": "¡El helio!",
+   "td": "Su nombre viene de «helios», Sol en griego: ¡se halló en la luz solar antes que en la Tierra!"
+  },
+  {
+   "n": 72,
+   "tema": "mitología",
+   "p": "¿Qué diosa griega da nombre al programa Artemis, que busca volver a la Luna?",
+   "o": [
+    "Atenea",
+    "Afrodita",
+    "Hera",
+    "Artemisa"
+   ],
+   "c": 3,
+   "d": "Artemisa es la hermana gemela de Apolo, el programa que llevó al ser humano a la Luna.",
+   "tp": "¿Qué diosa griega da nombre al programa Artemis, que busca volver a la Luna? ¿Atenea, Afrodita, Hera o Artemisa?",
+   "tr": "¡Artemisa!",
+   "td": "Artemisa es la hermana gemela de Apolo, el programa que llevó al ser humano a la Luna."
+  },
+  {
+   "n": 73,
+   "tema": "historia",
+   "p": "¿Qué pueblo de México y Centroamérica calculó con gran precisión los ciclos de Venus?",
+   "o": [
+    "Los vikingos",
+    "Los mayas",
+    "Los mongoles",
+    "Los celtas"
+   ],
+   "c": 1,
+   "d": "En el Códice de Dresde, los mayas anotaron los ciclos de Venus y predijeron eclipses.",
+   "tp": "¿Qué pueblo de México y Centroamérica calculó con gran precisión los ciclos de Venus? ¿Los vikingos, Los mayas, Los mongoles o Los celtas?",
+   "tr": "¡Los mayas!",
+   "td": "En el Códice de Dresde, los mayas anotaron los ciclos de Venus y predijeron eclipses."
+  },
+  {
+   "n": 74,
+   "tema": "perú",
+   "p": "¿Qué animal andino representa la constelación oscura «Yacana» de la Vía Láctea?",
+   "o": [
+    "La llama",
+    "El cóndor",
+    "El puma",
+    "La vizcacha"
+   ],
+   "c": 0,
+   "d": "Los incas veían animales en las nubes oscuras de la Vía Láctea, como la llama con su cría.",
+   "tp": "¿Qué animal andino representa la constelación oscura «Yacana» de la Vía Láctea? ¿La llama, El cóndor, El puma o La vizcacha?",
+   "tr": "¡La llama!",
+   "td": "Los incas veían animales en las nubes oscuras de la Vía Láctea, como la llama con su cría."
+  },
+  {
+   "n": 75,
+   "tema": "espacio",
+   "p": "¿Qué estrella marca el norte y casi no se mueve en el cielo del hemisferio norte?",
+   "o": [
+    "Sirio",
+    "Vega",
+    "Estrella Polar",
+    "Antares"
+   ],
+   "c": 2,
+   "d": "Está casi sobre el polo norte celeste, pero no se ve desde el Perú ni desde el hemisferio sur.",
+   "tp": "¿Qué estrella marca el norte y casi no se mueve en el cielo del hemisferio norte? ¿Sirio, Vega, Estrella Polar o Antares?",
+   "tr": "¡La Estrella Polar!",
+   "td": "Está casi sobre el polo norte celeste, pero no se ve desde el Perú ni desde el hemisferio sur."
+  },
+  {
+   "n": 76,
+   "tema": "espacio",
+   "p": "¿En qué país está el Observatorio Paranal, con cuatro telescopios gigantes?",
+   "o": [
+    "Perú",
+    "Chile",
+    "Argentina",
+    "México"
+   ],
+   "c": 1,
+   "d": "Cada uno de sus telescopios principales tiene un espejo de más de ocho metros.",
+   "tp": "¿En qué país está el Observatorio Paranal, con cuatro telescopios gigantes? ¿Perú, Chile, Argentina o México?",
+   "tr": "¡Chile!",
+   "td": "Cada uno de sus telescopios principales tiene un espejo de más de ocho metros.",
+   "o_fotos": [
+    {
+     "flag": "pe"
+    },
+    {
+     "flag": "cl"
+    },
+    {
+     "flag": "ar"
+    },
+    {
+     "flag": "mx"
+    }
+   ]
+  },
+  {
+   "n": 77,
+   "tema": "espacio",
+   "p": "¿En qué volcán de Hawái hay más de diez telescopios gigantes, gracias a su cielo limpio?",
+   "o": [
+    "Mauna Kea",
+    "Vesubio",
+    "Monte Fuji",
+    "Cotopaxi"
+   ],
+   "c": 0,
+   "d": "Mauna Kea mide más de 10.000 metros si se mide desde el fondo del océano.",
+   "tp": "¿En qué volcán de Hawái hay más de diez telescopios gigantes, gracias a su cielo limpio? ¿Mauna Kea, Vesubio, Monte Fuji o Cotopaxi?",
+   "tr": "¡Mauna Kea!",
+   "td": "Mauna Kea mide más de diez mil metros si se mide desde el fondo del océano.",
+   "o_fotos": [
+    {
+     "q": "Mauna Kea summit",
+     "src": "cm",
+     "must": "Mauna",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Mount Vesuvius",
+     "src": "cm",
+     "must": "Vesuvius",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Mount Fuji",
+     "src": "cm",
+     "must": "Fuji",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Cotopaxi volcano",
+     "src": "cm",
+     "must": "Cotopaxi",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 78,
+   "tema": "perú",
+   "p": "¿Cómo se llama el antiguo observatorio solar de trece torres, en la costa de Áncash, Perú?",
+   "o": [
+    "Chankillo",
+    "Caral",
+    "Sipán",
+    "Chavín"
+   ],
+   "c": 0,
+   "d": "Las 13 torres de Chankillo marcaban la salida del Sol durante el año; tiene unos 2.300 años.",
+   "tp": "¿Cómo se llama el antiguo observatorio solar de trece torres, en la costa de Áncash, Perú? ¿Chankillo, Caral, Sipán o Chavín?",
+   "tr": "¡Chankillo!",
+   "td": "Las trece torres de Chankillo marcaban la salida del Sol durante el año; tiene unos dos mil trescientos años.",
+   "img_q": "Chankillo thirteen towers",
+   "img_modo": "revela"
+  },
+  {
+   "n": 79,
+   "tema": "perú",
+   "p": "¿Qué institución peruana, creada en 1974, se ocupa de los asuntos espaciales del país?",
+   "o": [
+    "SENAMHI",
+    "SUNAT",
+    "CONIDA",
+    "INDECOPI"
+   ],
+   "c": 2,
+   "d": "En 2016 el Perú puso en órbita su primer satélite de observación, el PerúSAT-1.",
+   "tp": "¿Qué institución peruana, creada en mil novecientos setenta y cuatro, se ocupa de los asuntos espaciales del país? ¿Senamhi, Sunat, Conida o Indecopi?",
+   "tr": "¡La CONIDA!",
+   "td": "En dos mil dieciséis el Perú puso en órbita su primer satélite de observación, el PerúSAT uno."
+  },
+  {
+   "n": 80,
+   "tema": "espacio",
+   "p": "¿De qué país es Rodolfo Neri Vela, que viajó en un transbordador espacial en 1985?",
+   "o": [
+    "Colombia",
+    "México",
+    "Argentina",
+    "Perú"
+   ],
+   "c": 1,
+   "d": "Fue el primer mexicano en viajar al espacio y ayudó a poner en órbita un satélite de comunicaciones.",
+   "tp": "¿De qué país es Rodolfo Neri Vela, que viajó en un transbordador espacial en mil novecientos ochenta y cinco? ¿Colombia, México, Argentina o Perú?",
+   "tr": "¡México!",
+   "td": "Fue el primer mexicano en viajar al espacio y ayudó a poner en órbita un satélite de comunicaciones.",
+   "o_fotos": [
+    {
+     "flag": "co"
+    },
+    {
+     "flag": "mx"
+    },
+    {
+     "flag": "ar"
+    },
+    {
+     "flag": "pe"
+    }
+   ]
+  },
+  {
+   "n": 81,
+   "tema": "espacio",
+   "ronda": "vf",
+   "p": "Júpiter, Saturno, Urano y Neptuno tienen anillos, no solo Saturno.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "d": "Los anillos de Saturno son los más grandes y brillantes; los de los otros planetas son más delgados y oscuros.",
+   "tp": "¿Verdadero o falso? Júpiter, Saturno, Urano y Neptuno tienen anillos, no solo Saturno.",
+   "tr": "¡Verdadero! Los cuatro planetas gigantes tienen anillos.",
+   "td": "Los anillos de Saturno son los más grandes y brillantes; los de los otros planetas son más delgados y oscuros."
+  },
+  {
+   "n": 82,
+   "tema": "espacio",
+   "ronda": "vf",
+   "p": "El Sol es la estrella más grande del universo.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "Hay estrellas cientos de veces más anchas que el Sol, como Betelgeuse.",
+   "tp": "¿Verdadero o falso? El Sol es la estrella más grande del universo.",
+   "tr": "¡Falso! Hay estrellas muchísimo más grandes que el Sol.",
+   "td": "Hay estrellas cientos de veces más anchas que el Sol, como Betelgeuse."
+  },
+  {
+   "n": 83,
+   "tema": "espacio",
+   "ronda": "vf",
+   "p": "En Marte los atardeceres se ven de color azul.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "d": "El polvo marciano deja pasar la luz azul cerca del Sol, y el atardecer se ve celeste.",
+   "tp": "¿Verdadero o falso? En Marte los atardeceres se ven de color azul.",
+   "tr": "¡Verdadero! Los atardeceres de Marte son azulados.",
+   "td": "El polvo marciano deja pasar la luz azul cerca del Sol, y el atardecer se ve celeste."
+  },
+  {
+   "n": 84,
+   "tema": "animales",
+   "p": "¿Qué insecto fue el primer animal enviado al espacio, en un cohete de 1947?",
+   "o": [
+    "La hormiga",
+    "La abeja",
+    "La mosca de la fruta",
+    "La mariposa"
+   ],
+   "c": 2,
+   "d": "Los científicos querían saber cómo afectaban la altura y la radiación a los seres vivos.",
+   "tp": "¿Qué insecto fue el primer animal enviado al espacio, en un cohete de mil novecientos cuarenta y siete? ¿La hormiga, La abeja, La mosca de la fruta o La mariposa?",
+   "tr": "¡La mosca de la fruta!",
+   "td": "Los científicos querían saber cómo afectaban la altura y la radiación a los seres vivos.",
+   "o_fotos": [
+    {
+     "q": "ant",
+     "src": "px"
+    },
+    {
+     "q": "honey bee",
+     "src": "px"
+    },
+    {
+     "q": "fruit fly Drosophila melanogaster",
+     "src": "cm",
+     "must": "Drosophila",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "butterfly",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 85,
+   "tema": "animales",
+   "p": "¿Qué animales dieron la vuelta a la Luna en 1968, antes que cualquier persona?",
+   "o": [
+    "Perros",
+    "Conejos",
+    "Tortugas",
+    "Monos"
+   ],
+   "c": 2,
+   "d": "Las tortugas viajaron en la nave soviética Zond 5 y regresaron a la Tierra con vida.",
+   "tp": "¿Qué animales dieron la vuelta a la Luna en mil novecientos sesenta y ocho, antes que cualquier persona? ¿Perros, Conejos, Tortugas o Monos?",
+   "tr": "¡Unas tortugas!",
+   "td": "Las tortugas viajaron en la nave soviética Zond cinco y regresaron a la Tierra con vida.",
+   "o_fotos": [
+    {
+     "q": "dog",
+     "src": "px"
+    },
+    {
+     "q": "rabbit",
+     "src": "px"
+    },
+    {
+     "q": "tortoise",
+     "src": "px"
+    },
+    {
+     "q": "monkey",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 86,
+   "tema": "espacio",
+   "p": "¿Cómo se formó la Luna, según la teoría más aceptada?",
+   "o": [
+    "Salió de un volcán",
+    "Era un cometa gigante",
+    "Por el choque de un planeta",
+    "Se desprendió de Marte"
+   ],
+   "c": 2,
+   "d": "Hace más de 4.000 millones de años, un cuerpo del tamaño de Marte chocó con la Tierra.",
+   "tp": "¿Cómo se formó la Luna, según la teoría más aceptada? ¿Salió de un volcán, Era un cometa gigante, Por el choque de un planeta o Se desprendió de Marte?",
+   "tr": "¡Por el choque de un planeta!",
+   "td": "Hace más de cuatro mil millones de años, un cuerpo del tamaño de Marte chocó con la Tierra."
+  },
+  {
+   "n": 87,
+   "tema": "espacio",
+   "p": "¿Cuánto tarda la luz en viajar de la Luna a la Tierra?",
+   "o": [
+    "Ocho minutos",
+    "Algo más de un segundo",
+    "Un día",
+    "Una hora"
+   ],
+   "c": 1,
+   "d": "Cuando hablas con un astronauta en la Luna, su voz tarda un poquito más de un segundo en llegar.",
+   "tp": "¿Cuánto tarda la luz en viajar de la Luna a la Tierra? ¿Ocho minutos, Algo más de un segundo, Un día o Una hora?",
+   "tr": "¡Algo más de un segundo!",
+   "td": "Cuando hablas con un astronauta en la Luna, su voz tarda un poquito más de un segundo en llegar."
+  },
+  {
+   "n": 88,
+   "tema": "espacio",
+   "p": "¿Qué misión de 1972 fue la última del programa Apolo en llegar a la Luna?",
+   "o": [
+    "Apolo 11",
+    "Apolo 17",
+    "Apolo 13",
+    "Apolo 15"
+   ],
+   "c": 1,
+   "d": "Apolo 17 llevó a un geólogo a la Luna y trajo muchas rocas para estudiar.",
+   "tp": "¿Qué misión de mil novecientos setenta y dos fue la última del programa Apolo en llegar a la Luna? ¿Apolo once, Apolo diecisiete, Apolo trece o Apolo quince?",
+   "tr": "¡El Apolo diecisiete!",
+   "td": "Apolo diecisiete llevó a un geólogo a la Luna y trajo muchas rocas para estudiar.",
+   "img_q": "Apollo 17 lunar surface",
+   "img_modo": "revela"
+  },
+  {
+   "n": 89,
+   "tema": "historia",
+   "p": "¿Qué círculo de piedras de Inglaterra se alinea con el Sol en el solsticio de verano?",
+   "o": [
+    "Los moáis",
+    "El Coliseo",
+    "Stonehenge",
+    "La Esfinge"
+   ],
+   "c": 2,
+   "d": "Se empezó a construir hace unos 5.000 años, casi al mismo tiempo que las primeras pirámides de Egipto.",
+   "tp": "¿Qué círculo de piedras de Inglaterra se alinea con el Sol en el solsticio de verano? ¿Los moáis, El Coliseo, Stonehenge o La Esfinge?",
+   "tr": "¡Stonehenge!",
+   "td": "Se empezó a construir hace unos cinco mil años, casi al mismo tiempo que las primeras pirámides de Egipto.",
+   "o_fotos": [
+    {
+     "q": "Moai Easter Island",
+     "src": "cm",
+     "must": "Moai",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Colosseum Rome",
+     "src": "cm",
+     "must": "Colosseum",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Stonehenge",
+     "src": "cm",
+     "must": "Stonehenge",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Great Sphinx of Giza",
+     "src": "cm",
+     "must": "Sphinx",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 90,
+   "tema": "espacio",
+   "p": "¿Cuánto dura, más o menos, una estación del año en Urano?",
+   "o": [
+    "Tres meses",
+    "Un año",
+    "Unos 21 años",
+    "Unos 5 años"
+   ],
+   "c": 2,
+   "d": "Un año en Urano dura 84 años terrestres, así que cada estación es larguísima.",
+   "tp": "¿Cuánto dura, más o menos, una estación del año en Urano? ¿Tres meses, Un año, Unos veintiún años o Unos cinco años?",
+   "tr": "¡Unos veintiún años!",
+   "td": "Un año en Urano dura ochenta y cuatro años terrestres, así que cada estación es larguísima."
+  },
+  {
+   "n": 91,
+   "tema": "espacio",
+   "p": "¿Cuál de estos planetas NO tiene superficie sólida, porque es una enorme bola de gas?",
+   "o": [
+    "Marte",
+    "Venus",
+    "Mercurio",
+    "Júpiter"
+   ],
+   "c": 3,
+   "d": "Si cayeras en Júpiter, te hundirías en capas de gas cada vez más densas.",
+   "tp": "¿Cuál de estos planetas NO tiene superficie sólida, porque es una enorme bola de gas? ¿Marte, Venus, Mercurio o Júpiter?",
+   "tr": "¡Júpiter!",
+   "td": "Si cayeras en Júpiter, te hundirías en capas de gas cada vez más densas.",
+   "o_fotos": [
+    {
+     "q": "Mars planet Hubble",
+     "src": "cm",
+     "must": "Mars",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Venus planet Mariner 10",
+     "src": "cm",
+     "must": "Venus",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Mercury planet MESSENGER",
+     "src": "cm",
+     "must": "Mercury",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Jupiter planet Cassini",
+     "src": "cm",
+     "must": "Jupiter",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ]
+  },
+  {
+   "n": 92,
+   "tema": "ciencia",
+   "p": "¿Cuánto recorre la luz en un solo segundo?",
+   "o": [
+    "3.000 km",
+    "30.000 km",
+    "300 km",
+    "300.000 km"
+   ],
+   "c": 3,
+   "d": "Con esa velocidad daría siete vueltas y media a la Tierra en un segundo.",
+   "tp": "¿Cuánto recorre la luz en un solo segundo? ¿tres mil kilómetros, treinta mil kilómetros, trescientos kilómetros o trescientos mil kilómetros?",
+   "tr": "¡Trescientos mil kilómetros!",
+   "td": "Con esa velocidad daría siete vueltas y media a la Tierra en un segundo."
+  },
+  {
+   "n": 93,
+   "tema": "espacio",
+   "p": "¿Cuántos años terrestres dura un año en Neptuno?",
+   "o": [
+    "12",
+    "29",
+    "84",
+    "Casi 165"
+   ],
+   "c": 3,
+   "d": "Neptuno completó su primera vuelta al Sol desde su descubrimiento, en 1846, recién en 2011.",
+   "tp": "¿Cuántos años terrestres dura un año en Neptuno? ¿Doce, Veintinueve, Ochenta y cuatro o Casi ciento sesenta y cinco?",
+   "tr": "¡Casi ciento sesenta y cinco!",
+   "td": "Neptuno completó su primera vuelta al Sol desde su descubrimiento, en mil ochocientos cuarenta y seis, recién en dos mil once."
+  },
+  {
+   "n": 94,
+   "tema": "espacio",
+   "p": "¿Cómo se llama la zona de cuerpos helados que rodea el sistema solar más allá de Neptuno?",
+   "o": [
+    "Cinturón de Orión",
+    "Nube de Magallanes",
+    "Cinturón de Venus",
+    "Cinturón de Kuiper"
+   ],
+   "c": 3,
+   "d": "Allí viven Plutón y otros planetas enanos, y nacen muchos cometas.",
+   "tp": "¿Cómo se llama la zona de cuerpos helados que rodea el sistema solar más allá de Neptuno? ¿Cinturón de Orión, Nube de Magallanes, Cinturón de Venus o Cinturón de Kuiper?",
+   "tr": "¡El cinturón de Kuiper!",
+   "td": "Allí viven Plutón y otros planetas enanos, y nacen muchos cometas."
+  },
+  {
+   "n": 95,
+   "tema": "espacio",
+   "p": "¿Qué misión de 1968 tomó la foto de la Tierra «saliendo» sobre el horizonte lunar?",
+   "o": [
+    "Apolo 10",
+    "Apolo 11",
+    "Apolo 13",
+    "Apolo 8"
+   ],
+   "c": 3,
+   "d": "La foto «Salida de la Tierra» ayudó a mucha gente a ver nuestro planeta como un hogar frágil.",
+   "tp": "¿Qué misión de mil novecientos sesenta y ocho tomó la foto de la Tierra «saliendo» sobre el horizonte lunar? ¿Apolo diez, Apolo once, Apolo trece o Apolo ocho?",
+   "tr": "¡El Apolo ocho!",
+   "td": "La foto «Salida de la Tierra» ayudó a mucha gente a ver nuestro planeta como un hogar frágil.",
+   "img_q": "Earthrise Apollo 8",
+   "img_modo": "revela"
+  },
+  {
+   "n": 96,
+   "tema": "espacio",
+   "p": "¿En qué año se mostró la primera imagen real de un agujero negro?",
+   "o": [
+    "2001",
+    "1990",
+    "2019",
+    "2010"
+   ],
+   "c": 2,
+   "d": "La imagen mostró el agujero negro de la galaxia M87, a unos 55 millones de años luz.",
+   "tp": "¿En qué año se mostró la primera imagen real de un agujero negro? ¿dos mil uno, mil novecientos noventa, dos mil diecinueve o dos mil diez?",
+   "tr": "¡En dos mil diecinueve!",
+   "td": "La imagen mostró el agujero negro de la galaxia M ochenta y siete, a unos cincuenta y cinco millones de años luz.",
+   "img_q": "M87 black hole Event Horizon Telescope",
+   "img_modo": "revela"
+  },
+  {
+   "n": 97,
+   "tema": "espacio",
+   "p": "¿Cuánta masa del sistema solar tiene el Sol, más o menos?",
+   "o": [
+    "La mitad",
+    "Casi toda (99,8 %)",
+    "Una cuarta parte",
+    "Un diez por ciento"
+   ],
+   "c": 1,
+   "d": "Júpiter tiene casi todo el resto, y la Tierra es apenas una pizca.",
+   "tp": "¿Cuánta masa del sistema solar tiene el Sol, más o menos? ¿La mitad, Casi toda, noventa y nueve coma ocho por ciento, Una cuarta parte o Un diez por ciento?",
+   "tr": "¡Casi toda!",
+   "td": "Júpiter tiene casi todo el resto, y la Tierra es apenas una pizca."
+  },
+  {
+   "n": 98,
+   "tema": "espacio",
+   "p": "¿Qué cosmonauta soviético hizo la primera caminata espacial, en 1965?",
+   "o": [
+    "Alexéi Leónov",
+    "Yuri Gagarin",
+    "Neil Armstrong",
+    "Alan Shepard"
+   ],
+   "c": 0,
+   "d": "Leónov salió de su nave sujeto por un cable y, al volver, casi no cabía por la escotilla.",
+   "tp": "¿Qué cosmonauta soviético hizo la primera caminata espacial, en mil novecientos sesenta y cinco? ¿Alexéi Leónov, Yuri Gagarin, Neil Armstrong o Alan Shepard?",
+   "tr": "¡Alexéi Leónov!",
+   "td": "Leónov salió de su nave sujeto por un cable y, al volver, casi no cabía por la escotilla."
+  },
+  {
+   "n": 99,
+   "tema": "espacio",
+   "p": "¿A qué distancia de la Tierra, más o menos, trabaja el telescopio espacial James Webb?",
+   "o": [
+    "1,5 millones de km",
+    "400 km",
+    "384.000 km",
+    "150 millones de km"
+   ],
+   "c": 0,
+   "d": "Está unas cuatro veces más lejos que la Luna, en un punto donde la gravedad lo mantiene estable.",
+   "tp": "¿A qué distancia de la Tierra, más o menos, trabaja el telescopio espacial James Webb? ¿un millón y medio de kilómetros, cuatrocientos kilómetros, trescientos ochenta y cuatro mil kilómetros o ciento cincuenta millones de kilómetros?",
+   "tr": "¡A millón y medio de kilómetros!",
+   "td": "Está unas cuatro veces más lejos que la Luna, en un punto donde la gravedad lo mantiene estable.",
+   "img_q": "James Webb Space Telescope",
+   "img_modo": "revela"
+  },
+  {
+   "n": 100,
+   "tema": "espacio",
+   "p": "¿Qué divulgador llamó «un punto azul pálido» a la Tierra, en una famosa foto de 1990?",
+   "o": [
+    "Stephen Hawking",
+    "Carl Sagan",
+    "Albert Einstein",
+    "Galileo Galilei"
+   ],
+   "c": 1,
+   "d": "La Voyager 1 la fotografió como un puntito, desde unos 6.000 millones de kilómetros.",
+   "tp": "¿Qué divulgador llamó «un punto azul pálido» a la Tierra, en una famosa foto de mil novecientos noventa? ¿Stephen Hawking, Carl Sagan, Albert Einstein o Galileo Galilei?",
+   "tr": "¡Carl Sagan!",
+   "td": "La Voyager uno la fotografió como un puntito, desde unos seis mil millones de kilómetros.",
+   "img_q": "Pale Blue Dot Voyager 1",
+   "img_modo": "revela"
+  }
+ ],
+ "extra_tts": {
+  "an_tema": [
+   "anunciador",
+   "Hoy jugamos: ¡el espacio, con planetas, estrellas y astronautas!"
+  ],
+  "pr_intro": [
+   "presentador",
+   "¡Hola, familia! Hoy despegamos hacia el espacio con cien preguntas de planetas, cohetes y astronautas. ¿Llegarán a la última sin perderse entre las estrellas?"
+  ],
+  "co_intro": [
+   "copresentadora",
+   "Hay lunas con chorros de hielo, un conejo en la Luna y hasta tortugas astronautas. ¡MAX ya se puso su casco, aunque sea de cartón!"
+  ],
+  "co_fama": [
+   "copresentadora",
+   "¡Aplausos para los mejores jugadores del episodio anterior! Sus nombres brillan en el ranking de la pantalla."
+  ],
+  "charla05_pr": [
+   "presentador",
+   "¡Constelaciones, órbitas y astronautas flotando! Yo ya me siento en gravedad cero."
+  ],
+  "charla05_co": [
+   "copresentadora",
+   "Tus tornillos seguirían en el suelo, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla10_pr": [
+   "presentador",
+   "¿Sistema solar o sistema escolar? ¡Casi me equivoco, y eso que soy un robot!"
+  ],
+  "charla10_co": [
+   "copresentadora",
+   "Cuidado, MAX. Ahora vienen tres fotos misteriosas del cielo que se aclaran con el reloj. ¡Atentos!"
+  ],
+  "charla15_pr": [
+   "presentador",
+   "¡Neptuno, Cabo Cañaveral y una aurora de colores! Hoy el cielo está de fiesta."
+  ],
+  "charla15_co": [
+   "copresentadora",
+   "Y todavía faltan muchas estrellas, MAX. Familia, ¿cómo va su puntaje?"
+  ],
+  "charla20_pr": [
+   "presentador",
+   "¡Un lobo aullando a la Luna y un conejo escondido en ella! Yo busco al conejo."
+  ],
+  "charla20_co": [
+   "copresentadora",
+   "Mira bien las manchas, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla25_pr": [
+   "presentador",
+   "¡Dos afirmaciones del espacio y yo ya dudo hasta de mi sombra!"
+  ],
+  "charla25_co": [
+   "copresentadora",
+   "Queda una más, MAX. Familia, ¿verdadero o falso? ¡Atentos!"
+  ],
+  "charla30_pr": [
+   "presentador",
+   "¡Tortillas en el espacio, carambolas y un chimpancé astronauta! Qué menú tan raro."
+  ],
+  "charla30_co": [
+   "copresentadora",
+   "Y sin migas, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla35_pr": [
+   "presentador",
+   "¡Dormir sujeto a la pared y entrenar dos horas al día! Qué trabajo tan cansado."
+  ],
+  "charla35_co": [
+   "copresentadora",
+   "Tú no te cansas nunca, MAX. Familia, ¿cómo va su puntaje?"
+  ],
+  "charla40_pr": [
+   "presentador",
+   "¿Cinco preguntas con solo cinco segundos? Mi procesador ya está calentando motores."
+  ],
+  "charla40_co": [
+   "copresentadora",
+   "Es la ronda relámpago, MAX. Familia, ¡a toda velocidad!"
+  ],
+  "charla45_pr": [
+   "presentador",
+   "¡Qué rápido pasó todo! Hasta la luz se quedó atrás."
+  ],
+  "charla45_co": [
+   "copresentadora",
+   "Respiren un momento, familia, y abran el ranking del celular."
+  ],
+  "charla50_pr": [
+   "presentador",
+   "¡Una serpiente de sombra en una pirámide maya! Yo quiero verla en persona."
+  ],
+  "charla50_co": [
+   "copresentadora",
+   "Con tu pasaporte de robot llegas rápido, MAX. Familia, ¡a revisar el ranking!"
+  ],
+  "charla55_pr": [
+   "presentador",
+   "¡Una estación que da vueltas a velocidad de locura! Yo me mareo de solo pensarlo."
+  ],
+  "charla55_co": [
+   "copresentadora",
+   "Agárrate fuerte, MAX. Familia, ¿cómo va su puntaje?"
+  ],
+  "charla60_pr": [
+   "presentador",
+   "¡Lunas con chorros de hielo y planetas descubiertos con un telescopio! Hoy me siento astrónomo."
+  ],
+  "charla60_co": [
+   "copresentadora",
+   "Un astrónomo con tornillos, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla65_pr": [
+   "presentador",
+   "¡Supernovas, cometas y lluvias de estrellas! El cielo hoy no se aburre."
+  ],
+  "charla65_co": [
+   "copresentadora",
+   "Y ahora vienen otras tres fotos misteriosas, MAX. Familia, ¡abran bien los ojos!"
+  ],
+  "charla70_pr": [
+   "presentador",
+   "¡Un Sol que será gigante roja! Por suerte falta muchísimo para eso."
+  ],
+  "charla70_co": [
+   "copresentadora",
+   "Miles de millones de años, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla75_pr": [
+   "presentador",
+   "¡La llama de los incas dibujada con nubes oscuras de estrellas! Yo solo veo puntitos."
+  ],
+  "charla75_co": [
+   "copresentadora",
+   "Hay que mirar un cielo bien oscuro, MAX. Familia, ¿cómo va su puntaje?"
+  ],
+  "charla80_pr": [
+   "presentador",
+   "¡Observatorios en Chile y en un volcán de Hawái! Qué mirada tan larga."
+  ],
+  "charla80_co": [
+   "copresentadora",
+   "Y ahora vienen tres afirmaciones, MAX. Familia, ¿verdadero o falso? ¡Atentos!"
+  ],
+  "charla85_pr": [
+   "presentador",
+   "¡Moscas y tortugas astronautas! Yo también quiero un casco."
+  ],
+  "charla85_co": [
+   "copresentadora",
+   "Calma, MAX, no tienes mascota. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla90_pr": [
+   "presentador",
+   "¡Un verano en Urano dura más de veinte años! Yo me pondría protector solar por décadas."
+  ],
+  "charla90_co": [
+   "copresentadora",
+   "Y sin playa, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla95_pr": [
+   "presentador",
+   "¡Una foto de la Tierra saliendo sobre la Luna! Yo me emociono hasta los tornillos."
+  ],
+  "charla95_co": [
+   "copresentadora",
+   "Quedan cinco, MAX. Familia, ¡concentración total para el final!"
+  ],
+  "pr_cierre": [
+   "presentador",
+   "¡Aterrizamos, familia! Cuéntennos en los comentarios cuántas respondieron bien y cuál fue su puntaje. ¡Gracias por jugar!"
+  ]
+ },
+ "fotos_miniatura": [
+  [
+   85,
+   2
+  ],
+  [
+   50,
+   3
+  ],
+  [
+   7,
+   0
+  ],
+  [
+   38,
+   0
+  ],
+  [
+   20,
+   3
+  ]
+ ]
 }
