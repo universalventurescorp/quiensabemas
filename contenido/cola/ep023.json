@@ -1,6 +1,6 @@
 {
  "id": "ep023",
- "fecha": "2026-11-28",
+ "fecha": "2026-12-05",
  "formato": "maraton",
  "estado": "en_proceso",
  "codigo_sala": "MARATON3",
@@ -2388,6 +2388,809 @@
    "tp": "¿Qué cultura peruana construyó Caral, una de las ciudades más antiguas de América? ¿Moche, Nasca, Caral o Wari?",
    "tr": "¡Caral!",
    "td": "Caral tiene unos cinco mil años y está en el valle de Supe, al norte de Lima."
+  },
+  {
+   "n": 121,
+   "tema": "idiomas",
+   "p": "¿De qué idioma indígena viene la palabra «chocolate»?",
+   "o": [
+    "Náhuatl",
+    "Quechua",
+    "Guaraní",
+    "Maya"
+   ],
+   "c": 0,
+   "d": "La palabra viene del náhuatl «xocolatl», que los aztecas usaban para su bebida de cacao.",
+   "tp": "¿De qué idioma indígena viene la palabra «chocolate»? ¿Náhuatl, Quechua, Guaraní o Maya?",
+   "tr": "¡Náhuatl!",
+   "td": "La palabra viene del náhuatl «xocolatl», que los aztecas usaban para su bebida de cacao."
+  },
+  {
+   "n": 122,
+   "tema": "ciencia",
+   "p": "¿Qué objeto mide el tiempo dejando caer arena de un recipiente a otro?",
+   "o": [
+    "Brújula",
+    "Reloj de arena",
+    "Termómetro",
+    "Balanza"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "compass",
+     "src": "px"
+    },
+    {
+     "q": "hourglass sand",
+     "src": "px"
+    },
+    {
+     "q": "thermometer",
+     "src": "px"
+    },
+    {
+     "q": "weighing scale",
+     "src": "px"
+    }
+   ],
+   "d": "Se usaba mucho en los barcos antiguos para medir el tiempo de guardia.",
+   "tp": "¿Qué objeto mide el tiempo dejando caer arena de un recipiente a otro? ¿Brújula, Reloj de arena, Termómetro o Balanza?",
+   "tr": "¡El reloj de arena!",
+   "td": "Se usaba mucho en los barcos antiguos para medir el tiempo de guardia."
+  },
+  {
+   "n": 123,
+   "tema": "matemáticas",
+   "p": "¿Qué número sigue en esta serie: 2, 4, 8, 16, …?",
+   "o": [
+    "24",
+    "20",
+    "32",
+    "18"
+   ],
+   "c": 2,
+   "d": "Cada número es el doble del anterior.",
+   "tp": "¿Qué número sigue en esta serie: dos, cuatro, ocho, dieciséis, …? ¿Veinticuatro, Veinte, Treinta y dos o Dieciocho?",
+   "tr": "¡Treinta y dos!",
+   "td": "Cada número es el doble del anterior."
+  },
+  {
+   "n": 124,
+   "tema": "animales",
+   "p": "¿Cómo avisan las abejas a sus compañeras dónde hay flores?",
+   "o": [
+    "Cantando",
+    "Con luces",
+    "Silbando",
+    "Con una danza"
+   ],
+   "c": 3,
+   "d": "Con movimientos en forma de ocho, la «danza del abdomen», indican dirección y distancia.",
+   "tp": "¿Cómo avisan las abejas a sus compañeras dónde hay flores? ¿Cantando, Con luces, Silbando o Con una danza?",
+   "tr": "¡Con una danza!",
+   "td": "Con movimientos en forma de ocho, la «danza del abdomen», indican dirección y distancia."
+  },
+  {
+   "n": 125,
+   "tema": "animales",
+   "p": "¿Qué felino andino, de pelaje gris y cola con anillos, es de los más raros de América?",
+   "o": [
+    "Jaguar",
+    "Gato andino",
+    "Puma",
+    "Ocelote"
+   ],
+   "c": 1,
+   "d": "Vive a más de tres mil metros de altura y casi nunca se deja ver.",
+   "tp": "¿Qué felino andino, de pelaje gris y cola con anillos, es de los más raros de América? ¿Jaguar, Gato andino, Puma o Ocelote?",
+   "tr": "¡El gato andino!",
+   "td": "Vive a más de tres mil metros de altura y casi nunca se deja ver."
+  },
+  {
+   "n": 126,
+   "tema": "animales",
+   "ronda": "misteriosa",
+   "p": "¿Qué animal de la selva es este, con una nariz como pequeña trompa?",
+   "o": [
+    "Tapir",
+    "Cerdo",
+    "Hipopótamo",
+    "Oso hormiguero"
+   ],
+   "c": 0,
+   "img_q": "tapir",
+   "img_modo": "pregunta",
+   "d": "El tapir es pariente de los caballos y los rinocerontes.",
+   "tp": "¿Qué animal de la selva es este, con una nariz como pequeña trompa? ¿Tapir, Cerdo, Hipopótamo o Oso hormiguero?",
+   "tr": "¡El tapir!",
+   "td": "El tapir es pariente de los caballos y los rinocerontes."
+  },
+  {
+   "n": 127,
+   "tema": "comida",
+   "ronda": "misteriosa",
+   "p": "¿Qué plato de masa horneada y rellena, típico de Argentina y Chile, es este?",
+   "o": [
+    "Pizza",
+    "Tortilla",
+    "Empanada",
+    "Sándwich"
+   ],
+   "c": 2,
+   "img_q": "empanadas",
+   "img_modo": "pregunta",
+   "d": "Pueden ser de carne, queso, verdura o dulce.",
+   "tp": "¿Qué plato de masa horneada y rellena, típico de Argentina y Chile, es este? ¿Pizza, Tortilla, Empanada o Sándwich?",
+   "tr": "¡La empanada!",
+   "td": "Pueden ser de carne, queso, verdura o dulce."
+  },
+  {
+   "n": 128,
+   "tema": "geografía",
+   "ronda": "misteriosa",
+   "p": "¿Qué enormes cataratas del río Zambeze, entre Zambia y Zimbabue, son estas?",
+   "o": [
+    "Cataratas del Niágara",
+    "Cataratas del Iguazú",
+    "Salto Ángel",
+    "Cataratas Victoria"
+   ],
+   "c": 3,
+   "img_q": "Victoria Falls",
+   "img_modo": "pregunta",
+   "d": "Los habitantes locales las llaman «el humo que truena».",
+   "tp": "¿Qué enormes cataratas del río Zambeze, entre Zambia y Zimbabue, son estas? ¿Cataratas del Niágara, Cataratas del Iguazú, Salto Ángel o Cataratas Victoria?",
+   "tr": "¡Las cataratas Victoria!",
+   "td": "Los habitantes locales las llaman «el humo que truena»."
+  },
+  {
+   "n": 129,
+   "tema": "naturaleza",
+   "p": "¿Qué flor, con forma de copa, es el símbolo de los Países Bajos?",
+   "o": [
+    "Tulipán",
+    "Rosa",
+    "Girasol",
+    "Orquídea"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "q": "tulips field",
+     "src": "px"
+    },
+    {
+     "q": "rose",
+     "src": "px"
+    },
+    {
+     "q": "sunflower",
+     "src": "px"
+    },
+    {
+     "q": "orchid",
+     "src": "px"
+    }
+   ],
+   "d": "En el siglo diecisiete, ¡los bulbos de tulipán llegaron a valer más que una casa!",
+   "tp": "¿Qué flor, con forma de copa, es el símbolo de los Países Bajos? ¿Tulipán, Rosa, Girasol o Orquídea?",
+   "tr": "¡El tulipán!",
+   "td": "En el siglo diecisiete, ¡los bulbos de tulipán llegaron a valer más que una casa!"
+  },
+  {
+   "n": 130,
+   "tema": "geografía",
+   "p": "¿Cuántas estrellas tiene la bandera de Estados Unidos?",
+   "o": [
+    "13",
+    "48",
+    "52",
+    "50"
+   ],
+   "c": 3,
+   "d": "Cada estrella representa un estado.",
+   "tp": "¿Cuántas estrellas tiene la bandera de Estados Unidos? ¿Trece, Cuarenta y ocho, Cincuenta y dos o Cincuenta?",
+   "tr": "¡Cincuenta!",
+   "td": "Cada estrella representa un estado."
+  },
+  {
+   "n": 131,
+   "tema": "animales",
+   "p": "¿Qué pez gigante de agua dulce de la Amazonía puede medir más de dos metros?",
+   "o": [
+    "Gorila",
+    "Mandril",
+    "Mono araña",
+    "Orangután"
+   ],
+   "c": 2,
+   "o_fotos": [
+    {
+     "q": "gorilla",
+     "src": "px"
+    },
+    {
+     "q": "mandrill",
+     "src": "px"
+    },
+    {
+     "q": "spider monkey",
+     "src": "px"
+    },
+    {
+     "q": "orangutan",
+     "src": "px"
+    }
+   ],
+   "d": "Su cola prensil sostiene todo su peso.",
+   "tp": "¿Qué pez gigante de agua dulce de la Amazonía puede medir más de dos metros? ¿Gorila, Mandril, Mono araña o Orangután?",
+   "tr": "¡El mono araña!",
+   "td": "Su cola prensil sostiene todo su peso."
+  },
+  {
+   "n": 132,
+   "tema": "ciencia",
+   "p": "¿Qué es el ámbar, esa piedra amarilla donde a veces quedan insectos atrapados?",
+   "o": [
+    "Roca volcánica",
+    "Resina fósil de árbol",
+    "Caparazón",
+    "Hueso antiguo"
+   ],
+   "c": 1,
+   "d": "Algunos ámbares tienen más de cien millones de años.",
+   "tp": "¿Qué es el ámbar, esa piedra amarilla donde a veces quedan insectos atrapados? ¿Roca volcánica, Resina fósil de árbol, Caparazón o Hueso antiguo?",
+   "tr": "¡Resina fósil de árbol!",
+   "td": "Algunos ámbares tienen más de cien millones de años."
+  },
+  {
+   "n": 133,
+   "tema": "lengua",
+   "p": "¿Cuál es el plural de la palabra «lápiz»?",
+   "o": [
+    "Lápizes",
+    "Lápiz",
+    "Lápices",
+    "Lápizs"
+   ],
+   "c": 2,
+   "d": "Si una palabra termina en z, el plural cambia la z por ces.",
+   "tp": "¿Cuál es el plural de la palabra «lápiz»? ¿Lápizes, Lápiz, Lápices o Lápizs?",
+   "tr": "¡Lápices!",
+   "td": "Si una palabra termina en z, el plural cambia la z por ces."
+  },
+  {
+   "n": 134,
+   "tema": "arte",
+   "p": "¿Cuáles son los tres colores primarios de la pintura tradicional?",
+   "o": [
+    "Verde, rosa y negro",
+    "Naranja, verde y morado",
+    "Blanco, gris y café",
+    "Rojo, azul y amarillo"
+   ],
+   "c": 3,
+   "d": "Con ellos se pueden mezclar casi todos los demás colores.",
+   "tp": "¿Cuáles son los tres colores primarios de la pintura tradicional? ¿Verde, rosa y negro, Naranja, verde y morado, Blanco, gris y café o Rojo, azul y amarillo?",
+   "tr": "¡Rojo, azul y amarillo!",
+   "td": "Con ellos se pueden mezclar casi todos los demás colores."
+  },
+  {
+   "n": 135,
+   "tema": "geografía",
+   "p": "¿Qué islas peruanas, llenas de lobos marinos y aves, se visitan en lancha desde Paracas?",
+   "o": [
+    "Islas Ballestas",
+    "Islas Galápagos",
+    "Islas Malvinas",
+    "Islas Canarias"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "q": "Islas Ballestas Paracas",
+     "src": "cm",
+     "must": "Ballestas",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Galapagos islands",
+     "src": "px"
+    },
+    {
+     "q": "Falkland islands",
+     "src": "px"
+    },
+    {
+     "q": "Canary islands",
+     "src": "px"
+    }
+   ],
+   "d": "Se las llama «las Galápagos peruanas», y allí viven pingüinos de Humboldt.",
+   "tp": "¿Qué islas peruanas, llenas de lobos marinos y aves, se visitan en lancha desde Paracas? ¿Islas Ballestas, Islas Galápagos, Islas Malvinas o Islas Canarias?",
+   "tr": "¡Las islas Ballestas!",
+   "td": "Se las llama «las Galápagos peruanas», y allí viven pingüinos de Humboldt."
+  },
+  {
+   "n": 136,
+   "tema": "ciencia",
+   "p": "¿En qué unidad se mide el volumen del sonido?",
+   "o": [
+    "Gramo",
+    "Decibelio",
+    "Metro",
+    "Litro"
+   ],
+   "c": 1,
+   "d": "Un susurro suena a unos 30 decibelios, y una moto, a más de 90.",
+   "tp": "¿En qué unidad se mide el volumen del sonido? ¿Gramo, Decibelio, Metro o Litro?",
+   "tr": "¡Decibelios!",
+   "td": "Un susurro suena a unos treinta decibelios, y una moto, a más de noventa."
+  },
+  {
+   "n": 137,
+   "tema": "cultura",
+   "p": "¿Qué prenda de cuadros usan los escoceses, parecida a una falda?",
+   "o": [
+    "Poncho",
+    "Kilt",
+    "Kimono",
+    "Sari"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "poncho",
+     "src": "px"
+    },
+    {
+     "q": "scottish kilt",
+     "src": "px"
+    },
+    {
+     "q": "kimono",
+     "src": "px"
+    },
+    {
+     "q": "sari",
+     "src": "px"
+    }
+   ],
+   "d": "Cada clan escocés tiene su propio diseño de cuadros.",
+   "tp": "¿Qué prenda de cuadros usan los escoceses, parecida a una falda? ¿Poncho, Kilt, Kimono o Sari?",
+   "tr": "¡El kilt!",
+   "td": "Cada clan escocés tiene su propio diseño de cuadros."
+  },
+  {
+   "n": 138,
+   "tema": "música",
+   "p": "¿Qué instrumento largo de viento, hecho de un tronco hueco, es tradicional de Australia?",
+   "o": [
+    "Gaita",
+    "Quena",
+    "Zampoña",
+    "Didgeridoo"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "q": "bagpipes",
+     "src": "px"
+    },
+    {
+     "q": "quena flute",
+     "src": "px"
+    },
+    {
+     "q": "panpipes",
+     "src": "px"
+    },
+    {
+     "q": "didgeridoo",
+     "src": "px"
+    }
+   ],
+   "d": "Los aborígenes lo tocan desde hace muchos siglos.",
+   "tp": "¿Qué instrumento largo de viento, hecho de un tronco hueco, es tradicional de Australia? ¿Gaita, Quena, Zampoña o Didgeridoo?",
+   "tr": "¡El didgeridoo!",
+   "td": "Los aborígenes lo tocan desde hace muchos siglos."
+  },
+  {
+   "n": 139,
+   "tema": "animales",
+   "ronda": "vf",
+   "p": "Los pingüinos pueden volar, pero solo distancias cortas.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "Los pingüinos no vuelan, pero nadan bajo el agua como si volaran.",
+   "tp": "¿Verdadero o falso? Los pingüinos pueden volar, pero solo distancias cortas.",
+   "tr": "¡Falso! Nadan, pero no vuelan.",
+   "td": "Los pingüinos no vuelan, pero nadan bajo el agua como si volaran."
+  },
+  {
+   "n": 140,
+   "tema": "animales",
+   "ronda": "vf",
+   "p": "Un pulpo puede escaparse por un espacio muy pequeño, porque no tiene huesos.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "d": "Los pulpos tienen el cuerpo blando y pueden pasar por huecos del tamaño de su ojo.",
+   "tp": "¿Verdadero o falso? Un pulpo puede escaparse por un espacio muy pequeño, porque no tiene huesos.",
+   "tr": "¡Verdadero! Pueden pasar por espacios diminutos.",
+   "td": "Los pulpos tienen el cuerpo blando y pueden pasar por huecos del tamaño de su ojo."
+  },
+  {
+   "n": 141,
+   "tema": "animales",
+   "ronda": "vf",
+   "p": "Las tortugas pueden salir de su caparazón cuando quieren.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "El caparazón es parte de su esqueleto: no pueden salirse de él, igual que nosotros no nos salimos de nuestras costillas.",
+   "tp": "¿Verdadero o falso? Las tortugas pueden salir de su caparazón cuando quieren.",
+   "tr": "¡Falso! El caparazón es parte de su cuerpo.",
+   "td": "El caparazón es parte de su esqueleto: no pueden salirse de él, igual que nosotros no nos salimos de nuestras costillas."
+  },
+  {
+   "n": 142,
+   "tema": "deportes",
+   "p": "¿Cómo se llama el golpe en béisbol que saca la pelota del campo?",
+   "o": [
+    "Jonrón",
+    "Gol",
+    "Penal",
+    "Saque"
+   ],
+   "c": 0,
+   "d": "En inglés se llama «home run» y vale una carrera por cada corredor.",
+   "tp": "¿Cómo se llama el golpe en béisbol que saca la pelota del campo? ¿Jonrón, Gol, Penal o Saque?",
+   "tr": "¡El jonrón!",
+   "td": "En inglés se llama «home run» y vale una carrera por cada corredor."
+  },
+  {
+   "n": 143,
+   "tema": "naturaleza",
+   "p": "¿Qué parte de la flor produce el polen que llevan las abejas?",
+   "o": [
+    "Pétalo",
+    "Raíz",
+    "Estambre",
+    "Tallo"
+   ],
+   "c": 2,
+   "d": "El polen viaja de flor en flor y permite que nazcan frutos y semillas.",
+   "tp": "¿Qué parte de la flor produce el polen que llevan las abejas? ¿Pétalo, Raíz, Estambre o Tallo?",
+   "tr": "¡El estambre!",
+   "td": "El polen viaja de flor en flor y permite que nazcan frutos y semillas."
+  },
+  {
+   "n": 144,
+   "tema": "matemáticas",
+   "p": "¿Cuántos minutos hay en tres horas?",
+   "o": [
+    "60",
+    "120",
+    "360",
+    "180"
+   ],
+   "c": 3,
+   "d": "Una hora tiene 60 minutos, así que tres horas son 180.",
+   "tp": "¿Cuántos minutos hay en tres horas? ¿Sesenta, Ciento veinte, Trescientos sesenta o Ciento ochenta?",
+   "tr": "¡Ciento ochenta!",
+   "td": "Una hora tiene sesenta minutos, así que tres horas son ciento ochenta."
+  },
+  {
+   "n": 145,
+   "tema": "ciencia",
+   "p": "¿Qué piedra preciosa es la más dura que existe?",
+   "o": [
+    "Rubí",
+    "Diamante",
+    "Esmeralda",
+    "Zafiro"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "ruby gemstone",
+     "src": "px"
+    },
+    {
+     "q": "diamond",
+     "src": "px"
+    },
+    {
+     "q": "emerald gemstone",
+     "src": "px"
+    },
+    {
+     "q": "sapphire gemstone",
+     "src": "px"
+    }
+   ],
+   "d": "Solo otro diamante puede rayar a un diamante.",
+   "tp": "¿Qué piedra preciosa es la más dura que existe? ¿Rubí, Diamante, Esmeralda o Zafiro?",
+   "tr": "¡El diamante!",
+   "td": "Solo otro diamante puede rayar a un diamante."
+  },
+  {
+   "n": 146,
+   "tema": "lengua",
+   "p": "¿Cómo se llaman las palabras que significan lo contrario, como «alto» y «bajo»?",
+   "o": [
+    "Sinónimos",
+    "Verbos",
+    "Antónimos",
+    "Sustantivos"
+   ],
+   "c": 2,
+   "d": "La palabra viene del griego: «anti» significa «contra».",
+   "tp": "¿Cómo se llaman las palabras que significan lo contrario, como «alto» y «bajo»? ¿Sinónimos, Verbos, Antónimos o Sustantivos?",
+   "tr": "¡Antónimos!",
+   "td": "La palabra viene del griego: «anti» significa «contra»."
+  },
+  {
+   "n": 147,
+   "tema": "idiomas",
+   "p": "¿Cómo se dice «gracias» en japonés?",
+   "o": [
+    "Arigato",
+    "Danke",
+    "Grazie",
+    "Merci"
+   ],
+   "c": 0,
+   "d": "Se dice «arigato» o, más formal, «arigato gozaimasu».",
+   "tp": "¿Cómo se dice «gracias» en japonés? ¿Arigato, Danke, Grazie o Merci?",
+   "tr": "¡Arigato!",
+   "td": "Se dice «arigato» o, más formal, «arigato gozaimasu»."
+  },
+  {
+   "n": 148,
+   "tema": "arte",
+   "p": "¿Qué cuadro de Leonardo da Vinci muestra la última cena de Jesús con sus doce apóstoles?",
+   "o": [
+    "La Gioconda",
+    "La última cena",
+    "La noche estrellada",
+    "Las Meninas"
+   ],
+   "c": 1,
+   "d": "Está pintado en la pared de un convento de Milán.",
+   "tp": "¿Qué cuadro de Leonardo da Vinci muestra la última cena de Jesús con sus doce apóstoles? ¿La Gioconda, La última cena, La noche estrellada o Las Meninas?",
+   "tr": "¡La última cena!",
+   "td": "Está pintado en la pared de un convento de Milán."
+  },
+  {
+   "n": 149,
+   "tema": "deportes",
+   "p": "¿Cómo se llaman los tres goles de un mismo jugador en un partido de fútbol?",
+   "o": [
+    "Triplete",
+    "Doblete",
+    "Tiro libre",
+    "Penalti"
+   ],
+   "c": 0,
+   "d": "En inglés también se llama «hat-trick».",
+   "tp": "¿Cómo se llaman los tres goles de un mismo jugador en un partido de fútbol? ¿Triplete, Doblete, Tiro libre o Penalti?",
+   "tr": "¡Un triplete!",
+   "td": "En inglés también se llama «hat-trick»."
+  },
+  {
+   "n": 150,
+   "tema": "animales",
+   "p": "¿Qué ave del Perú construye su nido colgando de las ramas como un bolso tejido?",
+   "o": [
+    "Cóndor",
+    "Pingüino",
+    "Oropéndola",
+    "Gaviota"
+   ],
+   "c": 2,
+   "o_fotos": [
+    {
+     "q": "andean condor",
+     "src": "px"
+    },
+    {
+     "q": "penguin",
+     "src": "px"
+    },
+    {
+     "q": "oropendola",
+     "src": "px"
+    },
+    {
+     "q": "seagull",
+     "src": "px"
+    }
+   ],
+   "d": "Sus nidos colgantes parecen largas bolsas tejidas.",
+   "tp": "¿Qué ave del Perú construye su nido colgando de las ramas como un bolso tejido? ¿Cóndor, Pingüino, Oropéndola o Gaviota?",
+   "tr": "¡La oropéndola!",
+   "td": "Sus nidos colgantes parecen largas bolsas tejidas."
+  },
+  {
+   "n": 151,
+   "tema": "geografía",
+   "ronda": "relampago",
+   "p": "¿Qué mes viene después de marzo?",
+   "o": [
+    "Mayo",
+    "Febrero",
+    "Junio",
+    "Abril"
+   ],
+   "c": 3,
+   "d": "Abril tiene treinta días.",
+   "tp": "¿Qué mes viene después de marzo? ¿Mayo, Febrero, Junio o Abril?",
+   "tr": "¡Abril!",
+   "td": "Abril tiene treinta días."
+  },
+  {
+   "n": 152,
+   "tema": "matemáticas",
+   "ronda": "relampago",
+   "p": "¿Cuántos años tiene una década?",
+   "o": [
+    "5",
+    "10",
+    "12",
+    "100"
+   ],
+   "c": 1,
+   "d": "Un siglo tiene diez décadas.",
+   "tp": "¿Cuántos años tiene una década? ¿Cinco, Diez, Doce o Cien?",
+   "tr": "¡Diez!",
+   "td": "Un siglo tiene diez décadas."
+  },
+  {
+   "n": 153,
+   "tema": "matemáticas",
+   "ronda": "relampago",
+   "p": "¿Cuántos gramos tiene medio kilo?",
+   "o": [
+    "50",
+    "250",
+    "5.000",
+    "500"
+   ],
+   "c": 3,
+   "d": "Un kilo tiene mil gramos.",
+   "tp": "¿Cuántos gramos tiene medio kilo? ¿Cincuenta, Doscientos cincuenta, Cinco mil o Quinientos?",
+   "tr": "¡Quinientos!",
+   "td": "Un kilo tiene mil gramos."
+  },
+  {
+   "n": 154,
+   "tema": "matemáticas",
+   "ronda": "relampago",
+   "p": "¿Qué número viene después del noventa y nueve?",
+   "o": [
+    "Mil",
+    "Noventa",
+    "Cien",
+    "Cincuenta"
+   ],
+   "c": 2,
+   "d": "Cien se escribe con un uno y dos ceros.",
+   "tp": "¿Qué número viene después del noventa y nueve? ¿Mil, Noventa, Cien o Cincuenta?",
+   "tr": "¡Cien!",
+   "td": "Cien se escribe con un uno y dos ceros."
+  },
+  {
+   "n": 155,
+   "tema": "geografía",
+   "ronda": "relampago",
+   "p": "¿De qué color es el semáforo para avanzar?",
+   "o": [
+    "Verde",
+    "Rojo",
+    "Azul",
+    "Amarillo"
+   ],
+   "c": 0,
+   "d": "El rojo es para parar y el amarillo para prepararse.",
+   "tp": "¿De qué color es el semáforo para avanzar? ¿Verde, Rojo, Azul o Amarillo?",
+   "tr": "¡Verde!",
+   "td": "El rojo es para parar y el amarillo para prepararse."
+  },
+  {
+   "n": 156,
+   "tema": "lengua",
+   "p": "¿Qué letra del alfabeto español no existe en el inglés?",
+   "o": [
+    "K",
+    "Ñ",
+    "W",
+    "X"
+   ],
+   "c": 1,
+   "d": "La eñe es propia del español y de pocos idiomas más.",
+   "tp": "¿Qué letra del alfabeto español no existe en el inglés? ¿K, Ñ, W o X?",
+   "tr": "¡La eñe!",
+   "td": "La eñe es propia del español y de pocos idiomas más."
+  },
+  {
+   "n": 157,
+   "tema": "clima",
+   "p": "¿Cómo se llama la capa fina de hielo blanco que cubre las plantas en mañanas muy frías?",
+   "o": [
+    "Rocío",
+    "Granizo",
+    "Escarcha",
+    "Niebla"
+   ],
+   "c": 2,
+   "d": "La escarcha se forma cuando el vapor se convierte directo en hielo.",
+   "tp": "¿Cómo se llama la capa fina de hielo blanco que cubre las plantas en mañanas muy frías? ¿Rocío, Granizo, Escarcha o Niebla?",
+   "tr": "¡La escarcha!",
+   "td": "La escarcha se forma cuando el vapor se convierte directo en hielo."
+  },
+  {
+   "n": 158,
+   "tema": "clima",
+   "p": "¿Cómo se llaman las nubes con forma de lente que parecen platos voladores?",
+   "o": [
+    "Cirros",
+    "Nimbos",
+    "Estratos",
+    "Lenticulares"
+   ],
+   "c": 3,
+   "d": "Se forman cuando el viento cruza las montañas.",
+   "tp": "¿Cómo se llaman las nubes con forma de lente que parecen platos voladores? ¿Cirros, Nimbos, Estratos o Lenticulares?",
+   "tr": "¡Nubes lenticulares!",
+   "td": "Se forman cuando el viento cruza las montañas."
+  },
+  {
+   "n": 159,
+   "tema": "matemáticas",
+   "p": "¿Cuántas aristas, o bordes, tiene un cubo?",
+   "o": [
+    "12",
+    "6",
+    "8",
+    "10"
+   ],
+   "c": 0,
+   "d": "Un cubo tiene 12 aristas, 6 caras y 8 vértices.",
+   "tp": "¿Cuántas aristas, o bordes, tiene un cubo? ¿Doce, Seis, Ocho o Diez?",
+   "tr": "¡Doce!",
+   "td": "Un cubo tiene doce aristas, seis caras y ocho vértices."
+  },
+  {
+   "n": 160,
+   "tema": "matemáticas",
+   "p": "¿Cuántos segundos tiene una hora?",
+   "o": [
+    "600",
+    "1.000",
+    "3.600",
+    "6.000"
+   ],
+   "c": 2,
+   "d": "Una hora tiene 60 minutos de 60 segundos cada uno.",
+   "tp": "¿Cuántos segundos tiene una hora? ¿Seiscientos, Mil, Tres mil seiscientos o Seis mil?",
+   "tr": "¡Tres mil seiscientos!",
+   "td": "Una hora tiene sesenta minutos de sesenta segundos cada uno."
   }
  ],
  "extra_tts": {}

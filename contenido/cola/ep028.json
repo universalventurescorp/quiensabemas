@@ -1,0 +1,2409 @@
+{
+ "id": "ep028",
+ "fecha": "2026-12-04",
+ "formato": "normal",
+ "estado": "listo",
+ "codigo_sala": "CLIMA",
+ "titulo": "Clima y naturaleza: rayos, volcanes, huracanes y más",
+ "titulo_youtube": "¿Cuánto sabes del CLIMA y la NATURALEZA? 100 preguntas para jugar en familia | ¿Quién Sabe Más?",
+ "descripcion": "Cien preguntas sobre tormentas, volcanes, huracanes, nieve y fenómenos de la naturaleza, mezcladas con animales, historia, música y cultura de Latinoamérica y el Perú. Para jugar en familia frente a la tele, con imágenes misteriosas, verdadero o falso y una ronda relámpago. ¿Llegas a la 100? ¡Cuéntanos tu puntaje en los comentarios!",
+ "tags": [
+  "clima",
+  "naturaleza",
+  "volcanes",
+  "trivia en familia",
+  "preguntas y respuestas",
+  "juego para la tele"
+ ],
+ "tema_miniatura": "CLIMA Y NATURALEZA",
+ "reto_miniatura": "¿Llegas a la 100?",
+ "objetivo_preguntas": 100,
+ "total_anunciado": 100,
+ "fotos_miniatura": [
+  [
+   30,
+   2
+  ],
+  [
+   10,
+   0
+  ],
+  [
+   49,
+   1
+  ],
+  [
+   28,
+   1
+  ],
+  [
+   98,
+   0
+  ]
+ ],
+ "preguntas": [
+  {
+   "n": 1,
+   "tema": "clima",
+   "p": "¿Qué color está en la parte de arriba del arcoíris?",
+   "o": [
+    "Violeta",
+    "Verde",
+    "Azul",
+    "Rojo"
+   ],
+   "c": 3,
+   "d": "Los colores siempre van en el mismo orden: el rojo arriba y el violeta abajo.",
+   "tp": "¿Qué color está en la parte de arriba del arcoíris? ¿Violeta, Verde, Azul o Rojo?",
+   "tr": "¡El rojo!",
+   "td": "Los colores siempre van en el mismo orden: el rojo arriba y el violeta abajo."
+  },
+  {
+   "n": 2,
+   "tema": "clima",
+   "p": "¿Qué prenda de plástico, con capucha, nos protege de la lluvia?",
+   "o": [
+    "Bufanda",
+    "Impermeable",
+    "Pijama",
+    "Traje de baño"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "scarf",
+     "src": "px"
+    },
+    {
+     "q": "raincoat yellow",
+     "src": "px"
+    },
+    {
+     "q": "pajamas",
+     "src": "px"
+    },
+    {
+     "q": "swimsuit",
+     "src": "px"
+    }
+   ],
+   "d": "Los impermeables no dejan pasar el agua, y por eso las gotas resbalan.",
+   "tp": "¿Qué prenda de plástico, con capucha, nos protege de la lluvia? ¿Bufanda, Impermeable, Pijama o Traje de baño?",
+   "tr": "¡El impermeable!",
+   "td": "Los impermeables no dejan pasar el agua, y por eso las gotas resbalan."
+  },
+  {
+   "n": 3,
+   "tema": "clima",
+   "p": "¿Cómo se llama el viento que gira muy rápido en forma de embudo?",
+   "o": [
+    "Tornado",
+    "Brisa",
+    "Llovizna",
+    "Neblina"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "q": "tornado funnel",
+     "src": "px"
+    },
+    {
+     "q": "sea breeze beach",
+     "src": "px"
+    },
+    {
+     "q": "light rain drizzle",
+     "src": "px"
+    },
+    {
+     "q": "fog landscape",
+     "src": "px"
+    }
+   ],
+   "d": "Los tornados más fuertes superan los 300 kilómetros por hora.",
+   "tp": "¿Cómo se llama el viento que gira muy rápido en forma de embudo? ¿Tornado, Brisa, Llovizna o Neblina?",
+   "tr": "¡El tornado!",
+   "td": "Los tornados más fuertes superan los trescientos kilómetros por hora."
+  },
+  {
+   "n": 4,
+   "tema": "geografía",
+   "p": "¿En qué mes empieza el verano en Chile y Argentina?",
+   "o": [
+    "Junio",
+    "Marzo",
+    "Diciembre",
+    "Septiembre"
+   ],
+   "c": 2,
+   "d": "Cuando es verano en el sur del planeta, es invierno en el norte, por la inclinación de la Tierra.",
+   "tp": "¿En qué mes empieza el verano en Chile y Argentina? ¿Junio, Marzo, Diciembre o Septiembre?",
+   "tr": "¡Diciembre!",
+   "td": "Cuando es verano en el sur del planeta, es invierno en el norte, por la inclinación de la Tierra."
+  },
+  {
+   "n": 5,
+   "tema": "clima",
+   "p": "¿Qué cae del cielo en forma de copos blancos cuando hace mucho frío?",
+   "o": [
+    "Lluvia",
+    "Nieve",
+    "Arena",
+    "Niebla"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "rain drops window",
+     "src": "px"
+    },
+    {
+     "q": "snowflakes falling",
+     "src": "px"
+    },
+    {
+     "q": "sand",
+     "src": "px"
+    },
+    {
+     "q": "fog forest",
+     "src": "px"
+    }
+   ],
+   "d": "Cada copo de nieve es un cristal de hielo con forma de estrella de seis puntas o parecida.",
+   "tp": "¿Qué cae del cielo en forma de copos blancos cuando hace mucho frío? ¿Lluvia, Nieve, Arena o Niebla?",
+   "tr": "¡La nieve!",
+   "td": "Cada copo de nieve es un cristal de hielo con forma de estrella de seis puntas o parecida."
+  },
+  {
+   "n": 6,
+   "tema": "clima",
+   "p": "¿Qué ruido se escucha después de un relámpago?",
+   "o": [
+    "Silbido",
+    "Eco",
+    "Trueno",
+    "Grito"
+   ],
+   "c": 2,
+   "d": "El trueno llega después porque el sonido viaja mucho más lento que la luz.",
+   "tp": "¿Qué ruido se escucha después de un relámpago? ¿Silbido, Eco, Trueno o Grito?",
+   "tr": "¡El trueno!",
+   "td": "El trueno llega después porque el sonido viaja mucho más lento que la luz."
+  },
+  {
+   "n": 7,
+   "tema": "clima",
+   "p": "¿Cómo se llama la nube que baja hasta el suelo y no nos deja ver lejos?",
+   "o": [
+    "Rayo",
+    "Granizo",
+    "Trueno",
+    "Niebla"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "q": "lightning",
+     "src": "px"
+    },
+    {
+     "q": "hailstones",
+     "src": "px"
+    },
+    {
+     "q": "thunderstorm",
+     "src": "px"
+    },
+    {
+     "q": "fog",
+     "src": "px"
+    }
+   ],
+   "img_q": "fog road morning",
+   "img_modo": "revela",
+   "d": "La niebla es una nube a ras del suelo, hecha de gotitas de agua diminutas.",
+   "tp": "¿Cómo se llama la nube que baja hasta el suelo y no nos deja ver lejos? ¿Rayo, Granizo, Trueno o Niebla?",
+   "tr": "¡La niebla!",
+   "td": "La niebla es una nube a ras del suelo, hecha de gotitas de agua diminutas."
+  },
+  {
+   "n": 8,
+   "tema": "clima",
+   "p": "¿Cómo se llama el fuerte movimiento del suelo que sacude las casas?",
+   "o": [
+    "Terremoto",
+    "Marea",
+    "Granizo",
+    "Neblina"
+   ],
+   "c": 0,
+   "d": "Perú y Chile tiemblan seguido: están en el Cinturón de Fuego del Pacífico.",
+   "tp": "¿Cómo se llama el fuerte movimiento del suelo que sacude las casas? ¿Terremoto, Marea, Granizo o Neblina?",
+   "tr": "¡El terremoto!",
+   "td": "Perú y Chile tiemblan seguido: están en el Cinturón de Fuego del Pacífico."
+  },
+  {
+   "n": 9,
+   "tema": "clima",
+   "p": "¿Qué objeto se abre sobre la cabeza para no mojarse con la lluvia?",
+   "o": [
+    "Sombrero",
+    "Paraguas",
+    "Bufanda",
+    "Guantes"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "sun hat",
+     "src": "px"
+    },
+    {
+     "q": "umbrella rain",
+     "src": "px"
+    },
+    {
+     "q": "scarf",
+     "src": "px"
+    },
+    {
+     "q": "gloves",
+     "src": "px"
+    }
+   ],
+   "d": "Los primeros paraguas se usaban hace miles de años, pero para dar sombra del Sol.",
+   "tp": "¿Qué objeto se abre sobre la cabeza para no mojarse con la lluvia? ¿Sombrero, Paraguas, Bufanda o Guantes?",
+   "tr": "¡El paraguas!",
+   "td": "Los primeros paraguas se usaban hace miles de años, pero para dar sombra del Sol."
+  },
+  {
+   "n": 10,
+   "tema": "animales",
+   "p": "¿Qué animal de cuernos grandes tira del trineo de Papá Noel?",
+   "o": [
+    "Reno",
+    "Caballo",
+    "Vaca",
+    "Oveja"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "q": "reindeer snow",
+     "src": "px"
+    },
+    {
+     "q": "horse",
+     "src": "px"
+    },
+    {
+     "q": "cow",
+     "src": "px"
+    },
+    {
+     "q": "sheep",
+     "src": "px"
+    }
+   ],
+   "d": "Los renos viven en el norte helado de Europa, Asia y América, y sus patas anchas no se hunden en la nieve.",
+   "tp": "¿Qué animal de cuernos grandes tira del trineo de Papá Noel? ¿Reno, Caballo, Vaca o Oveja?",
+   "tr": "¡El reno!",
+   "td": "Los renos viven en el norte helado de Europa, Asia y América, y sus patas anchas no se hunden en la nieve."
+  },
+  {
+   "n": 11,
+   "tema": "clima",
+   "ronda": "misteriosa",
+   "p": "¿Cómo se llama este destello de luz que cae del cielo en las tormentas?",
+   "o": [
+    "Arcoíris",
+    "Aurora",
+    "Cometa",
+    "Rayo"
+   ],
+   "c": 3,
+   "img_q": "lightning storm",
+   "img_modo": "pregunta",
+   "d": "Un rayo calienta el aire a más de 20.000 grados, mucho más que la superficie del Sol.",
+   "tp": "¿Cómo se llama este destello de luz que cae del cielo en las tormentas? ¿Arcoíris, Aurora, Cometa o Rayo?",
+   "tr": "¡El rayo!",
+   "td": "Un rayo calienta el aire a más de veinte mil grados, mucho más que la superficie del Sol."
+  },
+  {
+   "n": 12,
+   "tema": "clima",
+   "ronda": "misteriosa",
+   "p": "¿Cómo se llaman estas bolitas de hielo que a veces caen en las tormentas?",
+   "o": [
+    "Rocío",
+    "Escarcha",
+    "Granizo",
+    "Nieve"
+   ],
+   "c": 2,
+   "img_q": "hailstones",
+   "img_modo": "pregunta",
+   "d": "Se forman cuando las gotas suben y bajan dentro de la nube y se congelan en capas.",
+   "tp": "¿Cómo se llaman estas bolitas de hielo que a veces caen en las tormentas? ¿Rocío, Escarcha, Granizo o Nieve?",
+   "tr": "¡El granizo!",
+   "td": "Se forman cuando las gotas suben y bajan dentro de la nube y se congelan en capas."
+  },
+  {
+   "n": 13,
+   "tema": "geografía",
+   "ronda": "misteriosa",
+   "p": "¿Cómo se llama esta montaña que lanza lava, ceniza y gases?",
+   "o": [
+    "Glaciar",
+    "Cañón",
+    "Duna",
+    "Volcán"
+   ],
+   "c": 3,
+   "img_q": "volcano eruption lava",
+   "img_modo": "pregunta",
+   "d": "Bajo un volcán hay magma, que al salir a la superficie se llama lava.",
+   "tp": "¿Cómo se llama esta montaña que lanza lava, ceniza y gases? ¿Glaciar, Cañón, Duna o Volcán?",
+   "tr": "¡Un volcán!",
+   "td": "Bajo un volcán hay magma, que al salir a la superficie se llama lava."
+  },
+  {
+   "n": 14,
+   "tema": "cuerpo",
+   "p": "¿Qué crema usamos en la playa para proteger la piel del Sol?",
+   "o": [
+    "Jabón",
+    "Champú",
+    "Protector solar",
+    "Pasta de dientes"
+   ],
+   "c": 2,
+   "o_fotos": [
+    {
+     "q": "soap bar",
+     "src": "px"
+    },
+    {
+     "q": "shampoo bottle",
+     "src": "px"
+    },
+    {
+     "q": "sunscreen bottle",
+     "src": "px"
+    },
+    {
+     "q": "toothpaste",
+     "src": "px"
+    }
+   ],
+   "d": "El protector solar frena los rayos ultravioleta, que pueden quemar la piel.",
+   "tp": "¿Qué crema usamos en la playa para proteger la piel del Sol? ¿Jabón, Champú, Protector solar o Pasta de dientes?",
+   "tr": "¡El protector solar!",
+   "td": "El protector solar frena los rayos ultravioleta, que pueden quemar la piel."
+  },
+  {
+   "n": 15,
+   "tema": "clima",
+   "p": "¿Cómo se llama el viento suave que refresca en la playa?",
+   "o": [
+    "Brisa",
+    "Huracán",
+    "Ciclón",
+    "Tormenta"
+   ],
+   "c": 0,
+   "d": "Durante el día, la brisa sopla del mar hacia la tierra y alivia el calor.",
+   "tp": "¿Cómo se llama el viento suave que refresca en la playa? ¿Brisa, Huracán, Ciclón o Tormenta?",
+   "tr": "¡La brisa!",
+   "td": "Durante el día, la brisa sopla del mar hacia la tierra y alivia el calor."
+  },
+  {
+   "n": 16,
+   "tema": "clima",
+   "p": "¿Cuál es la estación más calurosa del año?",
+   "o": [
+    "Invierno",
+    "Verano",
+    "Otoño",
+    "Primavera"
+   ],
+   "c": 1,
+   "d": "En verano los días son más largos y el Sol llega más directo.",
+   "tp": "¿Cuál es la estación más calurosa del año? ¿Invierno, Verano, Otoño o Primavera?",
+   "tr": "¡El verano!",
+   "td": "En verano los días son más largos y el Sol llega más directo."
+  },
+  {
+   "n": 17,
+   "tema": "clima",
+   "p": "¿Cómo se llaman las gotitas de agua que amanecen sobre el pasto en las mañanas frías?",
+   "o": [
+    "Granizo",
+    "Arena",
+    "Rocío",
+    "Nieve"
+   ],
+   "c": 2,
+   "img_q": "morning dew grass",
+   "img_modo": "revela",
+   "d": "El rocío aparece cuando el aire se enfría de noche y el vapor se vuelve gotitas.",
+   "tp": "¿Cómo se llaman las gotitas de agua que amanecen sobre el pasto en las mañanas frías? ¿Granizo, Arena, Rocío o Nieve?",
+   "tr": "¡El rocío!",
+   "td": "El rocío aparece cuando el aire se enfría de noche y el vapor se vuelve gotitas."
+  },
+  {
+   "n": 18,
+   "tema": "clima",
+   "p": "¿Qué prenda de lana se enrolla al cuello para protegerse del frío?",
+   "o": [
+    "Bufanda",
+    "Traje de baño",
+    "Sandalias",
+    "Pantalón corto"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "q": "wool scarf winter",
+     "src": "px"
+    },
+    {
+     "q": "swimsuit",
+     "src": "px"
+    },
+    {
+     "q": "sandals",
+     "src": "px"
+    },
+    {
+     "q": "shorts",
+     "src": "px"
+    }
+   ],
+   "d": "En los Andes, muchas bufandas se tejen con lana de alpaca, muy abrigadora.",
+   "tp": "¿Qué prenda de lana se enrolla al cuello para protegerse del frío? ¿Bufanda, Traje de baño, Sandalias o Pantalón corto?",
+   "tr": "¡La bufanda!",
+   "td": "En los Andes, muchas bufandas se tejen con lana de alpaca, muy abrigadora."
+  },
+  {
+   "n": 19,
+   "tema": "idiomas",
+   "p": "¿Cómo se dice «adiós» en inglés?",
+   "o": [
+    "Hello",
+    "Goodbye",
+    "Please",
+    "Thanks"
+   ],
+   "c": 1,
+   "d": "También se puede decir «bye», que es más corto e informal.",
+   "tp": "¿Cómo se dice «adiós» en inglés? ¿Hello, Goodbye, Please o Thanks?",
+   "tr": "¡Goodbye!",
+   "td": "También se puede decir «bye», que es más corto e informal."
+  },
+  {
+   "n": 20,
+   "tema": "ciencia",
+   "p": "¿Cuánto tarda la Tierra en dar una vuelta completa alrededor del Sol?",
+   "o": [
+    "Un día",
+    "Un mes",
+    "Una semana",
+    "Un año"
+   ],
+   "c": 3,
+   "d": "La Tierra tarda unos 365 días y casi seis horas; por eso hay un año bisiesto cada cuatro.",
+   "tp": "¿Cuánto tarda la Tierra en dar una vuelta completa alrededor del Sol? ¿Un día, Un mes, Una semana o Un año?",
+   "tr": "¡Un año!",
+   "td": "La Tierra tarda unos trescientos sesenta y cinco días y casi seis horas; por eso hay un año bisiesto cada cuatro."
+  },
+  {
+   "n": 21,
+   "tema": "geografía",
+   "p": "¿Cómo se llama la subida y bajada del nivel del mar causada sobre todo por la Luna?",
+   "o": [
+    "Oleaje",
+    "Corriente",
+    "Marea",
+    "Espuma"
+   ],
+   "c": 2,
+   "d": "En la mayoría de las costas hay dos mareas altas y dos bajas cada día.",
+   "tp": "¿Cómo se llama la subida y bajada del nivel del mar causada sobre todo por la Luna? ¿Oleaje, Corriente, Marea o Espuma?",
+   "tr": "¡La marea!",
+   "td": "En la mayoría de las costas hay dos mareas altas y dos bajas cada día."
+  },
+  {
+   "n": 22,
+   "tema": "ciencia",
+   "p": "¿Por qué lado del horizonte sale el Sol cada mañana?",
+   "o": [
+    "Oeste",
+    "Norte",
+    "Sur",
+    "Este"
+   ],
+   "c": 3,
+   "d": "La Tierra gira hacia el este, por eso vemos salir el Sol por ese lado.",
+   "tp": "¿Por qué lado del horizonte sale el Sol cada mañana? ¿Oeste, Norte, Sur o Este?",
+   "tr": "¡Por el este!",
+   "td": "La Tierra gira hacia el este, por eso vemos salir el Sol por ese lado."
+  },
+  {
+   "n": 23,
+   "tema": "clima",
+   "p": "¿Cómo se llama el objeto que gira y muestra de dónde sopla el viento?",
+   "o": [
+    "Veleta",
+    "Brújula",
+    "Péndulo",
+    "Globo"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "q": "weather vane rooster",
+     "src": "px"
+    },
+    {
+     "q": "compass",
+     "src": "px"
+    },
+    {
+     "q": "pendulum",
+     "src": "px"
+    },
+    {
+     "q": "balloon",
+     "src": "px"
+    }
+   ],
+   "d": "La veleta señala la dirección desde la que sopla el viento.",
+   "tp": "¿Cómo se llama el objeto que gira y muestra de dónde sopla el viento? ¿Veleta, Brújula, Péndulo o Globo?",
+   "tr": "¡La veleta!",
+   "td": "La veleta señala la dirección desde la que sopla el viento."
+  },
+  {
+   "n": 24,
+   "tema": "clima",
+   "ronda": "vf",
+   "p": "Una nube de lluvia pequeña puede pesar tanto como unos cien elefantes.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "d": "Las nubes flotan porque sus millones de gotitas son muy livianas y el aire que las rodea las sostiene.",
+   "tp": "¿Verdadero o falso? Una nube de lluvia pequeña puede pesar tanto como unos cien elefantes.",
+   "tr": "¡Verdadero! Una nube puede pesar como cien elefantes.",
+   "td": "Las nubes flotan porque sus millones de gotitas son muy livianas y el aire que las rodea las sostiene."
+  },
+  {
+   "n": 25,
+   "tema": "clima",
+   "ronda": "vf",
+   "p": "Los copos de nieve se forman cuando las gotas de lluvia se congelan al caer.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "Los copos nacen como cristales de hielo dentro de las nubes frías. Las gotas congeladas son aguanieve.",
+   "tp": "¿Verdadero o falso? Los copos de nieve se forman cuando las gotas de lluvia se congelan al caer.",
+   "tr": "¡Falso! Los copos nacen como cristales de hielo en las nubes.",
+   "td": "Los copos nacen como cristales de hielo dentro de las nubes frías. Las gotas congeladas son aguanieve."
+  },
+  {
+   "n": 26,
+   "tema": "ciencia",
+   "ronda": "vf",
+   "p": "Los terremotos ocurren sobre todo cuando hace mucho calor.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "Los terremotos nacen del movimiento de las placas bajo la tierra y no dependen del clima.",
+   "tp": "¿Verdadero o falso? Los terremotos ocurren sobre todo cuando hace mucho calor.",
+   "tr": "¡Falso! Vienen del movimiento de las placas, no del calor.",
+   "td": "Los terremotos nacen del movimiento de las placas bajo la tierra y no dependen del clima."
+  },
+  {
+   "n": 27,
+   "tema": "matemáticas",
+   "p": "¿Cuántos ceros tiene el número mil?",
+   "o": [
+    "Dos",
+    "Tres",
+    "Cuatro",
+    "Seis"
+   ],
+   "c": 1,
+   "d": "Mil se escribe con un uno y tres ceros.",
+   "tp": "¿Cuántos ceros tiene el número mil? ¿Dos, Tres, Cuatro o Seis?",
+   "tr": "¡Tres!",
+   "td": "Mil se escribe con un uno y tres ceros."
+  },
+  {
+   "n": 28,
+   "tema": "comida",
+   "p": "¿Qué bebida dulce y caliente, hecha con cacao, se toma mucho en los días fríos?",
+   "o": [
+    "Limonada",
+    "Chocolate caliente",
+    "Jugo de naranja",
+    "Agua helada"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "lemonade glass",
+     "src": "px"
+    },
+    {
+     "q": "hot chocolate cup",
+     "src": "px"
+    },
+    {
+     "q": "orange juice",
+     "src": "px"
+    },
+    {
+     "q": "ice water",
+     "src": "px"
+    }
+   ],
+   "d": "El cacao es originario de América, y los pueblos antiguos ya tomaban chocolate amargo.",
+   "tp": "¿Qué bebida dulce y caliente, hecha con cacao, se toma mucho en los días fríos? ¿Limonada, Chocolate caliente, Jugo de naranja o Agua helada?",
+   "tr": "¡El chocolate caliente!",
+   "td": "El cacao es originario de América, y los pueblos antiguos ya tomaban chocolate amargo."
+  },
+  {
+   "n": 29,
+   "tema": "deportes",
+   "p": "¿Qué deporte de invierno se practica deslizándose sobre la nieve con una sola tabla?",
+   "o": [
+    "Esgrima",
+    "Natación",
+    "Ciclismo",
+    "Snowboard"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "q": "fencing",
+     "src": "px"
+    },
+    {
+     "q": "swimming",
+     "src": "px"
+    },
+    {
+     "q": "cycling",
+     "src": "px"
+    },
+    {
+     "q": "snowboarding",
+     "src": "px"
+    }
+   ],
+   "d": "El snowboard nació en Estados Unidos en los años sesenta, inspirado en el surf.",
+   "tp": "¿Qué deporte de invierno se practica deslizándose sobre la nieve con una sola tabla? ¿Esgrima, Natación, Ciclismo o Snowboard?",
+   "tr": "¡El snowboard!",
+   "td": "El snowboard nació en Estados Unidos en los años sesenta, inspirado en el surf."
+  },
+  {
+   "n": 30,
+   "tema": "animales",
+   "p": "¿Qué animal anfibio croa más fuerte cuando llega la lluvia?",
+   "o": [
+    "Pato",
+    "Lagarto",
+    "Rana",
+    "Pez"
+   ],
+   "c": 2,
+   "o_fotos": [
+    {
+     "q": "duck",
+     "src": "px"
+    },
+    {
+     "q": "lizard",
+     "src": "px"
+    },
+    {
+     "q": "green frog",
+     "src": "px"
+    },
+    {
+     "q": "goldfish",
+     "src": "px"
+    }
+   ],
+   "d": "Muchas ranas cantan en época de lluvias para atraer pareja.",
+   "tp": "¿Qué animal anfibio croa más fuerte cuando llega la lluvia? ¿Pato, Lagarto, Rana o Pez?",
+   "tr": "¡La rana!",
+   "td": "Muchas ranas cantan en época de lluvias para atraer pareja."
+  },
+  {
+   "n": 31,
+   "tema": "idiomas",
+   "p": "¿Cómo se dice «gracias» en italiano?",
+   "o": [
+    "Grazie",
+    "Danke",
+    "Obrigado",
+    "Merci"
+   ],
+   "c": 0,
+   "d": "Los italianos la dicen «grazie», y los portugueses «obrigado».",
+   "tp": "¿Cómo se dice «gracias» en italiano? ¿Grazie, Danke, Obrigado o Merci?",
+   "tr": "¡Grazie!",
+   "td": "Los italianos la dicen «grazie», y los portugueses «obrigado»."
+  },
+  {
+   "n": 32,
+   "tema": "animales",
+   "p": "¿Cómo se llama el sueño largo del invierno de animales como las marmotas?",
+   "o": [
+    "Migración",
+    "Muda",
+    "Cacería",
+    "Hibernación"
+   ],
+   "c": 3,
+   "d": "Al hibernar, el corazón late muy despacio y el cuerpo gasta poca energía.",
+   "tp": "¿Cómo se llama el sueño largo del invierno de animales como las marmotas? ¿Migración, Muda, Cacería o Hibernación?",
+   "tr": "¡La hibernación!",
+   "td": "Al hibernar, el corazón late muy despacio y el cuerpo gasta poca energía."
+  },
+  {
+   "n": 33,
+   "tema": "idiomas",
+   "p": "¿Cómo se dice «lluvia» en inglés?",
+   "o": [
+    "Rain",
+    "Sun",
+    "Wind",
+    "Snow"
+   ],
+   "c": 0,
+   "d": "Rain se pronuncia «rein», y «It's raining» significa «está lloviendo».",
+   "tp": "¿Cómo se dice «lluvia» en inglés? ¿Rain, Sun, Wind o Snow?",
+   "tr": "¡Rain!",
+   "td": "Rain se pronuncia «rein», y «It's raining» significa «está lloviendo»."
+  },
+  {
+   "n": 34,
+   "tema": "clima",
+   "p": "¿Cómo se llama el fenómeno contrario a El Niño, con aguas más frías en el Pacífico?",
+   "o": [
+    "El Viejo",
+    "La Brisa",
+    "La Niña",
+    "El Sol"
+   ],
+   "c": 2,
+   "d": "Ambos se alternan cada pocos años y cambian la lluvia y el calor en América.",
+   "tp": "¿Cómo se llama el fenómeno contrario a El Niño, con aguas más frías en el Pacífico? ¿El Viejo, La Brisa, La Niña o El Sol?",
+   "tr": "¡La Niña!",
+   "td": "Ambos se alternan cada pocos años y cambian la lluvia y el calor en América."
+  },
+  {
+   "n": 35,
+   "tema": "clima",
+   "p": "¿Qué corriente fría baña Perú y Chile y lleva el nombre de un explorador alemán?",
+   "o": [
+    "Del Golfo",
+    "Humboldt",
+    "Kuroshio",
+    "Del Labrador"
+   ],
+   "c": 1,
+   "d": "Esta corriente hace que el mar peruano sea riquísimo en peces, como la anchoveta.",
+   "tp": "¿Qué corriente fría baña Perú y Chile y lleva el nombre de un explorador alemán? ¿Del Golfo, Humboldt, Kuroshio o Del Labrador?",
+   "tr": "¡La corriente de Humboldt!",
+   "td": "Esta corriente hace que el mar peruano sea riquísimo en peces, como la anchoveta."
+  },
+  {
+   "n": 36,
+   "tema": "clima",
+   "p": "¿Cómo se llama el centro tranquilo de un huracán?",
+   "o": [
+    "La boca",
+    "El ojo",
+    "La nariz",
+    "El oído"
+   ],
+   "c": 1,
+   "d": "En el ojo hay calma, pero alrededor está la pared de nubes con los vientos más fuertes.",
+   "tp": "¿Cómo se llama el centro tranquilo de un huracán? ¿La boca, El ojo, La nariz o El oído?",
+   "tr": "¡El ojo del huracán!",
+   "td": "En el ojo hay calma, pero alrededor está la pared de nubes con los vientos más fuertes."
+  },
+  {
+   "n": 37,
+   "tema": "ciencia",
+   "p": "¿En qué capa de la atmósfera está la capa de ozono, sobre la troposfera?",
+   "o": [
+    "Exosfera",
+    "Mesosfera",
+    "Estratosfera",
+    "Ionosfera"
+   ],
+   "c": 2,
+   "d": "La capa de ozono absorbe la mayor parte de los rayos ultravioleta del Sol.",
+   "tp": "¿En qué capa de la atmósfera está la capa de ozono, sobre la troposfera? ¿Exosfera, Mesosfera, Estratosfera o Ionosfera?",
+   "tr": "¡La estratosfera!",
+   "td": "La capa de ozono absorbe la mayor parte de los rayos ultravioleta del Sol."
+  },
+  {
+   "n": 38,
+   "tema": "clima",
+   "p": "¿Cómo se llaman las nubes enormes y oscuras que traen tormentas con rayos?",
+   "o": [
+    "Cumulonimbos",
+    "Cirros",
+    "Estratos",
+    "Neblinas"
+   ],
+   "c": 0,
+   "d": "Un cumulonimbo puede crecer más de 10 kilómetros hacia arriba.",
+   "tp": "¿Cómo se llaman las nubes enormes y oscuras que traen tormentas con rayos? ¿Cumulonimbos, Cirros, Estratos o Neblinas?",
+   "tr": "¡Los cumulonimbos!",
+   "td": "Un cumulonimbo puede crecer más de diez kilómetros hacia arriba."
+  },
+  {
+   "n": 39,
+   "tema": "historia",
+   "p": "¿Qué científico sueco creó una escala de temperatura basada en el agua?",
+   "o": [
+    "Newton",
+    "Edison",
+    "Pasteur",
+    "Celsius"
+   ],
+   "c": 3,
+   "d": "Anders Celsius la propuso en 1742. Al principio, ¡el agua hervía en 0 y se congelaba en 100!",
+   "tp": "¿Qué científico sueco creó una escala de temperatura basada en el agua? ¿Newton, Edison, Pasteur o Celsius?",
+   "tr": "¡Celsius!",
+   "td": "Anders Celsius la propuso en mil setecientos cuarenta y dos. Al principio, ¡el agua hervía en cero y se congelaba en cien!"
+  },
+  {
+   "n": 40,
+   "tema": "ciencia",
+   "p": "¿Qué escala, creada en 1935, mide la fuerza de los terremotos?",
+   "o": [
+    "Kelvin",
+    "Richter",
+    "Mohs",
+    "Beaufort"
+   ],
+   "c": 1,
+   "d": "Charles Richter la creó en California; hoy se usan escalas más modernas, pero su nombre sigue famoso.",
+   "tp": "¿Qué escala, creada en mil novecientos treinta y cinco, mide la fuerza de los terremotos? ¿Kelvin, Richter, Mohs o Beaufort?",
+   "tr": "¡La escala de Richter!",
+   "td": "Charles Richter la creó en California; hoy se usan escalas más modernas, pero su nombre sigue famoso."
+  },
+  {
+   "n": 41,
+   "tema": "ciencia",
+   "ronda": "relampago",
+   "p": "¿Qué mide un termómetro?",
+   "o": [
+    "Peso",
+    "Altura",
+    "Tiempo",
+    "Temperatura"
+   ],
+   "c": 3,
+   "d": "Mide qué tan caliente o frío está algo.",
+   "tp": "¿Qué mide un termómetro? ¿Peso, Altura, Tiempo o Temperatura?",
+   "tr": "¡Temperatura!",
+   "td": "Mide qué tan caliente o frío está algo."
+  },
+  {
+   "n": 42,
+   "tema": "matemáticas",
+   "ronda": "relampago",
+   "p": "¿Qué pesa más: un kilo de plumas o de piedras?",
+   "o": [
+    "Plumas",
+    "Piedras",
+    "Pesan igual",
+    "Ninguno"
+   ],
+   "c": 2,
+   "d": "Un kilo es un kilo, sea de lo que sea.",
+   "tp": "¿Qué pesa más: un kilo de plumas o de piedras? ¿Plumas, Piedras, Pesan igual o Ninguno?",
+   "tr": "¡Pesan igual!",
+   "td": "Un kilo es un kilo, sea de lo que sea."
+  },
+  {
+   "n": 43,
+   "tema": "idiomas",
+   "ronda": "relampago",
+   "p": "¿Cómo se dice «hola» en inglés?",
+   "o": [
+    "Hello",
+    "Ciao",
+    "Bonjour",
+    "Hallo"
+   ],
+   "c": 0,
+   "d": "También se usa «hi», más corto e informal.",
+   "tp": "¿Cómo se dice «hola» en inglés? ¿Hello, Ciao, Bonjour o Hallo?",
+   "tr": "¡Hello!",
+   "td": "También se usa «hi», más corto e informal."
+  },
+  {
+   "n": 44,
+   "tema": "clima",
+   "ronda": "relampago",
+   "p": "¿Cómo se llama una lluvia muy fina?",
+   "o": [
+    "Granizo",
+    "Tormenta",
+    "Aguacero",
+    "Llovizna"
+   ],
+   "c": 3,
+   "d": "Son gotitas muy pequeñas que caen suavemente.",
+   "tp": "¿Cómo se llama una lluvia muy fina? ¿Granizo, Tormenta, Aguacero o Llovizna?",
+   "tr": "¡Llovizna!",
+   "td": "Son gotitas muy pequeñas que caen suavemente."
+  },
+  {
+   "n": 45,
+   "tema": "clima",
+   "ronda": "relampago",
+   "p": "¿Qué estación tiene los días más fríos?",
+   "o": [
+    "Invierno",
+    "Verano",
+    "Primavera",
+    "Otoño"
+   ],
+   "c": 0,
+   "d": "En invierno el Sol llega más inclinado y calienta menos.",
+   "tp": "¿Qué estación tiene los días más fríos? ¿Invierno, Verano, Primavera o Otoño?",
+   "tr": "¡Invierno!",
+   "td": "En invierno el Sol llega más inclinado y calienta menos."
+  },
+  {
+   "n": 46,
+   "tema": "geografía",
+   "p": "¿En qué región natural del Perú está Lima, la capital?",
+   "o": [
+    "Sierra",
+    "Costa",
+    "Selva",
+    "Altiplano"
+   ],
+   "c": 1,
+   "d": "El Perú tiene tres grandes regiones: costa, sierra y selva.",
+   "tp": "¿En qué región natural del Perú está Lima, la capital? ¿Sierra, Costa, Selva o Altiplano?",
+   "tr": "¡La costa!",
+   "td": "El Perú tiene tres grandes regiones: costa, sierra y selva."
+  },
+  {
+   "n": 47,
+   "tema": "ciencia",
+   "p": "¿Qué tres cosas necesita el fuego para encenderse: combustible, calor y…?",
+   "o": [
+    "Agua",
+    "Viento",
+    "Oxígeno",
+    "Arena"
+   ],
+   "c": 2,
+   "d": "Si falta uno de los tres, el fuego se apaga.",
+   "tp": "¿Qué tres cosas necesita el fuego para encenderse: combustible, calor y…? ¿Agua, Viento, Oxígeno o Arena?",
+   "tr": "¡Oxígeno!",
+   "td": "Si falta uno de los tres, el fuego se apaga."
+  },
+  {
+   "n": 48,
+   "tema": "geografía",
+   "p": "¿Cómo se llama el enorme salar de Bolivia que, con lluvia, parece un espejo gigante?",
+   "o": [
+    "Atacama",
+    "Titicaca",
+    "Poopó",
+    "Uyuni"
+   ],
+   "c": 3,
+   "img_q": "Salar de Uyuni mirror",
+   "img_modo": "revela",
+   "d": "El salar de Uyuni es el más grande del mundo, con más de 10.000 kilómetros cuadrados.",
+   "tp": "¿Cómo se llama el enorme salar de Bolivia que, con lluvia, parece un espejo gigante? ¿Atacama, Titicaca, Poopó o Uyuni?",
+   "tr": "¡El salar de Uyuni!",
+   "td": "El salar de Uyuni es el más grande del mundo, con más de diez mil kilómetros cuadrados."
+  },
+  {
+   "n": 49,
+   "tema": "animales",
+   "p": "¿Qué ave del desierto de Norteamérica corre tan rápido que es famosa en una caricatura?",
+   "o": [
+    "Flamenco",
+    "Correcaminos",
+    "Pelícano",
+    "Colibrí"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "flamingo",
+     "src": "px"
+    },
+    {
+     "q": "greater roadrunner",
+     "src": "px"
+    },
+    {
+     "q": "pelican",
+     "src": "px"
+    },
+    {
+     "q": "hummingbird",
+     "src": "px"
+    }
+   ],
+   "d": "El correcaminos corre a unos 30 kilómetros por hora y casi no necesita volar.",
+   "tp": "¿Qué ave del desierto de Norteamérica corre tan rápido que es famosa en una caricatura? ¿Flamenco, Correcaminos, Pelícano o Colibrí?",
+   "tr": "¡El correcaminos!",
+   "td": "El correcaminos corre a unos treinta kilómetros por hora y casi no necesita volar."
+  },
+  {
+   "n": 50,
+   "tema": "historia",
+   "p": "¿Qué libertador nació en Caracas, en 1783?",
+   "o": [
+    "José de San Martín",
+    "Bernardo O'Higgins",
+    "Simón Bolívar",
+    "Antonio José de Sucre"
+   ],
+   "c": 2,
+   "d": "Bolívar ayudó a independizar seis países de Sudamérica.",
+   "tp": "¿Qué libertador nació en Caracas, en mil setecientos ochenta y tres? ¿José de San Martín, Bernardo O'Higgins, Simón Bolívar o Antonio José de Sucre?",
+   "tr": "¡Simón Bolívar!",
+   "td": "Bolívar ayudó a independizar seis países de Sudamérica."
+  },
+  {
+   "n": 51,
+   "tema": "comida",
+   "p": "¿De qué planta tropical se saca el azúcar blanco, además de la remolacha?",
+   "o": [
+    "Caña de azúcar",
+    "Maíz",
+    "Trigo",
+    "Papa"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "q": "sugar cane",
+     "src": "px"
+    },
+    {
+     "q": "corn field",
+     "src": "px"
+    },
+    {
+     "q": "wheat field",
+     "src": "px"
+    },
+    {
+     "q": "potatoes",
+     "src": "px"
+    }
+   ],
+   "d": "La caña de azúcar es un pasto gigante que puede medir más de tres metros.",
+   "tp": "¿De qué planta tropical se saca el azúcar blanco, además de la remolacha? ¿Caña de azúcar, Maíz, Trigo o Papa?",
+   "tr": "¡La caña de azúcar!",
+   "td": "La caña de azúcar es un pasto gigante que puede medir más de tres metros."
+  },
+  {
+   "n": 52,
+   "tema": "deportes",
+   "p": "¿Qué deporte olímpico de invierno usa trineos que bajan por un canal de hielo?",
+   "o": [
+    "Esgrima",
+    "Remo",
+    "Judo",
+    "Bobsleigh"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "q": "fencing",
+     "src": "px"
+    },
+    {
+     "q": "rowing",
+     "src": "px"
+    },
+    {
+     "q": "judo",
+     "src": "px"
+    },
+    {
+     "q": "bobsled olympic",
+     "src": "px"
+    }
+   ],
+   "d": "Los equipos de bobsleigh bajan por una pista helada a más de 100 kilómetros por hora.",
+   "tp": "¿Qué deporte olímpico de invierno usa trineos que bajan por un canal de hielo? ¿Esgrima, Remo, Judo o Bobsleigh?",
+   "tr": "¡El bobsleigh!",
+   "td": "Los equipos de bobsleigh bajan por una pista helada a más de cien kilómetros por hora."
+  },
+  {
+   "n": 53,
+   "tema": "arte",
+   "p": "¿Qué pintor holandés del siglo diecisiete pintó «La joven de la perla»?",
+   "o": [
+    "Claude Monet",
+    "Pablo Picasso",
+    "Johannes Vermeer",
+    "Diego Velázquez"
+   ],
+   "c": 2,
+   "d": "Se conservan solo unos treinta y pocos cuadros de Vermeer, y muchos tienen una luz muy especial.",
+   "tp": "¿Qué pintor holandés del siglo diecisiete pintó «La joven de la perla»? ¿Claude Monet, Pablo Picasso, Johannes Vermeer o Diego Velázquez?",
+   "tr": "¡Vermeer!",
+   "td": "Se conservan solo unos treinta y pocos cuadros de Vermeer, y muchos tienen una luz muy especial."
+  },
+  {
+   "n": 54,
+   "tema": "clima",
+   "p": "¿Qué aparato, con copitas que giran, mide la velocidad del viento?",
+   "o": [
+    "Anemómetro",
+    "Termómetro",
+    "Barómetro",
+    "Metrónomo"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "q": "anemometer",
+     "src": "px"
+    },
+    {
+     "q": "thermometer",
+     "src": "px"
+    },
+    {
+     "q": "barometer",
+     "src": "px"
+    },
+    {
+     "q": "metronome",
+     "src": "px"
+    }
+   ],
+   "d": "El anemómetro cuenta cuántas vueltas dan sus copitas para saber qué tan fuerte sopla el viento.",
+   "tp": "¿Qué aparato, con copitas que giran, mide la velocidad del viento? ¿Anemómetro, Termómetro, Barómetro o Metrónomo?",
+   "tr": "¡El anemómetro!",
+   "td": "El anemómetro cuenta cuántas vueltas dan sus copitas para saber qué tan fuerte sopla el viento."
+  },
+  {
+   "n": 55,
+   "tema": "cuerpo",
+   "p": "¿Qué parte del cuerpo nos permite sentir el calor, el frío y el dolor?",
+   "o": [
+    "El pelo",
+    "La piel",
+    "Las uñas",
+    "Los dientes"
+   ],
+   "c": 1,
+   "d": "La piel es el órgano más grande del cuerpo y está llena de sensores del tacto.",
+   "tp": "¿Qué parte del cuerpo nos permite sentir el calor, el frío y el dolor? ¿El pelo, La piel, Las uñas o Los dientes?",
+   "tr": "¡La piel!",
+   "td": "La piel es el órgano más grande del cuerpo y está llena de sensores del tacto."
+  },
+  {
+   "n": 56,
+   "tema": "arte",
+   "p": "¿En qué ciudad de Bolivia se celebra el carnaval con la famosa Diablada?",
+   "o": [
+    "La Paz",
+    "Oruro",
+    "Sucre",
+    "Cochabamba"
+   ],
+   "c": 1,
+   "d": "El carnaval de Oruro es Patrimonio de la Humanidad.",
+   "tp": "¿En qué ciudad de Bolivia se celebra el carnaval con la famosa Diablada? ¿La Paz, Oruro, Sucre o Cochabamba?",
+   "tr": "¡Oruro!",
+   "td": "El carnaval de Oruro es Patrimonio de la Humanidad."
+  },
+  {
+   "n": 57,
+   "tema": "ciencia",
+   "p": "¿Qué gas, que sale de carros y fábricas, aumenta el efecto invernadero?",
+   "o": [
+    "Oxígeno",
+    "Helio",
+    "Hidrógeno",
+    "Dióxido de carbono"
+   ],
+   "c": 3,
+   "d": "Es el gas que también exhalamos al respirar. En exceso, calienta demasiado el planeta.",
+   "tp": "¿Qué gas, que sale de carros y fábricas, aumenta el efecto invernadero? ¿Oxígeno, Helio, Hidrógeno o Dióxido de carbono?",
+   "tr": "¡El dióxido de carbono!",
+   "td": "Es el gas que también exhalamos al respirar. En exceso, calienta demasiado el planeta."
+  },
+  {
+   "n": 58,
+   "tema": "cuerpo",
+   "p": "¿Cuál es la temperatura normal del cuerpo humano, más o menos?",
+   "o": [
+    "37 grados",
+    "20 grados",
+    "50 grados",
+    "70 grados"
+   ],
+   "c": 0,
+   "d": "Si pasa de los 38 grados, decimos que hay fiebre.",
+   "tp": "¿Cuál es la temperatura normal del cuerpo humano, más o menos? ¿Treinta y siete grados, Veinte grados, Cincuenta grados o Setenta grados?",
+   "tr": "¡Treinta y siete grados!",
+   "td": "Si pasa de los treinta y ocho grados, decimos que hay fiebre."
+  },
+  {
+   "n": 59,
+   "tema": "arte",
+   "p": "¿Qué baile chileno de pareja imita al gallo cortejando a la gallina?",
+   "o": [
+    "Cumbia",
+    "Joropo",
+    "Cueca",
+    "Tango"
+   ],
+   "c": 2,
+   "d": "La cueca es el baile nacional de Chile y se baila con pañuelo.",
+   "tp": "¿Qué baile chileno de pareja imita al gallo cortejando a la gallina? ¿Cumbia, Joropo, Cueca o Tango?",
+   "tr": "¡La cueca!",
+   "td": "La cueca es el baile nacional de Chile y se baila con pañuelo."
+  },
+  {
+   "n": 60,
+   "tema": "animales",
+   "p": "¿Qué pez da descargas eléctricas, aunque parece una serpiente?",
+   "o": [
+    "Atún",
+    "Anguila eléctrica",
+    "Salmón",
+    "Sardina"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "tuna fish",
+     "src": "px"
+    },
+    {
+     "q": "electric eel",
+     "src": "px"
+    },
+    {
+     "q": "salmon",
+     "src": "px"
+    },
+    {
+     "q": "sardines",
+     "src": "px"
+    }
+   ],
+   "d": "Puede soltar descargas de hasta 600 voltios.",
+   "tp": "¿Qué pez da descargas eléctricas, aunque parece una serpiente? ¿Atún, Anguila eléctrica, Salmón o Sardina?",
+   "tr": "¡La anguila eléctrica!",
+   "td": "Puede soltar descargas de hasta seiscientos voltios."
+  },
+  {
+   "n": 61,
+   "tema": "ciencia",
+   "p": "¿Qué gas sueltan las plantas al hacer la fotosíntesis?",
+   "o": [
+    "Helio",
+    "Humo",
+    "Vapor azul",
+    "Oxígeno"
+   ],
+   "c": 3,
+   "d": "Gran parte del oxígeno que respiramos viene de las plantas y del plancton del mar.",
+   "tp": "¿Qué gas sueltan las plantas al hacer la fotosíntesis? ¿Helio, Humo, Vapor azul o Oxígeno?",
+   "tr": "¡Oxígeno!",
+   "td": "Gran parte del oxígeno que respiramos viene de las plantas y del plancton del mar."
+  },
+  {
+   "n": 62,
+   "tema": "clima",
+   "p": "¿Cómo se llama la aurora de colores que se ve cerca del polo sur?",
+   "o": [
+    "Aurora boreal",
+    "Arcoíris polar",
+    "Aurora austral",
+    "Eclipse"
+   ],
+   "c": 2,
+   "img_q": "aurora australis",
+   "img_modo": "revela",
+   "d": "La del polo norte es la aurora boreal. En el sur se la llama austral.",
+   "tp": "¿Cómo se llama la aurora de colores que se ve cerca del polo sur? ¿Aurora boreal, Arcoíris polar, Aurora austral o Eclipse?",
+   "tr": "¡La aurora austral!",
+   "td": "La del polo norte es la aurora boreal. En el sur se la llama austral."
+  },
+  {
+   "n": 63,
+   "tema": "arte",
+   "p": "¿Quién compuso la ópera «El barbero de Sevilla»?",
+   "o": [
+    "Rossini",
+    "Mozart",
+    "Chopin",
+    "Bach"
+   ],
+   "c": 0,
+   "d": "Rossini la estrenó en 1816, y su obertura es una de las más conocidas.",
+   "tp": "¿Quién compuso la ópera «El barbero de Sevilla»? ¿Rossini, Mozart, Chopin o Bach?",
+   "tr": "¡Rossini!",
+   "td": "Rossini la estrenó en mil ochocientos dieciséis, y su obertura es una de las más conocidas."
+  },
+  {
+   "n": 64,
+   "tema": "deportes",
+   "p": "¿En qué deporte se usa la palabra «ippon», que significa punto completo?",
+   "o": [
+    "Judo",
+    "Tenis",
+    "Voleibol",
+    "Boxeo"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "q": "judo throw",
+     "src": "px"
+    },
+    {
+     "q": "tennis",
+     "src": "px"
+    },
+    {
+     "q": "volleyball",
+     "src": "px"
+    },
+    {
+     "q": "boxing",
+     "src": "px"
+    }
+   ],
+   "d": "El judo nació en Japón y significa «camino suave».",
+   "tp": "¿En qué deporte se usa la palabra «ippon», que significa punto completo? ¿Judo, Tenis, Voleibol o Boxeo?",
+   "tr": "¡El judo!",
+   "td": "El judo nació en Japón y significa «camino suave»."
+  },
+  {
+   "n": 65,
+   "tema": "animales",
+   "p": "¿Qué pingüino vive en las islas Galápagos, el único que llega al norte del ecuador?",
+   "o": [
+    "Pingüino emperador",
+    "Pingüino de Galápagos",
+    "Pingüino rey",
+    "Pingüino adelia"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "emperor penguin",
+     "src": "px"
+    },
+    {
+     "q": "Galapagos penguin",
+     "src": "px"
+    },
+    {
+     "q": "king penguin",
+     "src": "px"
+    },
+    {
+     "q": "adelie penguin",
+     "src": "px"
+    }
+   ],
+   "d": "Vive en aguas frescas que trae la corriente de Humboldt, en plena línea del ecuador.",
+   "tp": "¿Qué pingüino vive en las islas Galápagos, el único que llega al norte del ecuador? ¿Pingüino emperador, Pingüino de Galápagos, Pingüino rey o Pingüino adelia?",
+   "tr": "¡El pingüino de Galápagos!",
+   "td": "Vive en aguas frescas que trae la corriente de Humboldt, en plena línea del ecuador."
+  },
+  {
+   "n": 66,
+   "tema": "historia",
+   "ronda": "misteriosa",
+   "p": "¿Qué lugar inca de terrazas circulares, cerca de Cusco, es este?",
+   "o": [
+    "Chavín",
+    "Pachacámac",
+    "Moray",
+    "Kuélap"
+   ],
+   "c": 2,
+   "img_q": "Moray Inca terraces",
+   "img_modo": "pregunta",
+   "d": "Entre el fondo y el borde de las terrazas, la temperatura cambia varios grados.",
+   "tp": "¿Qué lugar inca de terrazas circulares, cerca de Cusco, es este? ¿Chavín, Pachacámac, Moray o Kuélap?",
+   "tr": "¡Moray!",
+   "td": "Entre el fondo y el borde de las terrazas, la temperatura cambia varios grados."
+  },
+  {
+   "n": 67,
+   "tema": "animales",
+   "ronda": "misteriosa",
+   "p": "¿Qué animal de los Andes es este, con manchas claras alrededor de los ojos?",
+   "o": [
+    "Oso pardo",
+    "Panda",
+    "Perezoso",
+    "Oso de anteojos"
+   ],
+   "c": 3,
+   "img_q": "spectacled bear",
+   "img_modo": "pregunta",
+   "d": "Es el único oso de Sudamérica, y las manchas de su cara parecen unos anteojos.",
+   "tp": "¿Qué animal de los Andes es este, con manchas claras alrededor de los ojos? ¿Oso pardo, Panda, Perezoso o Oso de anteojos?",
+   "tr": "¡El oso de anteojos!",
+   "td": "Es el único oso de Sudamérica, y las manchas de su cara parecen unos anteojos."
+  },
+  {
+   "n": 68,
+   "tema": "geografía",
+   "ronda": "misteriosa",
+   "p": "¿Qué palacio de Granada, en España, de arcos y patios con agua, es este?",
+   "o": [
+    "Alhambra",
+    "Versalles",
+    "Kremlin",
+    "Coliseo"
+   ],
+   "c": 0,
+   "img_q": "Alhambra Granada",
+   "img_modo": "pregunta",
+   "d": "La Alhambra fue construida por gobernantes árabes hace casi mil años.",
+   "tp": "¿Qué palacio de Granada, en España, de arcos y patios con agua, es este? ¿Alhambra, Versalles, Kremlin o Coliseo?",
+   "tr": "¡La Alhambra!",
+   "td": "La Alhambra fue construida por gobernantes árabes hace casi mil años."
+  },
+  {
+   "n": 69,
+   "tema": "geografía",
+   "p": "¿Qué piedra preciosa verde hizo famosa a Colombia en todo el mundo?",
+   "o": [
+    "Rubí",
+    "Zafiro",
+    "Amatista",
+    "Esmeralda"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "q": "ruby gemstone",
+     "src": "px"
+    },
+    {
+     "q": "sapphire gemstone",
+     "src": "px"
+    },
+    {
+     "q": "amethyst",
+     "src": "px"
+    },
+    {
+     "q": "emerald gemstone",
+     "src": "px"
+    }
+   ],
+   "d": "Colombia produce algunas de las esmeraldas más valoradas del mundo.",
+   "tp": "¿Qué piedra preciosa verde hizo famosa a Colombia en todo el mundo? ¿Rubí, Zafiro, Amatista o Esmeralda?",
+   "tr": "¡La esmeralda!",
+   "td": "Colombia produce algunas de las esmeraldas más valoradas del mundo."
+  },
+  {
+   "n": 70,
+   "tema": "idiomas",
+   "p": "¿De qué idioma viene la palabra «robot», que significa «trabajo forzado»?",
+   "o": [
+    "Alemán",
+    "Checo",
+    "Japonés",
+    "Griego"
+   ],
+   "c": 1,
+   "d": "La palabra apareció en una obra de teatro checa de 1920.",
+   "tp": "¿De qué idioma viene la palabra «robot», que significa «trabajo forzado»? ¿Alemán, Checo, Japonés o Griego?",
+   "tr": "¡Checo!",
+   "td": "La palabra apareció en una obra de teatro checa de mil novecientos veinte."
+  },
+  {
+   "n": 71,
+   "tema": "clima",
+   "p": "¿Qué escala clasifica los huracanes del uno al cinco, según su viento?",
+   "o": [
+    "Richter",
+    "Mohs",
+    "Saffir-Simpson",
+    "Celsius"
+   ],
+   "c": 2,
+   "d": "Un huracán de categoría cinco tiene vientos de más de 250 kilómetros por hora.",
+   "tp": "¿Qué escala clasifica los huracanes del uno al cinco, según su viento? ¿Richter, Mohs, Saffir-Simpson o Celsius?",
+   "tr": "¡Saffir-Simpson!",
+   "td": "Un huracán de categoría cinco tiene vientos de más de doscientos cincuenta kilómetros por hora."
+  },
+  {
+   "n": 72,
+   "tema": "ciencia",
+   "p": "¿Qué escala mide la dureza de los minerales, del uno al diez, con el diamante arriba?",
+   "o": [
+    "Richter",
+    "Beaufort",
+    "Kelvin",
+    "Mohs"
+   ],
+   "c": 3,
+   "d": "En la escala de Mohs, el talco es el más blando y el diamante el más duro.",
+   "tp": "¿Qué escala mide la dureza de los minerales, del uno al diez, con el diamante arriba? ¿Richter, Beaufort, Kelvin o Mohs?",
+   "tr": "¡La escala de Mohs!",
+   "td": "En la escala de Mohs, el talco es el más blando y el diamante el más duro."
+  },
+  {
+   "n": 73,
+   "tema": "ciencia",
+   "p": "¿Cuál es el gas más ligero que existe?",
+   "o": [
+    "Hidrógeno",
+    "Oxígeno",
+    "Nitrógeno",
+    "Helio"
+   ],
+   "c": 0,
+   "d": "El hidrógeno es el elemento más abundante del universo, y el Sol está hecho sobre todo de él.",
+   "tp": "¿Cuál es el gas más ligero que existe? ¿Hidrógeno, Oxígeno, Nitrógeno o Helio?",
+   "tr": "¡El hidrógeno!",
+   "td": "El hidrógeno es el elemento más abundante del universo, y el Sol está hecho sobre todo de él."
+  },
+  {
+   "n": 74,
+   "tema": "historia",
+   "p": "¿Qué volcán de Indonesia explotó en 1815 y causó «el año sin verano»?",
+   "o": [
+    "Krakatoa",
+    "Tambora",
+    "Merapi",
+    "Fuji"
+   ],
+   "c": 1,
+   "d": "Su ceniza enfrió el clima del planeta, y en 1816 hubo heladas hasta en pleno verano.",
+   "tp": "¿Qué volcán de Indonesia explotó en mil ochocientos quince y causó «el año sin verano»? ¿Krakatoa, Tambora, Merapi o Fuji?",
+   "tr": "¡El Tambora!",
+   "td": "Su ceniza enfrió el clima del planeta, y en mil ochocientos dieciséis hubo heladas hasta en pleno verano."
+  },
+  {
+   "n": 75,
+   "tema": "historia",
+   "p": "¿Qué sabio griego calculó el tamaño de la Tierra con la sombra de un palo?",
+   "o": [
+    "Pitágoras",
+    "Sócrates",
+    "Eratóstenes",
+    "Homero"
+   ],
+   "c": 2,
+   "d": "Lo hizo hace más de 2.200 años, y su cálculo se acercó muchísimo a la medida real.",
+   "tp": "¿Qué sabio griego calculó el tamaño de la Tierra con la sombra de un palo? ¿Pitágoras, Sócrates, Eratóstenes o Homero?",
+   "tr": "¡Eratóstenes!",
+   "td": "Lo hizo hace más de dos mil doscientos años, y su cálculo se acercó muchísimo a la medida real."
+  },
+  {
+   "n": 76,
+   "tema": "geografía",
+   "p": "¿Qué nevado peruano fue elegido en 1966 como «la montaña más bella del mundo»?",
+   "o": [
+    "Huascarán",
+    "Salcantay",
+    "Ausangate",
+    "Alpamayo"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "q": "Huascaran mountain",
+     "src": "cm",
+     "must": "Huascaran",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Salcantay mountain",
+     "src": "cm",
+     "must": "Salcantay",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Ausangate mountain",
+     "src": "cm",
+     "must": "Ausangate",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Alpamayo mountain",
+     "src": "cm",
+     "must": "Alpamayo",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ],
+   "d": "El Alpamayo, en la Cordillera Blanca, tiene forma de pirámide casi perfecta.",
+   "tp": "¿Qué nevado peruano fue elegido en mil novecientos sesenta y seis como «la montaña más bella del mundo»? ¿Huascarán, Salcantay, Ausangate o Alpamayo?",
+   "tr": "¡El Alpamayo!",
+   "td": "El Alpamayo, en la Cordillera Blanca, tiene forma de pirámide casi perfecta."
+  },
+  {
+   "n": 77,
+   "tema": "animales",
+   "p": "¿Qué zorro del Ártico cambia su pelaje de marrón a blanco en invierno?",
+   "o": [
+    "Zorro ártico",
+    "Zorro rojo",
+    "Fénec",
+    "Lobo gris"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "q": "arctic fox",
+     "src": "px"
+    },
+    {
+     "q": "red fox",
+     "src": "px"
+    },
+    {
+     "q": "fennec fox",
+     "src": "px"
+    },
+    {
+     "q": "grey wolf",
+     "src": "px"
+    }
+   ],
+   "d": "Su pelaje blanco lo esconde en la nieve, y su cola espesa lo abriga al dormir.",
+   "tp": "¿Qué zorro del Ártico cambia su pelaje de marrón a blanco en invierno? ¿Zorro ártico, Zorro rojo, Fénec o Lobo gris?",
+   "tr": "¡El zorro ártico!",
+   "td": "Su pelaje blanco lo esconde en la nieve, y su cola espesa lo abriga al dormir."
+  },
+  {
+   "n": 78,
+   "tema": "deportes",
+   "p": "¿En qué ciudad francesa se hicieron los primeros Juegos Olímpicos de Invierno, en 1924?",
+   "o": [
+    "Niza",
+    "Lyon",
+    "Chamonix",
+    "París"
+   ],
+   "c": 2,
+   "img_q": "Chamonix Mont Blanc",
+   "img_modo": "revela",
+   "d": "Participaron cerca de 250 deportistas, casi todos de Europa y Norteamérica.",
+   "tp": "¿En qué ciudad francesa se hicieron los primeros Juegos Olímpicos de Invierno, en mil novecientos veinticuatro? ¿Niza, Lyon, Chamonix o París?",
+   "tr": "¡Chamonix!",
+   "td": "Participaron cerca de doscientos cincuenta deportistas, casi todos de Europa y Norteamérica."
+  },
+  {
+   "n": 79,
+   "tema": "geografía",
+   "p": "¿Cómo se llama el mar entre Sudamérica y la Antártida, famoso por sus olas enormes?",
+   "o": [
+    "Canal de Panamá",
+    "Pasaje de Drake",
+    "Estrecho de Gibraltar",
+    "Mar Caribe"
+   ],
+   "c": 1,
+   "d": "Está en el extremo sur, y los marineros lo temen por sus vientos y olas gigantes.",
+   "tp": "¿Cómo se llama el mar entre Sudamérica y la Antártida, famoso por sus olas enormes? ¿Canal de Panamá, Pasaje de Drake, Estrecho de Gibraltar o Mar Caribe?",
+   "tr": "¡El pasaje de Drake!",
+   "td": "Está en el extremo sur, y los marineros lo temen por sus vientos y olas gigantes."
+  },
+  {
+   "n": 80,
+   "tema": "geografía",
+   "p": "¿En qué país está Ulán Bator, considerada la capital más fría del mundo?",
+   "o": [
+    "Kazajistán",
+    "Rusia",
+    "Canadá",
+    "Mongolia"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "flag": "kz"
+    },
+    {
+     "flag": "ru"
+    },
+    {
+     "flag": "ca"
+    },
+    {
+     "flag": "mn"
+    }
+   ],
+   "d": "En invierno, Ulán Bator puede bajar de los 30 grados bajo cero.",
+   "tp": "¿En qué país está Ulán Bator, considerada la capital más fría del mundo? ¿Kazajistán, Rusia, Canadá o Mongolia?",
+   "tr": "¡Mongolia!",
+   "td": "En invierno, Ulán Bator puede bajar de los treinta grados bajo cero."
+  },
+  {
+   "n": 81,
+   "tema": "clima",
+   "ronda": "vf",
+   "p": "Los copos de nieve son transparentes, aunque la nieve se ve blanca.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "d": "Cada cristal es de hielo transparente; la nieve se ve blanca porque refleja la luz en todas direcciones.",
+   "tp": "¿Verdadero o falso? Los copos de nieve son transparentes, aunque la nieve se ve blanca.",
+   "tr": "¡Verdadero! Los cristales son transparentes.",
+   "td": "Cada cristal es de hielo transparente; la nieve se ve blanca porque refleja la luz en todas direcciones."
+  },
+  {
+   "n": 82,
+   "tema": "clima",
+   "ronda": "vf",
+   "p": "Ha nevado en el desierto del Sáhara.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "d": "En el pueblo argelino de Aïn Sefra la nieve ha cubierto las dunas varias veces.",
+   "tp": "¿Verdadero o falso? Ha nevado en el desierto del Sáhara.",
+   "tr": "¡Verdadero! Ha nevado sobre las dunas del Sáhara.",
+   "td": "En el pueblo argelino de Aïn Sefra la nieve ha cubierto las dunas varias veces."
+  },
+  {
+   "n": 83,
+   "tema": "ciencia",
+   "ronda": "vf",
+   "p": "Visto desde el espacio, el Sol es de color amarillo.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "Visto desde fuera de la atmósfera, el Sol es blanco. La atmósfera lo hace parecer amarillo.",
+   "tp": "¿Verdadero o falso? Visto desde el espacio, el Sol es de color amarillo.",
+   "tr": "¡Falso! Desde el espacio el Sol se ve blanco.",
+   "td": "Visto desde fuera de la atmósfera, el Sol es blanco. La atmósfera lo hace parecer amarillo."
+  },
+  {
+   "n": 84,
+   "tema": "idiomas",
+   "p": "¿De qué idioma vienen las palabras «azúcar», «aceite» y «almohada»?",
+   "o": [
+    "Francés",
+    "Árabe",
+    "Alemán",
+    "Chino"
+   ],
+   "c": 1,
+   "d": "Muchas palabras del español vienen del árabe, que se habló siglos en la península ibérica.",
+   "tp": "¿De qué idioma vienen las palabras «azúcar», «aceite» y «almohada»? ¿Francés, Árabe, Alemán o Chino?",
+   "tr": "¡Árabe!",
+   "td": "Muchas palabras del español vienen del árabe, que se habló siglos en la península ibérica."
+  },
+  {
+   "n": 85,
+   "tema": "clima",
+   "p": "¿Cómo llaman en Lima a la neblina con llovizna que cubre la ciudad en invierno?",
+   "o": [
+    "Chubasco",
+    "Granizada",
+    "Garúa",
+    "Aguacero"
+   ],
+   "c": 2,
+   "img_q": "Lima fog Miraflores",
+   "img_modo": "revela",
+   "d": "Lima casi no recibe lluvia, pero en invierno el cielo se cubre de neblina y garúa.",
+   "tp": "¿Cómo llaman en Lima a la neblina con llovizna que cubre la ciudad en invierno? ¿Chubasco, Granizada, Garúa o Aguacero?",
+   "tr": "¡La garúa!",
+   "td": "Lima casi no recibe lluvia, pero en invierno el cielo se cubre de neblina y garúa."
+  },
+  {
+   "n": 86,
+   "tema": "idiomas",
+   "p": "¿Qué país africano tiene el español como idioma oficial?",
+   "o": [
+    "Guinea Ecuatorial",
+    "Kenia",
+    "Nigeria",
+    "Egipto"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "flag": "gq"
+    },
+    {
+     "flag": "ke"
+    },
+    {
+     "flag": "ng"
+    },
+    {
+     "flag": "eg"
+    }
+   ],
+   "d": "Es el único país de África donde el español es idioma oficial.",
+   "tp": "¿Qué país africano tiene el español como idioma oficial? ¿Guinea Ecuatorial, Kenia, Nigeria o Egipto?",
+   "tr": "¡Guinea Ecuatorial!",
+   "td": "Es el único país de África donde el español es idioma oficial."
+  },
+  {
+   "n": 87,
+   "tema": "geografía",
+   "p": "¿Cómo se llama el anillo de volcanes y terremotos que rodea el océano Pacífico?",
+   "o": [
+    "Cinturón de Fuego",
+    "Anillo de Hielo",
+    "Collar del Sol",
+    "Cinturón de Orión"
+   ],
+   "c": 0,
+   "d": "Allí se concentra la mayoría de los volcanes y sismos del planeta, desde Chile hasta Japón.",
+   "tp": "¿Cómo se llama el anillo de volcanes y terremotos que rodea el océano Pacífico? ¿Cinturón de Fuego, Anillo de Hielo, Collar del Sol o Cinturón de Orión?",
+   "tr": "¡El Cinturón de Fuego!",
+   "td": "Allí se concentra la mayoría de los volcanes y sismos del planeta, desde Chile hasta Japón."
+  },
+  {
+   "n": 88,
+   "tema": "clima",
+   "p": "¿Cómo se llama el fenómeno del Ártico en que el Sol brilla incluso a medianoche en verano?",
+   "o": [
+    "Aurora boreal",
+    "Eclipse polar",
+    "Sol de medianoche",
+    "Luna roja"
+   ],
+   "c": 2,
+   "img_q": "midnight sun",
+   "img_modo": "revela",
+   "d": "En el norte de Noruega, el Sol puede no ocultarse durante semanas en verano.",
+   "tp": "¿Cómo se llama el fenómeno del Ártico en que el Sol brilla incluso a medianoche en verano? ¿Aurora boreal, Eclipse polar, Sol de medianoche o Luna roja?",
+   "tr": "¡El Sol de medianoche!",
+   "td": "En el norte de Noruega, el Sol puede no ocultarse durante semanas en verano."
+  },
+  {
+   "n": 89,
+   "tema": "clima",
+   "p": "¿Cómo se llama el viento cálido y seco que baja de los Andes a Mendoza, en Argentina?",
+   "o": [
+    "Mistral",
+    "Zonda",
+    "Siroco",
+    "Monzón"
+   ],
+   "c": 1,
+   "d": "El zonda puede soplar a más de 100 kilómetros por hora y llena el aire de polvo.",
+   "tp": "¿Cómo se llama el viento cálido y seco que baja de los Andes a Mendoza, en Argentina? ¿Mistral, Zonda, Siroco o Monzón?",
+   "tr": "¡El zonda!",
+   "td": "El zonda puede soplar a más de cien kilómetros por hora y llena el aire de polvo."
+  },
+  {
+   "n": 90,
+   "tema": "ciencia",
+   "p": "¿Cómo se llama el proceso por el que el vapor de agua se enfría y se vuelve líquido?",
+   "o": [
+    "Evaporación",
+    "Congelación",
+    "Fusión",
+    "Condensación"
+   ],
+   "c": 3,
+   "d": "Así se forman las gotitas de las nubes y las gotas que empañan un vaso frío.",
+   "tp": "¿Cómo se llama el proceso por el que el vapor de agua se enfría y se vuelve líquido? ¿Evaporación, Congelación, Fusión o Condensación?",
+   "tr": "¡La condensación!",
+   "td": "Así se forman las gotitas de las nubes y las gotas que empañan un vaso frío."
+  },
+  {
+   "n": 91,
+   "tema": "clima",
+   "p": "¿Cómo se llama el remolino de viento y agua, parecido a un tornado, sobre el mar?",
+   "o": [
+    "Marejada",
+    "Tromba marina",
+    "Corriente",
+    "Resaca"
+   ],
+   "c": 1,
+   "img_q": "waterspout",
+   "img_modo": "revela",
+   "d": "Las trombas marinas suelen durar pocos minutos y se ven sobre todo en aguas cálidas.",
+   "tp": "¿Cómo se llama el remolino de viento y agua, parecido a un tornado, sobre el mar? ¿Marejada, Tromba marina, Corriente o Resaca?",
+   "tr": "¡La tromba marina!",
+   "td": "Las trombas marinas suelen durar pocos minutos y se ven sobre todo en aguas cálidas."
+  },
+  {
+   "n": 92,
+   "tema": "geografía",
+   "p": "¿Qué país del norte de Europa se conoce como «la tierra de los mil lagos»?",
+   "o": [
+    "Finlandia",
+    "Suecia",
+    "Dinamarca",
+    "Italia"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "flag": "fi"
+    },
+    {
+     "flag": "se"
+    },
+    {
+     "flag": "dk"
+    },
+    {
+     "flag": "it"
+    }
+   ],
+   "d": "Finlandia tiene más de 180.000 lagos, y muchas casas tienen su propia sauna.",
+   "tp": "¿Qué país del norte de Europa se conoce como «la tierra de los mil lagos»? ¿Finlandia, Suecia, Dinamarca o Italia?",
+   "tr": "¡Finlandia!",
+   "td": "Finlandia tiene más de ciento ochenta mil lagos, y muchas casas tienen su propia sauna."
+  },
+  {
+   "n": 93,
+   "tema": "geografía",
+   "p": "¿Qué géiser del parque Yellowstone lanza agua caliente más o menos cada hora y media?",
+   "o": [
+    "Strokkur",
+    "El Tatio",
+    "Pohutu",
+    "Old Faithful"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "q": "Strokkur geyser",
+     "src": "cm",
+     "must": "Strokkur",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "El Tatio geysers",
+     "src": "cm",
+     "must": "Tatio",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Pohutu geyser",
+     "src": "cm",
+     "must": "Pohutu",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    },
+    {
+     "q": "Old Faithful geyser",
+     "src": "cm",
+     "must": "Faithful",
+     "not": [
+      "comparison",
+      "size",
+      "diagram",
+      "map",
+      "orbit"
+     ]
+    }
+   ],
+   "d": "Su nombre significa «Viejo Fiel», porque es muy puntual: erupciona unas 17 veces al día.",
+   "tp": "¿Qué géiser del parque Yellowstone lanza agua caliente más o menos cada hora y media? ¿Strokkur, El Tatio, Pohutu o Old Faithful?",
+   "tr": "¡Old Faithful!",
+   "td": "Su nombre significa «Viejo Fiel», porque es muy puntual: erupciona unas diecisiete veces al día."
+  },
+  {
+   "n": 94,
+   "tema": "música",
+   "p": "¿Qué compositor ruso escribió «El cascanueces», el ballet de la Navidad?",
+   "o": [
+    "Beethoven",
+    "Bach",
+    "Tchaikovsky",
+    "Mozart"
+   ],
+   "c": 2,
+   "d": "La Danza del Hada de Azúcar de «El cascanueces» es una de las melodías más famosas del mundo.",
+   "tp": "¿Qué compositor ruso escribió «El cascanueces», el ballet de la Navidad? ¿Beethoven, Bach, Tchaikovsky o Mozart?",
+   "tr": "¡Tchaikovsky!",
+   "td": "La Danza del Hada de Azúcar de «El cascanueces» es una de las melodías más famosas del mundo."
+  },
+  {
+   "n": 95,
+   "tema": "geografía",
+   "p": "¿En qué país se celebra el festival de la nieve de Sapporo, con esculturas gigantes?",
+   "o": [
+    "China",
+    "India",
+    "Tailandia",
+    "Japón"
+   ],
+   "c": 3,
+   "img_q": "Sapporo Snow Festival",
+   "img_modo": "revela",
+   "d": "Algunas esculturas de hielo y nieve miden varios pisos de alto.",
+   "tp": "¿En qué país se celebra el festival de la nieve de Sapporo, con esculturas gigantes? ¿China, India, Tailandia o Japón?",
+   "tr": "¡Japón!",
+   "td": "Algunas esculturas de hielo y nieve miden varios pisos de alto."
+  },
+  {
+   "n": 96,
+   "tema": "historia",
+   "p": "¿Qué cultura mesoamericana usaba el cero en sus cálculos hace más de mil quinientos años?",
+   "o": [
+    "Los vikingos",
+    "Los mayas",
+    "Los romanos",
+    "Los griegos"
+   ],
+   "c": 1,
+   "d": "El cero es una gran invención de los mayas, y de los antiguos hindúes.",
+   "tp": "¿Qué cultura mesoamericana usaba el cero en sus cálculos hace más de mil quinientos años? ¿Los vikingos, Los mayas, Los romanos o Los griegos?",
+   "tr": "¡Los mayas!",
+   "td": "El cero es una gran invención de los mayas, y de los antiguos hindúes."
+  },
+  {
+   "n": 97,
+   "tema": "arte",
+   "p": "¿Qué baile venezolano, con arpa y maracas, es el baile nacional de su país?",
+   "o": [
+    "Tango",
+    "Cueca",
+    "Joropo",
+    "Merengue"
+   ],
+   "c": 2,
+   "d": "El joropo se baila zapateando y se toca con arpa, cuatro y maracas.",
+   "tp": "¿Qué baile venezolano, con arpa y maracas, es el baile nacional de su país? ¿Tango, Cueca, Joropo o Merengue?",
+   "tr": "¡El joropo!",
+   "td": "El joropo se baila zapateando y se toca con arpa, cuatro y maracas."
+  },
+  {
+   "n": 98,
+   "tema": "naturaleza",
+   "p": "¿Qué cacto de México y de EE. UU. crece como un enorme candelabro con brazos?",
+   "o": [
+    "Saguaro",
+    "Nopal",
+    "Agave",
+    "Sábila"
+   ],
+   "c": 0,
+   "o_fotos": [
+    {
+     "q": "saguaro cactus",
+     "src": "px"
+    },
+    {
+     "q": "prickly pear nopal",
+     "src": "px"
+    },
+    {
+     "q": "agave plant",
+     "src": "px"
+    },
+    {
+     "q": "aloe vera",
+     "src": "px"
+    }
+   ],
+   "d": "Un saguaro puede vivir más de cien años y alcanzar doce metros.",
+   "tp": "¿Qué cacto de México y de EE. UU. crece como un enorme candelabro con brazos? ¿Saguaro, Nopal, Agave o Sábila?",
+   "tr": "¡El saguaro!",
+   "td": "Un saguaro puede vivir más de cien años y alcanzar doce metros."
+  },
+  {
+   "n": 99,
+   "tema": "geografía",
+   "p": "¿En qué país europeo está el volcán Etna, en la isla de Sicilia?",
+   "o": [
+    "España",
+    "Grecia",
+    "Italia",
+    "Portugal"
+   ],
+   "c": 2,
+   "o_fotos": [
+    {
+     "flag": "es"
+    },
+    {
+     "flag": "gr"
+    },
+    {
+     "flag": "it"
+    },
+    {
+     "flag": "pt"
+    }
+   ],
+   "d": "El Etna es uno de los volcanes más activos del mundo y tiene nieve en su cima en invierno.",
+   "tp": "¿En qué país europeo está el volcán Etna, en la isla de Sicilia? ¿España, Grecia, Italia o Portugal?",
+   "tr": "¡Italia!",
+   "td": "El Etna es uno de los volcanes más activos del mundo y tiene nieve en su cima en invierno."
+  },
+  {
+   "n": 100,
+   "tema": "clima",
+   "p": "¿Cómo se llama el lugar de Venezuela donde caen rayos casi todas las noches?",
+   "o": [
+    "Luces del Orinoco",
+    "Rayos de Canaima",
+    "Fuego del Roraima",
+    "Relámpago del Catatumbo"
+   ],
+   "c": 3,
+   "img_q": "Catatumbo lightning",
+   "img_modo": "revela",
+   "d": "Sobre el lago de Maracaibo hay tormentas más de cien noches al año, y se ven desde muy lejos.",
+   "tp": "¿Cómo se llama el lugar de Venezuela donde caen rayos casi todas las noches? ¿Luces del Orinoco, Rayos de Canaima, Fuego del Roraima o Relámpago del Catatumbo?",
+   "tr": "¡El Relámpago del Catatumbo!",
+   "td": "Sobre el lago de Maracaibo hay tormentas más de cien noches al año, y se ven desde muy lejos."
+  }
+ ],
+ "extra_tts": {
+  "an_tema": [
+   "anunciador",
+   "Hoy jugamos: ¡el clima y los fenómenos de la naturaleza, con rayos, volcanes y huracanes!"
+  ],
+  "pr_intro": [
+   "presentador",
+   "¡Hola, familia! Hoy sopla un episodio con cien preguntas de clima, tormentas y naturaleza. ¿Llegarán a la última sin que se los lleve el viento?"
+  ],
+  "co_intro": [
+   "copresentadora",
+   "Hay nubes que pesan como cien elefantes, nieve en el desierto y un lugar con rayos casi todas las noches. ¡MAX ya trajo su paraguas!"
+  ],
+  "co_fama": [
+   "copresentadora",
+   "¡Aplausos para los mejores jugadores del episodio anterior! Sus nombres brillan en el ranking de la pantalla."
+  ],
+  "charla05_pr": [
+   "presentador",
+   "¡Arcoíris, impermeables y copos de nieve! Hoy el clima está de fiesta, y yo sin paraguas."
+  ],
+  "charla05_co": [
+   "copresentadora",
+   "Tus tornillos se oxidarían, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla10_pr": [
+   "presentador",
+   "¡Un reno entre la nieve! Yo creía que solo tiraba del trineo en Navidad."
+  ],
+  "charla10_co": [
+   "copresentadora",
+   "Los renos trabajan todo el año, MAX. Ahora vienen tres fotos misteriosas: ¡atentos, familia!"
+  ],
+  "charla15_pr": [
+   "presentador",
+   "¡Rayos, granizo y un volcán! Qué fotos tan potentes, casi me despeino."
+  ],
+  "charla15_co": [
+   "copresentadora",
+   "Tú no tienes pelo, MAX. Familia, ¿cómo va su puntaje?"
+  ],
+  "charla20_pr": [
+   "presentador",
+   "¡Protector solar y bufanda en la misma ronda! Mi pronóstico personal es calor y frío."
+  ],
+  "charla20_co": [
+   "copresentadora",
+   "Ese pronóstico no existe, MAX. Ahora vienen tres afirmaciones: ¿verdadero o falso? ¡Atentos!"
+  ],
+  "charla25_pr": [
+   "presentador",
+   "¡Una nube que pesa como cien elefantes! Yo no me sentaré bajo ninguna."
+  ],
+  "charla25_co": [
+   "copresentadora",
+   "Queda una más, MAX. Familia, ¿verdadero o falso? ¡Atentos!"
+  ],
+  "charla30_pr": [
+   "presentador",
+   "¡Chocolate caliente y una rana croando bajo la lluvia! Qué ronda tan rica y tan ruidosa."
+  ],
+  "charla30_co": [
+   "copresentadora",
+   "Y sin probar un sorbo, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla35_pr": [
+   "presentador",
+   "¡El Niño, la Niña y la corriente de Humboldt! Hoy el océano tiene más nombres que mi familia de robots."
+  ],
+  "charla35_co": [
+   "copresentadora",
+   "Y todos son del Pacífico, MAX. Familia, ¿cómo va su puntaje?"
+  ],
+  "charla40_pr": [
+   "presentador",
+   "¿Cinco preguntas con solo cinco segundos? ¡Mi procesador ya empezó a sudar aceite!"
+  ],
+  "charla40_co": [
+   "copresentadora",
+   "Es la ronda relámpago, MAX. Familia, ¡a toda velocidad!"
+  ],
+  "charla45_pr": [
+   "presentador",
+   "¡Qué rápido pasó todo! Hasta la llovizna se quedó atrás."
+  ],
+  "charla45_co": [
+   "copresentadora",
+   "Respiren un momento, familia, y abran el ranking del celular."
+  ],
+  "charla50_pr": [
+   "presentador",
+   "¡Un correcaminos veloz y un salar que parece un espejo! Yo quiero verlos en persona."
+  ],
+  "charla50_co": [
+   "copresentadora",
+   "Con tu pasaporte de robot llegas volando, MAX. Familia, ¡a revisar el ranking!"
+  ],
+  "charla55_pr": [
+   "presentador",
+   "¡Bobsleigh y un anemómetro! Yo me mareo solo de imaginar la pista."
+  ],
+  "charla55_co": [
+   "copresentadora",
+   "Agárrate fuerte, MAX. Familia, ¿cómo va su puntaje?"
+  ],
+  "charla60_pr": [
+   "presentador",
+   "¡Una anguila eléctrica y una cueca! Qué mezcla tan chispeante."
+  ],
+  "charla60_co": [
+   "copresentadora",
+   "Y sin enchufe, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla65_pr": [
+   "presentador",
+   "¡Un pingüino en plena línea del ecuador! Hoy los animales tienen el mundo al revés."
+  ],
+  "charla65_co": [
+   "copresentadora",
+   "Ahora vienen tres fotos misteriosas, MAX. Familia, ¡abran bien los ojos!"
+  ],
+  "charla70_pr": [
+   "presentador",
+   "¡Terrazas incas, un oso con anteojos y una esmeralda! Hoy cada foto es un tesoro."
+  ],
+  "charla70_co": [
+   "copresentadora",
+   "Y tu nombre de robot viene del checo, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla75_pr": [
+   "presentador",
+   "¡Un volcán que apagó el verano y un sabio con un palo! Mi cabeza da vueltas."
+  ],
+  "charla75_co": [
+   "copresentadora",
+   "Es la ciencia, MAX. Familia, ¿cómo va su puntaje?"
+  ],
+  "charla80_pr": [
+   "presentador",
+   "¡La montaña más bella del mundo y la capital más fría! Yo iría con abrigo."
+  ],
+  "charla80_co": [
+   "copresentadora",
+   "Y con aceite para tus bisagras, MAX. Ahora vienen tres afirmaciones: ¡atentos, familia!"
+  ],
+  "charla85_pr": [
+   "presentador",
+   "¡Nieve en el Sáhara y un arcoíris redondo! Hoy la naturaleza no deja de sorprender."
+  ],
+  "charla85_co": [
+   "copresentadora",
+   "Respira, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "charla90_pr": [
+   "presentador",
+   "¡Un sol que no se pone y un viento que baja de los Andes! Yo necesito unas gafas."
+  ],
+  "charla90_co": [
+   "copresentadora",
+   "Y un peine, MAX. Familia, ¿cómo va su puntaje?"
+  ],
+  "charla95_pr": [
+   "presentador",
+   "¡Un géiser muy puntual y un festival de esculturas de nieve! Quiero llevar mi pala."
+  ],
+  "charla95_co": [
+   "copresentadora",
+   "Mejor lleva una bufanda, MAX. Familia, ¡abran el ranking del celular!"
+  ],
+  "pr_cierre": [
+   "presentador",
+   "¡Terminó la tormenta de preguntas, familia! Cuéntennos en los comentarios cuántas respondieron bien y cuál fue su puntaje. ¡Gracias por jugar!"
+  ]
+ }
+}
