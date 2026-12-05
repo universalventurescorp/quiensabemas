@@ -1,0 +1,24 @@
+{
+ "id": "ep031",
+ "fecha": "2026-12-09",
+ "formato": "normal",
+ "estado": "en_proceso",
+ "codigo_sala": "SELVA",
+ "titulo": "Selvas, ríos y animales de la Amazonía",
+ "titulo_youtube": "¿Cuánto sabes de la AMAZONÍA y las SELVAS? 100 preguntas para jugar en familia | ¿Quién Sabe Más?",
+ "descripcion": "Cien preguntas sobre la Amazonía, las selvas del mundo, ríos gigantes y animales sorprendentes, mezcladas con historia, comida y cultura de Latinoamérica y el Perú. Para jugar en familia frente a la tele, con imágenes misteriosas, verdadero o falso y una ronda relámpago. ¿Llegas a la 100? ¡Cuéntanos tu puntaje en los comentarios!",
+ "tags": [
+  "amazonía",
+  "selva",
+  "animales",
+  "trivia en familia",
+  "preguntas y respuestas",
+  "juego para la tele"
+ ],
+ "tema_miniatura": "AMAZONÍA Y SELVAS",
+ "reto_miniatura": "¿Llegas a la 100?",
+ "objetivo_preguntas": 100,
+ "total_anunciado": 100,
+ "preguntas": [],
+ "extra_tts": {}
+}

@@ -1,0 +1,969 @@
+{
+ "id": "ep029",
+ "fecha": "2026-12-07",
+ "formato": "normal",
+ "estado": "en_proceso",
+ "codigo_sala": "EXPLORA",
+ "titulo": "Exploradores, viajes y grandes aventuras",
+ "titulo_youtube": "¿Cuánto sabes de EXPLORADORES y AVENTURAS? 100 preguntas para jugar en familia | ¿Quién Sabe Más?",
+ "descripcion": "Cien preguntas sobre exploradores, polos, montañas, selvas y viajes por el mundo, mezcladas con animales, historia y cultura de Latinoamérica y el Perú. Para jugar en familia frente a la tele, con imágenes misteriosas, verdadero o falso y una ronda relámpago. ¿Llegas a la 100? ¡Cuéntanos tu puntaje en los comentarios!",
+ "tags": [
+  "exploradores",
+  "viajes",
+  "aventuras",
+  "trivia en familia",
+  "preguntas y respuestas",
+  "juego para la tele"
+ ],
+ "tema_miniatura": "EXPLORADORES Y AVENTURAS",
+ "reto_miniatura": "¿Llegas a la 100?",
+ "objetivo_preguntas": 100,
+ "total_anunciado": 100,
+ "preguntas": [
+  {
+   "n": 1,
+   "tema": "animales",
+   "p": "¿Qué raza de perro es famosa por tirar de trineos en las regiones polares?",
+   "o": [
+    "Labrador",
+    "Bulldog",
+    "Chihuahua",
+    "Husky siberiano"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "q": "labrador",
+     "src": "px"
+    },
+    {
+     "q": "bulldog",
+     "src": "px"
+    },
+    {
+     "q": "chihuahua",
+     "src": "px"
+    },
+    {
+     "q": "siberian husky",
+     "src": "px"
+    }
+   ],
+   "d": "Resiste temperaturas de menos 50 grados.",
+   "tp": "¿Qué raza de perro es famosa por tirar de trineos en las regiones polares? ¿Labrador, Bulldog, Chihuahua o Husky siberiano?",
+   "tr": "¡El husky siberiano!",
+   "td": "Resiste temperaturas de menos cincuenta grados."
+  },
+  {
+   "n": 2,
+   "tema": "cine",
+   "p": "¿Cómo se llama la princesa de «Frozen» que convierte todo en hielo?",
+   "o": [
+    "Ana",
+    "Elsa",
+    "Bella",
+    "Moana"
+   ],
+   "c": 1,
+   "d": "La canción «Libre soy» es de esa película.",
+   "tp": "¿Cómo se llama la princesa de «Frozen» que convierte todo en hielo? ¿Ana, Elsa, Bella o Moana?",
+   "tr": "¡Elsa!",
+   "td": "La canción «Libre soy» es de esa película."
+  },
+  {
+   "n": 3,
+   "tema": "matemáticas",
+   "p": "¿Cuánto es la mitad de 250?",
+   "o": [
+    "100",
+    "125",
+    "150",
+    "175"
+   ],
+   "c": 1,
+   "d": "Y la mitad de 125 es 62,5.",
+   "tp": "¿Cuánto es la mitad de doscientos cincuenta? ¿cien, ciento veinticinco, ciento cincuenta o ciento setenta y cinco?",
+   "tr": "¡Ciento veinticinco!",
+   "td": "Y la mitad de ciento veinticinco es sesenta y dos coma cinco."
+  },
+  {
+   "n": 4,
+   "tema": "tecnología",
+   "p": "¿Cómo se llama el avión de pasajeros de dos pisos de Airbus, el más grande del mundo?",
+   "o": [
+    "Cessna",
+    "Boeing 747",
+    "Concorde",
+    "A380"
+   ],
+   "c": 3,
+   "d": "Puede llevar a más de 500 personas.",
+   "tp": "¿Cómo se llama el avión de pasajeros de dos pisos de Airbus, el más grande del mundo? ¿Cessna, Boeing setecientos cuarenta y siete, Concorde o Atrescientos ochenta?",
+   "tr": "¡El A380!",
+   "td": "Puede llevar a más de quinientos personas.",
+   "o_fotos": [
+    {
+     "q": "Cessna plane",
+     "src": "px"
+    },
+    {
+     "q": "Boeing 747",
+     "src": "px"
+    },
+    {
+     "q": "Concorde",
+     "src": "px"
+    },
+    {
+     "q": "Airbus A380",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "tema": "literatura",
+   "p": "¿Qué novela de Julio Verne cuenta la apuesta de Phileas Fogg?",
+   "o": [
+    "Vuelta al mundo en 80 días",
+    "Viaje al centro de la Tierra",
+    "De la Tierra a la Luna",
+    "La isla misteriosa"
+   ],
+   "c": 0,
+   "d": "Fogg viaja con su ayudante Passepartout.",
+   "tp": "¿Qué novela de Julio Verne cuenta la apuesta de Phileas Fogg? ¿Vuelta al mundo en ochenta días, Viaje al centro de la Tierra, De la Tierra a la Luna o La isla misteriosa?",
+   "tr": "¡La vuelta al mundo en ochenta días!",
+   "td": "Fogg viaja con su ayudante Passepartout."
+  },
+  {
+   "n": 6,
+   "tema": "geografía",
+   "p": "¿Qué línea imaginaria marca la longitud cero y pasa por Greenwich, cerca de Londres?",
+   "o": [
+    "Círculo polar",
+    "Ecuador",
+    "Trópico de Cáncer",
+    "Meridiano de Greenwich"
+   ],
+   "c": 3,
+   "d": "De ella se cuentan las longitudes de todo el mundo.",
+   "tp": "¿Qué línea imaginaria marca la longitud cero y pasa por Greenwich, cerca de Londres? ¿Círculo polar, Ecuador, Trópico de Cáncer o Meridiano de Greenwich?",
+   "tr": "¡El meridiano de Greenwich!",
+   "td": "De ella se cuentan las longitudes de todo el mundo."
+  },
+  {
+   "n": 7,
+   "tema": "historia",
+   "p": "¿Qué aviador cruzó solo el océano Atlántico, sin escalas, en 1927?",
+   "o": [
+    "Lindbergh",
+    "Wright",
+    "Earhart",
+    "Santos Dumont"
+   ],
+   "c": 0,
+   "d": "Su avión se llamaba «Spirit of St. Louis».",
+   "tp": "¿Qué aviador cruzó solo el océano Atlántico, sin escalas, en mil novecientos veintisiete? ¿Lindbergh, Wright, Earhart o Santos Dumont?",
+   "tr": "¡Charles Lindbergh!",
+   "td": "Su avión se llamaba «Spirit of St. Louis»."
+  },
+  {
+   "n": 8,
+   "tema": "geografía",
+   "p": "¿Cómo se llama el tren japonés de alta velocidad que se llama «tren bala»?",
+   "o": [
+    "Maglev",
+    "Eurostar",
+    "TGV",
+    "Shinkansen"
+   ],
+   "c": 3,
+   "d": "Empezó a funcionar en 1964, para los Juegos Olímpicos de Tokio.",
+   "tp": "¿Cómo se llama el tren japonés de alta velocidad que se llama «tren bala»? ¿Maglev, Eurostar, TGV o Shinkansen?",
+   "tr": "¡El Shinkansen!",
+   "td": "Empezó a funcionar en mil novecientos sesenta y cuatro, para los Juegos Olímpicos de Tokio.",
+   "o_fotos": [
+    {
+     "q": "maglev train",
+     "src": "px"
+    },
+    {
+     "q": "Eurostar train",
+     "src": "px"
+    },
+    {
+     "q": "TGV train",
+     "src": "px"
+    },
+    {
+     "q": "shinkansen bullet train",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "tema": "geografía",
+   "p": "¿Cuál es la capital de Finlandia?",
+   "o": [
+    "Oslo",
+    "Estocolmo",
+    "Helsinki",
+    "Copenhague"
+   ],
+   "c": 2,
+   "d": "Finlandia tiene cerca de 188.000 lagos.",
+   "tp": "¿Cuál es la capital de Finlandia? ¿Oslo, Estocolmo, Helsinki o Copenhague?",
+   "tr": "¡Helsinki!",
+   "td": "Finlandia tiene cerca de ciento ochenta y ocho mil lagos."
+  },
+  {
+   "n": 10,
+   "tema": "naturaleza",
+   "p": "¿Cómo se llama el período de mil años?",
+   "o": [
+    "Siglo",
+    "Década",
+    "Milenio",
+    "Era"
+   ],
+   "c": 2,
+   "d": "Estamos en el tercer milenio de nuestra era.",
+   "tp": "¿Cómo se llama el período de mil años? ¿Siglo, Década, Milenio o Era?",
+   "tr": "¡Milenio!",
+   "td": "Estamos en el tercer milenio de nuestra era."
+  },
+  {
+   "n": 11,
+   "tema": "arte",
+   "ronda": "misteriosa",
+   "p": "¿Qué templo gigante de Camboya, rodeado de agua, es este?",
+   "o": [
+    "Alhambra",
+    "Borobudur",
+    "Taj Mahal",
+    "Angkor Wat"
+   ],
+   "c": 3,
+   "img_q": "Angkor Wat",
+   "img_modo": "pregunta",
+   "d": "Es la construcción religiosa más grande del mundo.",
+   "tp": "Miren bien la foto. ¿Qué templo gigante de Camboya, rodeado de agua, es este? ¿Alhambra, Borobudur, Taj Mahal o Angkor Wat?",
+   "tr": "¡Angkor Wat!",
+   "td": "Es la construcción religiosa más grande del mundo."
+  },
+  {
+   "n": 12,
+   "tema": "geografía",
+   "ronda": "misteriosa",
+   "p": "¿Qué puente rojo de San Francisco es este?",
+   "o": [
+    "Golden Gate",
+    "Puente de Brooklyn",
+    "Puente de Londres",
+    "Puente Rialto"
+   ],
+   "c": 0,
+   "img_q": "Golden Gate Bridge",
+   "img_modo": "pregunta",
+   "d": "Es de color rojo anaranjado para verse bien entre la niebla.",
+   "tp": "Miren bien la foto. ¿Qué puente rojo de San Francisco es este? ¿Golden Gate, Puente de Brooklyn, Puente de Londres o Puente Rialto?",
+   "tr": "¡El Golden Gate!",
+   "td": "Es de color rojo anaranjado para verse bien entre la niebla."
+  },
+  {
+   "n": 13,
+   "tema": "arte",
+   "ronda": "misteriosa",
+   "p": "¿Qué catedral rusa de cúpulas coloridas es esta?",
+   "o": [
+    "San Basilio",
+    "Notre Dame",
+    "Sagrada Familia",
+    "San Pedro"
+   ],
+   "c": 0,
+   "img_q": "Saint Basil's Cathedral",
+   "img_modo": "pregunta",
+   "d": "Está en la Plaza Roja de Moscú.",
+   "tp": "Miren bien la foto. ¿Qué catedral rusa de cúpulas coloridas es esta? ¿San Basilio, Notre Dame, Sagrada Familia o San Pedro?",
+   "tr": "¡La catedral de San Basilio!",
+   "td": "Está en la Plaza Roja de Moscú."
+  },
+  {
+   "n": 14,
+   "tema": "inventos",
+   "p": "¿Qué instrumento usaban los marinos para medir la altura del Sol y las estrellas?",
+   "o": [
+    "Sextante",
+    "Metrónomo",
+    "Barómetro",
+    "Estetoscopio"
+   ],
+   "c": 0,
+   "img_q": "Sextant",
+   "img_modo": "revela",
+   "d": "Con él calculaban la latitud del barco.",
+   "tp": "¿Qué instrumento usaban los marinos para medir la altura del Sol y las estrellas? ¿Sextante, Metrónomo, Barómetro o Estetoscopio?",
+   "tr": "¡El sextante!",
+   "td": "Con él calculaban la latitud del barco.",
+   "o_fotos": [
+    {
+     "q": "sextant",
+     "src": "px"
+    },
+    {
+     "q": "metronome",
+     "src": "px"
+    },
+    {
+     "q": "barometer",
+     "src": "px"
+    },
+    {
+     "q": "stethoscope",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "tema": "geografía",
+   "p": "¿Cuántos husos horarios tiene el mundo?",
+   "o": [
+    "12",
+    "18",
+    "24",
+    "30"
+   ],
+   "c": 2,
+   "d": "Cada uno corresponde a una hora de diferencia.",
+   "tp": "¿Cuántos husos horarios tiene el mundo? ¿doce, dieciocho, veinticuatro o treinta?",
+   "tr": "¡Veinticuatro!",
+   "td": "Cada uno corresponde a una hora de diferencia."
+  },
+  {
+   "n": 16,
+   "tema": "geografía",
+   "p": "¿En qué país termina el Camino de Santiago, tras llegar a Santiago de Compostela?",
+   "o": [
+    "Portugal",
+    "España",
+    "Francia",
+    "Italia"
+   ],
+   "c": 1,
+   "d": "Millones de peregrinos lo han recorrido desde la Edad Media.",
+   "tp": "¿En qué país termina el Camino de Santiago, tras llegar a Santiago de Compostela? ¿Portugal, España, Francia o Italia?",
+   "tr": "¡España!",
+   "td": "Millones de peregrinos lo han recorrido desde la Edad Media.",
+   "o_fotos": [
+    {
+     "flag": "pt"
+    },
+    {
+     "flag": "es"
+    },
+    {
+     "flag": "fr"
+    },
+    {
+     "flag": "it"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "tema": "geografía",
+   "p": "¿Cuál es la capital de Irlanda?",
+   "o": [
+    "Cork",
+    "Belfast",
+    "Dublín",
+    "Galway"
+   ],
+   "c": 2,
+   "d": "Su símbolo es el trébol de tres hojas.",
+   "tp": "¿Cuál es la capital de Irlanda? ¿Cork, Belfast, Dublín o Galway?",
+   "tr": "¡Dublín!",
+   "td": "Su símbolo es el trébol de tres hojas."
+  },
+  {
+   "n": 18,
+   "tema": "literatura",
+   "p": "¿Qué capitán de una novela de Julio Verne viaja en el submarino Nautilus?",
+   "o": [
+    "Garfio",
+    "Ahab",
+    "Nemo",
+    "Flint"
+   ],
+   "c": 2,
+   "d": "La novela es «Veinte mil leguas de viaje submarino».",
+   "tp": "¿Qué capitán de una novela de Julio Verne viaja en el submarino Nautilus? ¿Garfio, Ahab, Nemo o Flint?",
+   "tr": "¡El capitán Nemo!",
+   "td": "La novela es «Veinte mil leguas de viaje submarino»."
+  },
+  {
+   "n": 19,
+   "tema": "geografía",
+   "p": "¿En qué país está el Cabo de Hornos, en el extremo sur de América?",
+   "o": [
+    "Argentina",
+    "Chile",
+    "Uruguay",
+    "Perú"
+   ],
+   "c": 1,
+   "img_q": "Cape Horn",
+   "img_modo": "revela",
+   "d": "Pasarlo era un enorme reto para los antiguos veleros.",
+   "tp": "¿En qué país está el Cabo de Hornos, en el extremo sur de América? ¿Argentina, Chile, Uruguay o Perú?",
+   "tr": "¡Chile!",
+   "td": "Pasarlo era un enorme reto para los antiguos veleros.",
+   "o_fotos": [
+    {
+     "flag": "ar"
+    },
+    {
+     "flag": "cl"
+    },
+    {
+     "flag": "uy"
+    },
+    {
+     "flag": "pe"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "tema": "historia",
+   "p": "¿De qué madera, muy ligera, estaba hecha la balsa Kon-Tiki?",
+   "o": [
+    "Caoba",
+    "Roble",
+    "Pino",
+    "Balsa"
+   ],
+   "c": 3,
+   "d": "Esa madera se cortó en el Ecuador.",
+   "tp": "¿De qué madera, muy ligera, estaba hecha la balsa Kon-Tiki? ¿Caoba, Roble, Pino o Balsa?",
+   "tr": "¡De balsa!",
+   "td": "Esa madera se cortó en el Ecuador."
+  },
+  {
+   "n": 21,
+   "tema": "ciencia",
+   "ronda": "vf",
+   "p": "La Tierra es una esfera perfecta.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "Está un poco achatada en los polos y ensanchada en el ecuador.",
+   "tp": "¿Verdadero o falso? La Tierra es una esfera perfecta.",
+   "tr": "¡Falso! Está algo achatada.",
+   "td": "Está un poco achatada en los polos y ensanchada en el ecuador."
+  },
+  {
+   "n": 22,
+   "tema": "animales",
+   "ronda": "vf",
+   "p": "Los cocodrilos lloran de verdad cuando comen.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "Sus ojos se humedecen, pero no por tristeza.",
+   "tp": "¿Verdadero o falso? Los cocodrilos lloran de verdad cuando comen.",
+   "tr": "¡Falso! Es solo un dicho.",
+   "td": "Sus ojos se humedecen, pero no por tristeza."
+  },
+  {
+   "n": 23,
+   "tema": "comida",
+   "ronda": "vf",
+   "p": "La papa es originaria de los Andes de América del Sur.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "d": "Se cultiva allí desde hace miles de años y llegó a Europa en el siglo dieciséis.",
+   "tp": "¿Verdadero o falso? La papa es originaria de los Andes de América del Sur.",
+   "tr": "¡Verdadero! Nació en los Andes.",
+   "td": "Se cultiva allí desde hace miles de años y llegó a Europa en el siglo dieciséis."
+  },
+  {
+   "n": 24,
+   "tema": "geografía",
+   "p": "¿Cuántos metros mide aproximadamente el monte Everest sobre el nivel del mar?",
+   "o": [
+    "6.848",
+    "7.849",
+    "8.849",
+    "9.849"
+   ],
+   "c": 2,
+   "d": "Su altura se midió de nuevo en 2020 entre Nepal y China.",
+   "tp": "¿Cuántos metros mide aproximadamente el monte Everest sobre el nivel del mar? ¿seis mil ochocientos cuarenta y ocho, siete mil ochocientos cuarenta y nueve, ocho mil ochocientos cuarenta y nueve o nueve mil ochocientos cuarenta y nueve?",
+   "tr": "¡Ocho mil ochocientos cuarenta y nueve!",
+   "td": "Su altura se midió de nuevo en dos mil veinte entre Nepal y China."
+  },
+  {
+   "n": 25,
+   "tema": "naturaleza",
+   "p": "¿Qué gran selva africana es la segunda selva tropical más grande del mundo?",
+   "o": [
+    "Congo",
+    "Sahel",
+    "Kalahari",
+    "Serengueti"
+   ],
+   "c": 0,
+   "d": "Allí viven gorilas, okapis y elefantes de bosque.",
+   "tp": "¿Qué gran selva africana es la segunda selva tropical más grande del mundo? ¿Congo, Sahel, Kalahari o Serengueti?",
+   "tr": "¡La selva del Congo!",
+   "td": "Allí viven gorilas, okapis y elefantes de bosque."
+  },
+  {
+   "n": 26,
+   "tema": "historia",
+   "p": "¿Qué explorador y cineasta francés recorrió los mares a bordo del barco Calypso?",
+   "o": [
+    "Ballard",
+    "Piccard",
+    "Nansen",
+    "Cousteau"
+   ],
+   "c": 3,
+   "d": "Sus documentales ganaron premios Óscar.",
+   "tp": "¿Qué explorador y cineasta francés recorrió los mares a bordo del barco Calypso? ¿Ballard, Piccard, Nansen o Cousteau?",
+   "tr": "¡Jacques Cousteau!",
+   "td": "Sus documentales ganaron premios Óscar."
+  },
+  {
+   "n": 27,
+   "tema": "historia",
+   "p": "¿Qué explorador escocés fue el primer europeo en ver las cataratas Victoria?",
+   "o": [
+    "Livingstone",
+    "Stanley",
+    "Burton",
+    "Speke"
+   ],
+   "c": 0,
+   "img_q": "Victoria Falls",
+   "img_modo": "revela",
+   "d": "Les puso el nombre de su reina en 1855.",
+   "tp": "¿Qué explorador escocés fue el primer europeo en ver las cataratas Victoria? ¿Livingstone, Stanley, Burton o Speke?",
+   "tr": "¡David Livingstone!",
+   "td": "Les puso el nombre de su reina en mil ochocientos cincuenta y cinco."
+  },
+  {
+   "n": 28,
+   "tema": "historia",
+   "p": "¿En qué isla chilena vivió años el marinero que inspiró «Robinson Crusoe»?",
+   "o": [
+    "Chiloé",
+    "Juan Fernández",
+    "Pascua",
+    "Navarino"
+   ],
+   "c": 1,
+   "d": "Hoy una de sus islas se llama Robinson Crusoe.",
+   "tp": "¿En qué isla chilena vivió años el marinero que inspiró «Robinson Crusoe»? ¿Chiloé, Juan Fernández, Pascua o Navarino?",
+   "tr": "¡Juan Fernández!",
+   "td": "Hoy una de sus islas se llama Robinson Crusoe."
+  },
+  {
+   "n": 29,
+   "tema": "Perú",
+   "p": "¿Cuántos kilómetros mide, más o menos, el Camino Inca clásico a Machu Picchu?",
+   "o": [
+    "12",
+    "43",
+    "120",
+    "300"
+   ],
+   "c": 1,
+   "d": "Se recorre en cuatro días y cruza pasos de más de 4.000 metros.",
+   "tp": "¿Cuántos kilómetros mide, más o menos, el Camino Inca clásico a Machu Picchu? ¿doce, cuarenta y tres, ciento veinte o trescientos?",
+   "tr": "¡Unos cuarenta y tres!",
+   "td": "Se recorre en cuatro días y cruza pasos de más de cuatro mil metros."
+  },
+  {
+   "n": 30,
+   "tema": "geografía",
+   "p": "¿Cuál es la capital de Polonia?",
+   "o": [
+    "Cracovia",
+    "Varsovia",
+    "Gdansk",
+    "Praga"
+   ],
+   "c": 1,
+   "d": "Allí nació la científica Marie Curie.",
+   "tp": "¿Cuál es la capital de Polonia? ¿Cracovia, Varsovia, Gdansk o Praga?",
+   "tr": "¡Varsovia!",
+   "td": "Allí nació la científica Marie Curie."
+  },
+  {
+   "n": 31,
+   "tema": "geografía",
+   "p": "¿Cuántos países de Sudamérica atraviesa el río Amazonas en su recorrido?",
+   "o": [
+    "Uno",
+    "Tres",
+    "Seis",
+    "Ocho"
+   ],
+   "c": 1,
+   "d": "El Amazonas nace en Perú y pasa por Colombia y Brasil.",
+   "tp": "¿Cuántos países de Sudamérica atraviesa el río Amazonas en su recorrido? ¿Uno, Tres, Seis o Ocho?",
+   "tr": "¡Tres!",
+   "td": "El Amazonas nace en Perú y pasa por Colombia y Brasil."
+  },
+  {
+   "n": 32,
+   "tema": "geografía",
+   "p": "¿En qué país se encuentra la selva de Borneo, que comparte con otros dos?",
+   "o": [
+    "Brasil",
+    "Indonesia",
+    "Kenia",
+    "Perú"
+   ],
+   "c": 1,
+   "d": "Borneo la comparten Indonesia, Malasia y Brunéi.",
+   "tp": "¿En qué país se encuentra la selva de Borneo, que comparte con otros dos? ¿Brasil, Indonesia, Kenia o Perú?",
+   "tr": "¡Indonesia!",
+   "td": "Borneo la comparten Indonesia, Malasia y Brunéi.",
+   "o_fotos": [
+    {
+     "flag": "br"
+    },
+    {
+     "flag": "id"
+    },
+    {
+     "flag": "ke"
+    },
+    {
+     "flag": "pe"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "tema": "geografía",
+   "p": "¿Cuál es la capital de Guatemala?",
+   "o": [
+    "Antigua",
+    "Quetzaltenango",
+    "Ciudad de Guatemala",
+    "Escuintla"
+   ],
+   "c": 2,
+   "d": "La antigua capital, Antigua, fue destruida por terremotos.",
+   "tp": "¿Cuál es la capital de Guatemala? ¿Antigua, Quetzaltenango, Ciudad de Guatemala o Escuintla?",
+   "tr": "¡Ciudad de Guatemala!",
+   "td": "La antigua capital, Antigua, fue destruida por terremotos."
+  },
+  {
+   "n": 34,
+   "tema": "naturaleza",
+   "p": "¿Qué selva mexicana de Chiapas es famosa por sus ruinas mayas y su gran selva?",
+   "o": [
+    "Sierra Madre",
+    "Sonora",
+    "Baja California",
+    "Lacandona"
+   ],
+   "c": 3,
+   "d": "Allí están las ruinas mayas de Yaxchilán y Bonampak.",
+   "tp": "¿Qué selva mexicana de Chiapas es famosa por sus ruinas mayas y su gran selva? ¿Sierra Madre, Sonora, Baja California o Lacandona?",
+   "tr": "¡La selva Lacandona!",
+   "td": "Allí están las ruinas mayas de Yaxchilán y Bonampak."
+  },
+  {
+   "n": 35,
+   "tema": "historia",
+   "p": "¿Qué viajero marroquí recorrió gran parte del mundo conocido en el siglo XIV?",
+   "o": [
+    "Ibn Battuta",
+    "Averroes",
+    "Saladino",
+    "Avicena"
+   ],
+   "c": 0,
+   "d": "Viajó más de 100.000 kilómetros durante 30 años.",
+   "tp": "¿Qué viajero marroquí recorrió gran parte del mundo conocido en el siglo XIV? ¿Ibn Battuta, Averroes, Saladino o Avicena?",
+   "tr": "¡Ibn Battuta!",
+   "td": "Viajó más de cien mil kilómetros durante treinta años."
+  },
+  {
+   "n": 36,
+   "tema": "historia",
+   "p": "¿Qué explorador salvó a toda su tripulación atrapada en el hielo con el Endurance?",
+   "o": [
+    "Nansen",
+    "Scott",
+    "Amundsen",
+    "Shackleton"
+   ],
+   "c": 3,
+   "d": "Sus 28 hombres sobrevivieron más de dos años de aventura.",
+   "tp": "¿Qué explorador salvó a toda su tripulación atrapada en el hielo con el Endurance? ¿Nansen, Scott, Amundsen o Shackleton?",
+   "tr": "¡Ernest Shackleton!",
+   "td": "Sus veintiocho hombres sobrevivieron más de dos años de aventura."
+  },
+  {
+   "n": 37,
+   "tema": "geografía",
+   "p": "¿Cuál es la capital de Pakistán?",
+   "o": [
+    "Karachi",
+    "Lahore",
+    "Islamabad",
+    "Daca"
+   ],
+   "c": 2,
+   "d": "Se construyó desde cero en los años sesenta.",
+   "tp": "¿Cuál es la capital de Pakistán? ¿Karachi, Lahore, Islamabad o Daca?",
+   "tr": "¡Islamabad!",
+   "td": "Se construyó desde cero en los años sesenta."
+  },
+  {
+   "n": 38,
+   "tema": "matemáticas",
+   "p": "¿Cuánto es la raíz cuadrada de 144?",
+   "o": [
+    "10",
+    "11",
+    "12",
+    "14"
+   ],
+   "c": 2,
+   "d": "Porque doce por doce es 144.",
+   "tp": "¿Cuánto es la raíz cuadrada de ciento cuarenta y cuatro? ¿diez, once, doce o catorce?",
+   "tr": "¡Doce!",
+   "td": "Porque doce por doce es ciento cuarenta y cuatro."
+  },
+  {
+   "n": 39,
+   "tema": "cine",
+   "p": "¿Qué ratón famoso de Disney tiene una amiga llamada Minnie?",
+   "o": [
+    "Mickey",
+    "Jerry",
+    "Pinky",
+    "Speedy"
+   ],
+   "c": 0,
+   "d": "Mickey Mouse apareció por primera vez en 1928.",
+   "tp": "¿Qué ratón famoso de Disney tiene una amiga llamada Minnie? ¿Mickey, Jerry, Pinky o Speedy?",
+   "tr": "¡Mickey Mouse!",
+   "td": "Mickey Mouse apareció por primera vez en mil novecientos veintiocho."
+  },
+  {
+   "n": 40,
+   "tema": "geografía",
+   "p": "¿Cuál es la capital de República Dominicana?",
+   "o": [
+    "Punta Cana",
+    "Santiago",
+    "Santo Domingo",
+    "Puerto Plata"
+   ],
+   "c": 2,
+   "d": "Fue la primera ciudad europea de América.",
+   "tp": "¿Cuál es la capital de República Dominicana? ¿Punta Cana, Santiago, Santo Domingo o Puerto Plata?",
+   "tr": "¡Santo Domingo!",
+   "td": "Fue la primera ciudad europea de América."
+  },
+  {
+   "n": 41,
+   "tema": "matemáticas",
+   "ronda": "relampago",
+   "p": "¿Cuánto es doce por doce?",
+   "o": [
+    "124",
+    "134",
+    "144",
+    "154"
+   ],
+   "c": 2,
+   "d": "Se llama «una gruesa» a doce docenas.",
+   "tp": "¿Cuánto es doce por doce? ¿ciento veinticuatro, ciento treinta y cuatro, ciento cuarenta y cuatro o ciento cincuenta y cuatro?",
+   "tr": "¡Ciento cuarenta y cuatro!",
+   "td": "Se llama «una gruesa» a doce docenas."
+  },
+  {
+   "n": 42,
+   "tema": "ciencia",
+   "ronda": "relampago",
+   "p": "¿Qué mide una regla?",
+   "o": [
+    "Peso",
+    "Longitud",
+    "Tiempo",
+    "Calor"
+   ],
+   "c": 1,
+   "d": "Las reglas escolares miden treinta centímetros.",
+   "tp": "¿Qué mide una regla? ¿Peso, Longitud, Tiempo o Calor?",
+   "tr": "¡Longitud!",
+   "td": "Las reglas escolares miden treinta centímetros."
+  },
+  {
+   "n": 43,
+   "tema": "cultura",
+   "ronda": "relampago",
+   "p": "¿Con qué se escribe en una pizarra de colegio?",
+   "o": [
+    "Pincel",
+    "Lápiz",
+    "Bolígrafo",
+    "Tiza"
+   ],
+   "c": 3,
+   "d": "La tiza suele ser de yeso o de caliza.",
+   "tp": "¿Con qué se escribe en una pizarra de colegio? ¿Pincel, Lápiz, Bolígrafo o Tiza?",
+   "tr": "¡Tiza!",
+   "td": "La tiza suele ser de yeso o de caliza."
+  },
+  {
+   "n": 44,
+   "tema": "lengua",
+   "ronda": "relampago",
+   "p": "¿Cómo se dice «gato» en inglés?",
+   "o": [
+    "Cat",
+    "Dog",
+    "Cow",
+    "Bat"
+   ],
+   "c": 0,
+   "d": "«Cat» se pronuncia casi como «cat» en español.",
+   "tp": "¿Cómo se dice «gato» en inglés? ¿Cat, Dog, Cow o Bat?",
+   "tr": "¡Cat!",
+   "td": "«Cat» se pronuncia casi como «cat» en español."
+  },
+  {
+   "n": 45,
+   "tema": "animales",
+   "ronda": "relampago",
+   "p": "¿Qué animal da la lana para hacer ropa?",
+   "o": [
+    "Cerdo",
+    "Vaca",
+    "Gallina",
+    "Oveja"
+   ],
+   "c": 3,
+   "d": "También las alpacas y las vicuñas dan lana.",
+   "tp": "¿Qué animal da la lana para hacer ropa? ¿Cerdo, Vaca, Gallina o Oveja?",
+   "tr": "¡La oveja!",
+   "td": "También las alpacas y las vicuñas dan lana."
+  }
+ ],
+ "extra_tts": {
+  "an_tema": [
+   "anunciador",
+   "Hoy jugamos: ¡exploradores, viajes y grandes aventuras alrededor del mundo!"
+  ],
+  "pr_intro": [
+   "presentador",
+   "¡Hola, familia! Hoy zarpamos con cien preguntas de exploradores, montañas y mares. ¿Quién llegará a la última sin perder el rumbo?"
+  ],
+  "co_intro": [
+   "copresentadora",
+   "Habrá polos, selvas, balsas y trenes que cruzan países enteros. ¡MAX ya se puso su sombrero de explorador, aunque lo tiene al revés!"
+  ],
+  "co_fama": [
+   "copresentadora",
+   "Y un aplauso enorme a los mejores jugadores del episodio anterior, cuyos nombres ya aparecen en pantalla. ¡Hoy pueden superarlos!"
+  ],
+  "charla05_pr": [
+   "presentador",
+   "¡Un husky tira del trineo y un avión gigante tiene dos pisos! Yo solo ruedo."
+  ],
+  "charla05_co": [
+   "copresentadora",
+   "Y con ruedas chicas, MAX. Familia, ¡sigan sumando!"
+  ],
+  "charla10_pr": [
+   "presentador",
+   "¡Lindbergh cruzó el Atlántico solo! Yo me pierdo en el pasillo del estudio."
+  ],
+  "charla10_co": [
+   "copresentadora",
+   "Te dejo un mapa, MAX. Atentos: ¡vienen fotos misteriosas!"
+  ],
+  "charla15_pr": [
+   "presentador",
+   "¡Angkor Wat, el Golden Gate y San Basilio! Una vuelta al mundo en tres fotos."
+  ],
+  "charla15_co": [
+   "copresentadora",
+   "Y sin maletas, MAX. Familia, revisen el ranking del celular."
+  ],
+  "charla20_pr": [
+   "presentador",
+   "¡El Camino de Santiago llega a España! Yo caminé hasta la cocina y ya me cansé."
+  ],
+  "charla20_co": [
+   "copresentadora",
+   "Eso no cuenta, MAX. Atentos: viene verdadero o falso."
+  ],
+  "charla25_pr": [
+   "presentador",
+   "¡Los cocodrilos no lloran de pena! Yo sí lloro cuando se agota mi batería."
+  ],
+  "charla25_co": [
+   "copresentadora",
+   "Tranquilo, MAX. Familia, ¿cómo va el ranking?"
+  ],
+  "charla30_pr": [
+   "presentador",
+   "¡Con una balsa de madera cruzaron el Pacífico! Yo no cruzo ni un charco."
+  ],
+  "charla30_co": [
+   "copresentadora",
+   "Los charcos son peligrosos para ti, MAX. Sigan jugando, familia."
+  ],
+  "charla35_pr": [
+   "presentador",
+   "¡Ibn Battuta viajó treinta años! Yo viajo hasta el cargador y regreso agotado."
+  ],
+  "charla35_co": [
+   "copresentadora",
+   "Qué aventurero, MAX. Familia, ¡revisen su puntaje!"
+  ],
+  "charla40_pr": [
+   "presentador",
+   "¡Shackleton salvó a toda su tripulación en el hielo! Eso sí es ser un capitán."
+  ],
+  "charla40_co": [
+   "copresentadora",
+   "Tú preguntarías por la comida, MAX. Atentos: viene una ronda relámpago."
+  ],
+  "charla45_pr": [
+   "presentador",
+   "¡Cinco preguntas en un abrir y cerrar de ojos! Hasta mi brújula quedó mareada."
+  ],
+  "charla45_co": [
+   "copresentadora",
+   "Qué rápidos, familia. Respiren, que seguimos con preguntas normales."
+  ],
+  "pr_cierre": [
+   "presentador",
+   "¡Terminó el viaje, familia! Cuéntennos en los comentarios cuántas respondieron bien y cuál fue su puntaje. ¡Gracias por explorar con nosotros!"
+  ]
+ }
+}

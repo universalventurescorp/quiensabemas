@@ -1,0 +1,24 @@
+{
+ "id": "ep030",
+ "fecha": "2026-12-08",
+ "formato": "normal",
+ "estado": "en_proceso",
+ "codigo_sala": "PELIS",
+ "titulo": "Cine, dibujos animados y personajes famosos",
+ "titulo_youtube": "¿Sabes de CINE y DIBUJOS ANIMADOS? 100 preguntas para jugar en familia | ¿Quién Sabe Más?",
+ "descripcion": "Cien preguntas sobre películas, dibujos animados, personajes y música de cine, mezcladas con ciencia, geografía y cultura de Latinoamérica y el Perú. Para jugar en familia frente a la tele, con imágenes misteriosas, verdadero o falso y una ronda relámpago. ¿Llegas a la 100? ¡Cuéntanos tu puntaje en los comentarios!",
+ "tags": [
+  "cine",
+  "dibujos animados",
+  "películas",
+  "trivia en familia",
+  "preguntas y respuestas",
+  "juego para la tele"
+ ],
+ "tema_miniatura": "CINE Y DIBUJOS ANIMADOS",
+ "reto_miniatura": "¿Llegas a la 100?",
+ "objetivo_preguntas": 100,
+ "total_anunciado": 100,
+ "preguntas": [],
+ "extra_tts": {}
+}

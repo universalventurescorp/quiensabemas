@@ -2,7 +2,7 @@
  "id": "ep023",
  "fecha": "2026-12-05",
  "formato": "maraton",
- "estado": "en_proceso",
+ "estado": "listo",
  "codigo_sala": "MARATON3",
  "titulo": "Tercera gran maratón de 3 horas: 370 preguntas para toda la familia",
  "titulo_youtube": "MARATÓN de 3 HORAS: 370 preguntas para jugar en familia, ¿Cuántas aciertas? | ¿Quién Sabe Más?",
@@ -6186,6 +6186,1423 @@
    "tp": "¿Qué región de España es la cuna del flamenco? ¿Galicia, Cataluña, Asturias o Andalucía?",
    "tr": "¡Andalucía!",
    "td": "El flamenco es Patrimonio de la Humanidad desde dos mil diez."
+  },
+  {
+   "n": 301,
+   "tema": "comida",
+   "p": "¿De qué fruta se prepara el guacamole?",
+   "o": [
+    "Mango",
+    "Palta o aguacate",
+    "Papaya",
+    "Banano"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "mango fruit",
+     "src": "px"
+    },
+    {
+     "q": "avocado",
+     "src": "px"
+    },
+    {
+     "q": "papaya fruit",
+     "src": "px"
+    },
+    {
+     "q": "banana",
+     "src": "px"
+    }
+   ],
+   "d": "Se llama «palta» en Perú y Chile, y «aguacate» en México.",
+   "tp": "¿De qué fruta se prepara el guacamole? ¿Mango, Palta o aguacate, Papaya o Banano?",
+   "tr": "¡La palta o aguacate!",
+   "td": "Se llama «palta» en Perú y Chile, y «aguacate» en México."
+  },
+  {
+   "n": 302,
+   "tema": "cine",
+   "p": "¿Qué pez de «Buscando a Nemo» ayuda a Marlin y olvida todo enseguida?",
+   "o": [
+    "Bruce",
+    "Gil",
+    "Coral",
+    "Dory"
+   ],
+   "c": 3,
+   "d": "Dory es una pez cirujano azul muy simpática y de poca memoria.",
+   "tp": "¿Qué pez de «Buscando a Nemo» ayuda a Marlin y olvida todo enseguida? ¿Bruce, Gil, Coral o Dory?",
+   "tr": "¡Dory!",
+   "td": "Dory es una pez cirujano azul muy simpática y de poca memoria."
+  },
+  {
+   "n": 303,
+   "tema": "animales",
+   "p": "¿Qué marsupial australiano duerme hasta 20 horas al día y come hojas de eucalipto?",
+   "o": [
+    "Canguro",
+    "Wombat",
+    "Koala",
+    "Demonio de Tasmania"
+   ],
+   "c": 2,
+   "o_fotos": [
+    {
+     "q": "kangaroo",
+     "src": "px"
+    },
+    {
+     "q": "wombat",
+     "src": "px"
+    },
+    {
+     "q": "koala",
+     "src": "px"
+    },
+    {
+     "q": "tasmanian devil",
+     "src": "px"
+    }
+   ],
+   "d": "Las hojas de eucalipto le dan poca energía, por eso duerme tanto.",
+   "tp": "¿Qué marsupial australiano duerme hasta veinte horas al día y come hojas de eucalipto? ¿Canguro, Wombat, Koala o Demonio de Tasmania?",
+   "tr": "¡El koala!",
+   "td": "Las hojas de eucalipto le dan poca energía, por eso duerme tanto."
+  },
+  {
+   "n": 304,
+   "tema": "arte",
+   "p": "¿Qué dibujante argentino creó a Mafalda, la niña que cuestiona el mundo?",
+   "o": [
+    "Quino",
+    "Fontanarrosa",
+    "Liniers",
+    "Sábat"
+   ],
+   "c": 0,
+   "d": "Mafalda apareció por primera vez en 1964 en una revista.",
+   "tp": "¿Qué dibujante argentino creó a Mafalda, la niña que cuestiona el mundo? ¿Quino, Fontanarrosa, Liniers o Sábat?",
+   "tr": "¡Quino!",
+   "td": "Mafalda apareció por primera vez en mil novecientos sesenta y cuatro en una revista."
+  },
+  {
+   "n": 305,
+   "tema": "geografía",
+   "p": "¿Cuántas franjas tiene la bandera de Estados Unidos?",
+   "o": [
+    "7",
+    "11",
+    "13",
+    "15"
+   ],
+   "c": 2,
+   "d": "Las 13 franjas recuerdan a las trece colonias originales.",
+   "tp": "¿Cuántas franjas tiene la bandera de Estados Unidos? ¿siete, once, trece o quince?",
+   "tr": "¡Trece!",
+   "td": "Las trece franjas recuerdan a las trece colonias originales."
+  },
+  {
+   "n": 306,
+   "tema": "cine",
+   "p": "¿Cómo se llama el reno de la nariz roja que guía el trineo de Papá Noel?",
+   "o": [
+    "Trueno",
+    "Cometa",
+    "Rodolfo",
+    "Cupido"
+   ],
+   "c": 2,
+   "d": "Su nombre en inglés es Rudolph.",
+   "tp": "¿Cómo se llama el reno de la nariz roja que guía el trineo de Papá Noel? ¿Trueno, Cometa, Rodolfo o Cupido?",
+   "tr": "¡Rodolfo!",
+   "td": "Su nombre en inglés es Rudolph."
+  },
+  {
+   "n": 307,
+   "tema": "cine",
+   "p": "¿Cómo se llama el niño que se hace amigo de un extraterrestre en la película «E.T.»?",
+   "o": [
+    "Alex",
+    "Marty",
+    "Peter",
+    "Elliott"
+   ],
+   "c": 3,
+   "d": "Su bicicleta vuela frente a la luna en una escena famosa.",
+   "tp": "¿Cómo se llama el niño que se hace amigo de un extraterrestre en la película «E.T.»? ¿Alex, Marty, Peter o Elliott?",
+   "tr": "¡Elliott!",
+   "td": "Su bicicleta vuela frente a la luna en una escena famosa."
+  },
+  {
+   "n": 308,
+   "tema": "mitología",
+   "p": "¿Qué criatura de la mitología griega tiene cuerpo de caballo y torso humano?",
+   "o": [
+    "Grifo",
+    "Minotauro",
+    "Centauro",
+    "Sirena"
+   ],
+   "c": 2,
+   "d": "El centauro Quirón fue maestro de grandes héroes.",
+   "tp": "¿Qué criatura de la mitología griega tiene cuerpo de caballo y torso humano? ¿Grifo, Minotauro, Centauro o Sirena?",
+   "tr": "¡El centauro!",
+   "td": "El centauro Quirón fue maestro de grandes héroes."
+  },
+  {
+   "n": 309,
+   "tema": "inventos",
+   "p": "¿Qué máquina inventó Johannes Gutenberg alrededor de 1450 en Alemania?",
+   "o": [
+    "Brújula",
+    "Telescopio",
+    "Reloj de péndulo",
+    "Imprenta de tipos móviles"
+   ],
+   "c": 3,
+   "d": "Su famosa Biblia fue de los primeros libros impresos en Europa.",
+   "tp": "¿Qué máquina inventó Johannes Gutenberg alrededor de mil cuatrocientos cincuenta en Alemania? ¿Brújula, Telescopio, Reloj de péndulo o Imprenta de tipos móviles?",
+   "tr": "¡La imprenta de tipos móviles!",
+   "td": "Su famosa Biblia fue de los primeros libros impresos en Europa.",
+   "o_fotos": [
+    {
+     "q": "compass",
+     "src": "px"
+    },
+    {
+     "q": "telescope",
+     "src": "px"
+    },
+    {
+     "q": "pendulum clock",
+     "src": "px"
+    },
+    {
+     "q": "printing press",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 310,
+   "tema": "inventos",
+   "p": "¿Qué aparato inventó Percy Spencer al ver derretirse un chocolate junto a un radar?",
+   "o": [
+    "Microondas",
+    "Licuadora",
+    "Tostadora",
+    "Olla de presión"
+   ],
+   "c": 0,
+   "d": "El primer horno de microondas se vendió en 1947.",
+   "tp": "¿Qué aparato inventó Percy Spencer al ver derretirse un chocolate junto a un radar? ¿Microondas, Licuadora, Tostadora o Olla de presión?",
+   "tr": "¡El microondas!",
+   "td": "El primer horno de microondas se vendió en mil novecientos cuarenta y siete.",
+   "o_fotos": [
+    {
+     "q": "microwave oven",
+     "src": "px"
+    },
+    {
+     "q": "blender",
+     "src": "px"
+    },
+    {
+     "q": "toaster",
+     "src": "px"
+    },
+    {
+     "q": "pressure cooker",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 311,
+   "tema": "animales",
+   "ronda": "misteriosa",
+   "p": "¿Qué ave rosada de patas largas, que descansa en un solo pie, es esta?",
+   "o": [
+    "Pelícano",
+    "Garza",
+    "Cigüeña",
+    "Flamenco"
+   ],
+   "c": 3,
+   "img_q": "flamingo",
+   "img_modo": "pregunta",
+   "d": "Su color rosado viene de lo que come.",
+   "tp": "Miren bien la foto. ¿Qué ave rosada de patas largas, que descansa en un solo pie, es esta? ¿Pelícano, Garza, Cigüeña o Flamenco?",
+   "tr": "¡El flamenco!",
+   "td": "Su color rosado viene de lo que come."
+  },
+  {
+   "n": 312,
+   "tema": "animales",
+   "ronda": "misteriosa",
+   "p": "¿Qué mamífero sudamericano de nariz larga y cola peluda es este?",
+   "o": [
+    "Perezoso",
+    "Armadillo",
+    "Tapir",
+    "Oso hormiguero"
+   ],
+   "c": 3,
+   "img_q": "giant anteater",
+   "img_modo": "pregunta",
+   "d": "Su lengua mide más de 60 centímetros.",
+   "tp": "Miren bien la foto. ¿Qué mamífero sudamericano de nariz larga y cola peluda es este? ¿Perezoso, Armadillo, Tapir o Oso hormiguero?",
+   "tr": "¡El oso hormiguero!",
+   "td": "Su lengua mide más de sesenta centímetros."
+  },
+  {
+   "n": 313,
+   "tema": "comida",
+   "ronda": "misteriosa",
+   "p": "¿Qué dulce peruano y argentino, dos galletas unidas con crema de leche, es este?",
+   "o": [
+    "Alfajor",
+    "Churro",
+    "Brownie",
+    "Polvorón"
+   ],
+   "c": 0,
+   "img_q": "alfajor",
+   "img_modo": "pregunta",
+   "d": "Muchas veces se baña en chocolate o azúcar.",
+   "tp": "Miren bien la foto. ¿Qué dulce peruano y argentino, dos galletas unidas con crema de leche, es este? ¿Alfajor, Churro, Brownie o Polvorón?",
+   "tr": "¡El alfajor!",
+   "td": "Muchas veces se baña en chocolate o azúcar."
+  },
+  {
+   "n": 314,
+   "tema": "lengua",
+   "p": "¿De qué país proviene el famoso oso Paddington, según sus cuentos?",
+   "o": [
+    "Perú",
+    "Canadá",
+    "Rusia",
+    "Australia"
+   ],
+   "c": 0,
+   "d": "Llega a Londres con un sombrero rojo, una maleta y mucha mermelada.",
+   "tp": "¿De qué país proviene el famoso oso Paddington, según sus cuentos? ¿Perú, Canadá, Rusia o Australia?",
+   "tr": "¡Perú!",
+   "td": "Llega a Londres con un sombrero rojo, una maleta y mucha mermelada."
+  },
+  {
+   "n": 315,
+   "tema": "animales",
+   "p": "¿Qué animal es el símbolo del WWF, la organización que protege la naturaleza?",
+   "o": [
+    "Tigre",
+    "Panda gigante",
+    "Ballena azul",
+    "Elefante"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "tiger",
+     "src": "px"
+    },
+    {
+     "q": "giant panda",
+     "src": "px"
+    },
+    {
+     "q": "blue whale",
+     "src": "px"
+    },
+    {
+     "q": "elephant",
+     "src": "px"
+    }
+   ],
+   "d": "El logo se creó en 1961 con un panda.",
+   "tp": "¿Qué animal es el símbolo del WWF, la organización que protege la naturaleza? ¿Tigre, Panda gigante, Ballena azul o Elefante?",
+   "tr": "¡El panda gigante!",
+   "td": "El logo se creó en mil novecientos sesenta y uno con un panda."
+  },
+  {
+   "n": 316,
+   "tema": "animales",
+   "p": "¿Qué mamífero tiene el embarazo más largo, de casi 22 meses?",
+   "o": [
+    "Ballena azul",
+    "Rinoceronte",
+    "Elefante",
+    "Jirafa"
+   ],
+   "c": 2,
+   "d": "Una cría de elefante pesa unos 100 kilos al nacer.",
+   "tp": "¿Qué mamífero tiene el embarazo más largo, de casi veintidós meses? ¿Ballena azul, Rinoceronte, Elefante o Jirafa?",
+   "tr": "¡El elefante!",
+   "td": "Una cría de elefante pesa unos cien kilos al nacer.",
+   "o_fotos": [
+    {
+     "q": "blue whale",
+     "src": "px"
+    },
+    {
+     "q": "rhinoceros",
+     "src": "px"
+    },
+    {
+     "q": "elephant",
+     "src": "px"
+    },
+    {
+     "q": "giraffe",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 317,
+   "tema": "animales",
+   "p": "¿Cuál es el único continente donde no viven reptiles nativos?",
+   "o": [
+    "Europa",
+    "Australia",
+    "Antártida",
+    "Oceanía"
+   ],
+   "c": 2,
+   "d": "Allí hace demasiado frío para animales de sangre fría.",
+   "tp": "¿Cuál es el único continente donde no viven reptiles nativos? ¿Europa, Australia, Antártida o Oceanía?",
+   "tr": "¡La Antártida!",
+   "td": "Allí hace demasiado frío para animales de sangre fría."
+  },
+  {
+   "n": 318,
+   "tema": "lengua",
+   "p": "¿Cómo se llama la letra «ñ» en el abecedario español?",
+   "o": [
+    "Ge",
+    "Eñe",
+    "Che",
+    "Elle"
+   ],
+   "c": 1,
+   "d": "Nació como una abreviatura de dos enes juntas, «nn».",
+   "tp": "¿Cómo se llama la letra «ñ» en el abecedario español? ¿Ge, Eñe, Che o Elle?",
+   "tr": "¡Eñe!",
+   "td": "Nació como una abreviatura de dos enes juntas, «nn»."
+  },
+  {
+   "n": 319,
+   "tema": "Perú",
+   "p": "¿Cómo se llama el delfín rosado del Amazonas?",
+   "o": [
+    "Manatí",
+    "Orca",
+    "Marsopa",
+    "Bufeo"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "q": "manatee",
+     "src": "px"
+    },
+    {
+     "q": "orca",
+     "src": "px"
+    },
+    {
+     "q": "porpoise",
+     "src": "px"
+    },
+    {
+     "q": "amazon river dolphin",
+     "src": "px"
+    }
+   ],
+   "d": "Tiene un hocico largo y puede doblar el cuello.",
+   "tp": "¿Cómo se llama el delfín rosado del Amazonas? ¿Manatí, Orca, Marsopa o Bufeo?",
+   "tr": "¡El bufeo!",
+   "td": "Tiene un hocico largo y puede doblar el cuello."
+  },
+  {
+   "n": 320,
+   "tema": "Perú",
+   "p": "¿Cómo llaman en la Amazonía peruana al jaguar?",
+   "o": [
+    "Puma",
+    "Tigrillo",
+    "Ucumari",
+    "Otorongo"
+   ],
+   "c": 3,
+   "d": "Es el felino más grande de América.",
+   "tp": "¿Cómo llaman en la Amazonía peruana al jaguar? ¿Puma, Tigrillo, Ucumari o Otorongo?",
+   "tr": "¡Otorongo!",
+   "td": "Es el felino más grande de América."
+  },
+  {
+   "n": 321,
+   "tema": "ciencia",
+   "ronda": "vf",
+   "p": "En el espacio se puede escuchar el sonido como en la Tierra.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "El sonido necesita aire para viajar y en el espacio no hay.",
+   "tp": "¿Verdadero o falso? En el espacio se puede escuchar el sonido como en la Tierra.",
+   "tr": "¡Falso! En el vacío no se oye.",
+   "td": "El sonido necesita aire para viajar y en el espacio no hay."
+  },
+  {
+   "n": 322,
+   "tema": "animales",
+   "ronda": "vf",
+   "p": "Todas las abejas obreras de una colmena son hembras.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "d": "Los machos, llamados zánganos, no trabajan en la colmena.",
+   "tp": "¿Verdadero o falso? Todas las abejas obreras de una colmena son hembras.",
+   "tr": "¡Verdadero! Todas son hembras.",
+   "td": "Los machos, llamados zánganos, no trabajan en la colmena."
+  },
+  {
+   "n": 323,
+   "tema": "animales",
+   "ronda": "vf",
+   "p": "Los peces dorados solo recuerdan las cosas durante tres segundos.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "Pueden recordar cosas durante meses.",
+   "tp": "¿Verdadero o falso? Los peces dorados solo recuerdan las cosas durante tres segundos.",
+   "tr": "¡Falso! Tienen buena memoria.",
+   "td": "Pueden recordar cosas durante meses."
+  },
+  {
+   "n": 324,
+   "tema": "deportes",
+   "p": "¿En qué deporte se usa un «tee» para colocar la pelota antes del primer golpe?",
+   "o": [
+    "Tenis",
+    "Béisbol",
+    "Golf",
+    "Rugby"
+   ],
+   "c": 2,
+   "d": "El golf tiene 18 hoyos en un campo completo.",
+   "tp": "¿En qué deporte se usa un «tee» para colocar la pelota antes del primer golpe? ¿Tenis, Béisbol, Golf o Rugby?",
+   "tr": "¡El golf!",
+   "td": "El golf tiene dieciocho hoyos en un campo completo.",
+   "o_fotos": [
+    {
+     "q": "tennis",
+     "src": "px"
+    },
+    {
+     "q": "baseball",
+     "src": "px"
+    },
+    {
+     "q": "golf course",
+     "src": "px"
+    },
+    {
+     "q": "rugby",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 325,
+   "tema": "comida",
+   "p": "¿Qué fruto seco crece bajo tierra en lugar de crecer en un árbol?",
+   "o": [
+    "Nuez",
+    "Almendra",
+    "Avellana",
+    "Maní"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "q": "walnut",
+     "src": "px"
+    },
+    {
+     "q": "almonds",
+     "src": "px"
+    },
+    {
+     "q": "hazelnuts",
+     "src": "px"
+    },
+    {
+     "q": "peanuts",
+     "src": "px"
+    }
+   ],
+   "d": "Después de florecer, la planta entierra sus vainas.",
+   "tp": "¿Qué fruto seco crece bajo tierra en lugar de crecer en un árbol? ¿Nuez, Almendra, Avellana o Maní?",
+   "tr": "¡El maní!",
+   "td": "Después de florecer, la planta entierra sus vainas."
+  },
+  {
+   "n": 326,
+   "tema": "geografía",
+   "p": "¿En qué país está el desierto del Namib, uno de los más antiguos del mundo?",
+   "o": [
+    "Sudáfrica",
+    "Egipto",
+    "Chad",
+    "Namibia"
+   ],
+   "c": 3,
+   "d": "Allí las dunas rojas pueden superar los 300 metros de altura.",
+   "tp": "¿En qué país está el desierto del Namib, uno de los más antiguos del mundo? ¿Sudáfrica, Egipto, Chad o Namibia?",
+   "tr": "¡Namibia!",
+   "td": "Allí las dunas rojas pueden superar los trescientos metros de altura.",
+   "o_fotos": [
+    {
+     "flag": "za"
+    },
+    {
+     "flag": "eg"
+    },
+    {
+     "flag": "td"
+    },
+    {
+     "flag": "na"
+    }
+   ]
+  },
+  {
+   "n": 327,
+   "tema": "geografía",
+   "p": "¿Cuántas estrellas tiene la bandera de Brasil?",
+   "o": [
+    "13",
+    "21",
+    "27",
+    "50"
+   ],
+   "c": 2,
+   "d": "Cada estrella representa a un estado y al distrito federal.",
+   "tp": "¿Cuántas estrellas tiene la bandera de Brasil? ¿trece, veintiuno, veintisiete o cincuenta?",
+   "tr": "¡Veintisiete!",
+   "td": "Cada estrella representa a un estado y al distrito federal."
+  },
+  {
+   "n": 328,
+   "tema": "Perú",
+   "p": "¿Qué baile peruano de pañuelo y caballo de paso es típico de La Libertad?",
+   "o": [
+    "Huayno",
+    "Marinera norteña",
+    "Tondero",
+    "Festejo"
+   ],
+   "c": 1,
+   "d": "En Trujillo se celebra cada año un gran concurso de marinera.",
+   "tp": "¿Qué baile peruano de pañuelo y caballo de paso es típico de La Libertad? ¿Huayno, Marinera norteña, Tondero o Festejo?",
+   "tr": "¡La marinera norteña!",
+   "td": "En Trujillo se celebra cada año un gran concurso de marinera."
+  },
+  {
+   "n": 329,
+   "tema": "matemáticas",
+   "p": "¿Qué letra representa el número 50 en números romanos?",
+   "o": [
+    "C",
+    "D",
+    "L",
+    "M"
+   ],
+   "c": 2,
+   "d": "La C vale 100 y la D vale 500.",
+   "tp": "¿Qué letra representa el número cincuenta en números romanos? ¿C, D, L o M?",
+   "tr": "¡La ele!",
+   "td": "La C vale cien y la D vale quinientos."
+  },
+  {
+   "n": 330,
+   "tema": "arte",
+   "p": "¿Qué escultor francés creó «El pensador»?",
+   "o": [
+    "Cézanne",
+    "Degas",
+    "Monet",
+    "Rodin"
+   ],
+   "c": 3,
+   "d": "La escultura original se muestra en París.",
+   "tp": "¿Qué escultor francés creó «El pensador»? ¿Cézanne, Degas, Monet o Rodin?",
+   "tr": "¡Auguste Rodin!",
+   "td": "La escultura original se muestra en París."
+  },
+  {
+   "n": 331,
+   "tema": "arte",
+   "p": "¿Qué pintor colombiano es famoso por sus figuras de formas redondas y voluminosas?",
+   "o": [
+    "Botero",
+    "Obregón",
+    "Grau",
+    "Negret"
+   ],
+   "c": 0,
+   "d": "Sus esculturas gordas están en plazas de muchas ciudades.",
+   "tp": "¿Qué pintor colombiano es famoso por sus figuras de formas redondas y voluminosas? ¿Botero, Obregón, Grau o Negret?",
+   "tr": "¡Fernando Botero!",
+   "td": "Sus esculturas gordas están en plazas de muchas ciudades."
+  },
+  {
+   "n": 332,
+   "tema": "comida",
+   "p": "¿Qué ají peruano de color amarillo es la base de muchos platos como la causa?",
+   "o": [
+    "Rocoto",
+    "Ají panca",
+    "Ají amarillo",
+    "Ají limo"
+   ],
+   "c": 2,
+   "d": "Cuando madura, se vuelve anaranjado.",
+   "tp": "¿Qué ají peruano de color amarillo es la base de muchos platos como la causa? ¿Rocoto, Ají panca, Ají amarillo o Ají limo?",
+   "tr": "¡El ají amarillo!",
+   "td": "Cuando madura, se vuelve anaranjado."
+  },
+  {
+   "n": 333,
+   "tema": "comida",
+   "p": "¿Qué fruta se llama «maracuyá» en Perú y «parchita» en Venezuela?",
+   "o": [
+    "Carambola",
+    "Lúcuma",
+    "Guayaba",
+    "Fruta de la pasión"
+   ],
+   "c": 3,
+   "o_fotos": [
+    {
+     "q": "starfruit",
+     "src": "px"
+    },
+    {
+     "q": "lucuma",
+     "src": "px"
+    },
+    {
+     "q": "guava",
+     "src": "px"
+    },
+    {
+     "q": "passion fruit",
+     "src": "px"
+    }
+   ],
+   "d": "También se conoce como «granadilla» o «chinola».",
+   "tp": "¿Qué fruta se llama «maracuyá» en Perú y «parchita» en Venezuela? ¿Carambola, Lúcuma, Guayaba o Fruta de la pasión?",
+   "tr": "¡La fruta de la pasión!",
+   "td": "También se conoce como «granadilla» o «chinola»."
+  },
+  {
+   "n": 334,
+   "tema": "ciencia",
+   "p": "¿Qué mide un sismógrafo?",
+   "o": [
+    "Los vientos",
+    "Los terremotos",
+    "La lluvia",
+    "Las mareas"
+   ],
+   "c": 1,
+   "d": "Registra el movimiento del suelo en una cinta o pantalla.",
+   "tp": "¿Qué mide un sismógrafo? ¿Los vientos, Los terremotos, La lluvia o Las mareas?",
+   "tr": "¡Los terremotos!",
+   "td": "Registra el movimiento del suelo en una cinta o pantalla."
+  },
+  {
+   "n": 335,
+   "tema": "ciencia",
+   "p": "¿Cuántos minutos tarda la luz del Sol en llegar a la Tierra, más o menos?",
+   "o": [
+    "Cuarenta",
+    "Ochenta",
+    "Tres",
+    "Ocho"
+   ],
+   "c": 3,
+   "d": "Si el Sol se apagara, lo notaríamos recién ocho minutos después.",
+   "tp": "¿Cuántos minutos tarda la luz del Sol en llegar a la Tierra, más o menos? ¿Cuarenta, Ochenta, Tres o Ocho?",
+   "tr": "¡Unos ocho minutos!",
+   "td": "Si el Sol se apagara, lo notaríamos recién ocho minutos después."
+  },
+  {
+   "n": 336,
+   "tema": "geografía",
+   "ronda": "relampago",
+   "p": "¿En qué país está la Torre de Pisa?",
+   "o": [
+    "Italia",
+    "España",
+    "Francia",
+    "Grecia"
+   ],
+   "c": 0,
+   "d": "Mide casi 56 metros de altura.",
+   "tp": "¿En qué país está la Torre de Pisa? ¿Italia, España, Francia o Grecia?",
+   "tr": "¡Italia!",
+   "td": "Mide casi cincuenta y seis metros de altura."
+  },
+  {
+   "n": 337,
+   "tema": "geografía",
+   "ronda": "relampago",
+   "p": "¿En qué país nació el tango?",
+   "o": [
+    "Chile",
+    "Argentina",
+    "Perú",
+    "México"
+   ],
+   "c": 1,
+   "d": "Nació en Buenos Aires y Montevideo.",
+   "tp": "¿En qué país nació el tango? ¿Chile, Argentina, Perú o México?",
+   "tr": "¡Argentina!",
+   "td": "Nació en Buenos Aires y Montevideo."
+  },
+  {
+   "n": 338,
+   "tema": "geografía",
+   "ronda": "relampago",
+   "p": "¿Cuántas estrellas tiene la bandera de Chile?",
+   "o": [
+    "Una",
+    "Dos",
+    "Tres",
+    "Cinco"
+   ],
+   "c": 0,
+   "d": "Es una estrella blanca sobre un fondo azul.",
+   "tp": "¿Cuántas estrellas tiene la bandera de Chile? ¿Una, Dos, Tres o Cinco?",
+   "tr": "¡Una!",
+   "td": "Es una estrella blanca sobre un fondo azul."
+  },
+  {
+   "n": 339,
+   "tema": "cultura",
+   "ronda": "relampago",
+   "p": "¿Cuántos días tiene febrero en año bisiesto?",
+   "o": [
+    "28",
+    "29",
+    "30",
+    "31"
+   ],
+   "c": 1,
+   "d": "Un año bisiesto ocurre cada cuatro años.",
+   "tp": "¿Cuántos días tiene febrero en año bisiesto? ¿veintiocho, veintinueve, treinta o treinta y uno?",
+   "tr": "¡Veintinueve!",
+   "td": "Un año bisiesto ocurre cada cuatro años."
+  },
+  {
+   "n": 340,
+   "tema": "matemáticas",
+   "ronda": "relampago",
+   "p": "¿Cuántos puntos suman las seis caras de un dado?",
+   "o": [
+    "18",
+    "21",
+    "24",
+    "36"
+   ],
+   "c": 1,
+   "d": "Suma uno, dos, tres, cuatro, cinco y seis.",
+   "tp": "¿Cuántos puntos suman las seis caras de un dado? ¿dieciocho, veintiuno, veinticuatro o treinta y seis?",
+   "tr": "¡Veintiuno!",
+   "td": "Suma uno, dos, tres, cuatro, cinco y seis."
+  },
+  {
+   "n": 341,
+   "tema": "geografía",
+   "p": "¿Qué isla de Chile es famosa por sus gigantescas estatuas llamadas moái?",
+   "o": [
+    "Chiloé",
+    "Juan Fernández",
+    "Rapa Nui",
+    "Mocha"
+   ],
+   "c": 2,
+   "img_q": "Moai Easter Island",
+   "img_modo": "revela",
+   "d": "Hay más de 800 moái repartidos por la isla.",
+   "tp": "¿Qué isla de Chile es famosa por sus gigantescas estatuas llamadas moái? ¿Chiloé, Juan Fernández, Rapa Nui o Mocha?",
+   "tr": "¡Rapa Nui!",
+   "td": "Hay más de ochocientos moái repartidos por la isla.",
+   "img": "Moai Easter Island"
+  },
+  {
+   "n": 342,
+   "tema": "comida",
+   "p": "¿De qué animal se obtiene el caviar?",
+   "o": [
+    "Salmón",
+    "Pulpo",
+    "Atún",
+    "Esturión"
+   ],
+   "c": 3,
+   "d": "Es una de las comidas más caras del mundo.",
+   "tp": "¿De qué animal se obtiene el caviar? ¿Salmón, Pulpo, Atún o Esturión?",
+   "tr": "¡Del esturión!",
+   "td": "Es una de las comidas más caras del mundo.",
+   "o_fotos": [
+    {
+     "q": "salmon fish",
+     "src": "px"
+    },
+    {
+     "q": "octopus",
+     "src": "px"
+    },
+    {
+     "q": "tuna fish",
+     "src": "px"
+    },
+    {
+     "q": "sturgeon fish",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 343,
+   "tema": "ciencia",
+   "p": "¿Qué científico escocés descubrió la penicilina en 1928?",
+   "o": [
+    "Koch",
+    "Pasteur",
+    "Fleming",
+    "Jenner"
+   ],
+   "c": 2,
+   "d": "Notó que un moho mataba a las bacterias de un plato.",
+   "tp": "¿Qué científico escocés descubrió la penicilina en mil novecientos veintiocho? ¿Koch, Pasteur, Fleming o Jenner?",
+   "tr": "¡Alexander Fleming!",
+   "td": "Notó que un moho mataba a las bacterias de un plato."
+  },
+  {
+   "n": 344,
+   "tema": "ciencia",
+   "p": "¿Qué científico creó la primera vacuna, contra la viruela, en 1796?",
+   "o": [
+    "Koch",
+    "Pasteur",
+    "Fleming",
+    "Jenner"
+   ],
+   "c": 3,
+   "d": "Empleó una vacuna de la viruela de las vacas.",
+   "tp": "¿Qué científico creó la primera vacuna, contra la viruela, en mil setecientos noventa y seis? ¿Koch, Pasteur, Fleming o Jenner?",
+   "tr": "¡Edward Jenner!",
+   "td": "Empleó una vacuna de la viruela de las vacas."
+  },
+  {
+   "n": 345,
+   "tema": "ciencia",
+   "p": "¿Cómo se llama la ciencia que estudia los insectos?",
+   "o": [
+    "Etimología",
+    "Zoología",
+    "Ornitología",
+    "Entomología"
+   ],
+   "c": 3,
+   "d": "Hay más de un millón de especies de insectos conocidas.",
+   "tp": "¿Cómo se llama la ciencia que estudia los insectos? ¿Etimología, Zoología, Ornitología o Entomología?",
+   "tr": "¡Entomología!",
+   "td": "Hay más de un millón de especies de insectos conocidas."
+  },
+  {
+   "n": 346,
+   "tema": "arte",
+   "ronda": "misteriosa",
+   "p": "¿Qué ciudad turca, famosa por sus globos aerostáticos sobre chimeneas de roca, es esta?",
+   "o": [
+    "Pamukkale",
+    "Éfeso",
+    "Capadocia",
+    "Estambul"
+   ],
+   "c": 2,
+   "img_q": "Cappadocia balloons",
+   "img_modo": "pregunta",
+   "d": "Allí hay casas y hasta ciudades enteras excavadas en la roca.",
+   "tp": "Miren bien la foto. ¿Qué ciudad turca, famosa por sus globos aerostáticos sobre chimeneas de roca, es esta? ¿Pamukkale, Éfeso, Capadocia o Estambul?",
+   "tr": "¡Capadocia!",
+   "td": "Allí hay casas y hasta ciudades enteras excavadas en la roca."
+  },
+  {
+   "n": 347,
+   "tema": "animales",
+   "ronda": "misteriosa",
+   "p": "¿Qué mamífero australiano de aspecto sonriente, parecido a un canguro pequeño, es este?",
+   "o": [
+    "Koala",
+    "Wombat",
+    "Quokka",
+    "Ornitorrinco"
+   ],
+   "c": 2,
+   "img_q": "quokka",
+   "img_modo": "pregunta",
+   "d": "Se le llama «el animal más feliz del mundo».",
+   "tp": "Miren bien la foto. ¿Qué mamífero australiano de aspecto sonriente, parecido a un canguro pequeño, es este? ¿Koala, Wombat, Quokka o Ornitorrinco?",
+   "tr": "¡El quokka!",
+   "td": "Se le llama «el animal más feliz del mundo»."
+  },
+  {
+   "n": 348,
+   "tema": "animales",
+   "ronda": "misteriosa",
+   "p": "¿Qué ave neozelandesa nocturna, regordeta y verde, que no puede volar, es esta?",
+   "o": [
+    "Loro",
+    "Kiwi",
+    "Kakapo",
+    "Pingüino"
+   ],
+   "c": 2,
+   "img_q": "kakapo",
+   "img_modo": "pregunta",
+   "d": "Es el loro más pesado del mundo.",
+   "tp": "Miren bien la foto. ¿Qué ave neozelandesa nocturna, regordeta y verde, que no puede volar, es esta? ¿Loro, Kiwi, Kakapo o Pingüino?",
+   "tr": "¡El kakapo!",
+   "td": "Es el loro más pesado del mundo."
+  },
+  {
+   "n": 349,
+   "tema": "ciencia",
+   "p": "¿Cómo se llama la ciencia que estudia las aves?",
+   "o": [
+    "Herpetología",
+    "Ictiología",
+    "Ornitología",
+    "Micología"
+   ],
+   "c": 2,
+   "d": "Quienes la practican se llaman ornitólogos.",
+   "tp": "¿Cómo se llama la ciencia que estudia las aves? ¿Herpetología, Ictiología, Ornitología o Micología?",
+   "tr": "¡Ornitología!",
+   "td": "Quienes la practican se llaman ornitólogos."
+  },
+  {
+   "n": 350,
+   "tema": "comida",
+   "p": "¿Cómo se llama la fruta andina dorada que viene envuelta en una cáscara como farolito?",
+   "o": [
+    "Tumbo",
+    "Lúcuma",
+    "Aguaymanto",
+    "Pepino dulce"
+   ],
+   "c": 2,
+   "o_fotos": [
+    {
+     "q": "banana passionfruit",
+     "src": "px"
+    },
+    {
+     "q": "lucuma",
+     "src": "px"
+    },
+    {
+     "q": "physalis cape gooseberry",
+     "src": "px"
+    },
+    {
+     "q": "pepino melon",
+     "src": "px"
+    }
+   ],
+   "d": "Es muy rica en vitaminas y se usa en postres y salsas.",
+   "tp": "¿Cómo se llama la fruta andina dorada que viene envuelta en una cáscara como farolito? ¿Tumbo, Lúcuma, Aguaymanto o Pepino dulce?",
+   "tr": "¡El aguaymanto!",
+   "td": "Es muy rica en vitaminas y se usa en postres y salsas."
+  },
+  {
+   "n": 351,
+   "tema": "deportes",
+   "p": "¿En qué deporte fue campeona mundial la peruana Sofía Mulanovich en 2004?",
+   "o": [
+    "Natación",
+    "Vóleibol",
+    "Surf",
+    "Atletismo"
+   ],
+   "c": 2,
+   "d": "Nació en Punta Hermosa, al sur de Lima.",
+   "tp": "¿En qué deporte fue campeona mundial la peruana Sofía Mulanovich en dos mil cuatro? ¿Natación, Vóleibol, Surf o Atletismo?",
+   "tr": "¡Surf!",
+   "td": "Nació en Punta Hermosa, al sur de Lima.",
+   "o_fotos": [
+    {
+     "q": "swimming pool",
+     "src": "px"
+    },
+    {
+     "q": "volleyball",
+     "src": "px"
+    },
+    {
+     "q": "surfing wave",
+     "src": "px"
+    },
+    {
+     "q": "athletics track",
+     "src": "px"
+    }
+   ]
+  },
+  {
+   "n": 352,
+   "tema": "ciencia",
+   "p": "¿Cómo se llama la unidad con la que se mide la corriente eléctrica?",
+   "o": [
+    "Voltio",
+    "Amperio",
+    "Vatio",
+    "Ohmio"
+   ],
+   "c": 1,
+   "d": "Su nombre recuerda al físico francés André-Marie Ampère.",
+   "tp": "¿Cómo se llama la unidad con la que se mide la corriente eléctrica? ¿Voltio, Amperio, Vatio o Ohmio?",
+   "tr": "¡El amperio!",
+   "td": "Su nombre recuerda al físico francés André-Marie Ampère."
+  },
+  {
+   "n": 353,
+   "tema": "geografía",
+   "p": "¿Qué lago de Guatemala está rodeado de volcanes y es famoso por su belleza?",
+   "o": [
+    "Nicaragua",
+    "Titicaca",
+    "Atitlán",
+    "Maracaibo"
+   ],
+   "c": 2,
+   "d": "Los pueblos de sus orillas conservan tradiciones mayas.",
+   "tp": "¿Qué lago de Guatemala está rodeado de volcanes y es famoso por su belleza? ¿Nicaragua, Titicaca, Atitlán o Maracaibo?",
+   "tr": "¡El lago Atitlán!",
+   "td": "Los pueblos de sus orillas conservan tradiciones mayas.",
+   "img_q": "Lake Atitlan",
+   "img_modo": "revela"
+  },
+  {
+   "n": 354,
+   "tema": "arte",
+   "p": "¿Qué arquitecto catalán diseñó la Sagrada Familia, en Barcelona?",
+   "o": [
+    "Foster",
+    "Calatrava",
+    "Gaudí",
+    "Niemeyer"
+   ],
+   "c": 2,
+   "img_q": "Sagrada Familia",
+   "img_modo": "revela",
+   "d": "Su construcción empezó en 1882 y Gaudí le dedicó gran parte de su vida.",
+   "tp": "¿Qué arquitecto catalán diseñó la Sagrada Familia, en Barcelona? ¿Foster, Calatrava, Gaudí o Niemeyer?",
+   "tr": "¡Antoni Gaudí!",
+   "td": "Su construcción empezó en mil ochocientos ochenta y dos y Gaudí le dedicó gran parte de su vida."
+  },
+  {
+   "n": 355,
+   "tema": "arte",
+   "p": "¿Qué pintor español es famoso por el cuadro «Los fusilamientos del 3 de mayo»?",
+   "o": [
+    "Murillo",
+    "Picasso",
+    "Sorolla",
+    "Goya"
+   ],
+   "c": 3,
+   "d": "También pintó «La maja vestida».",
+   "tp": "¿Qué pintor español es famoso por el cuadro «Los fusilamientos del tres de mayo»? ¿Murillo, Picasso, Sorolla o Goya?",
+   "tr": "¡Francisco de Goya!",
+   "td": "También pintó «La maja vestida».",
+   "img_q": "The Third of May 1808 Goya",
+   "img_modo": "revela"
+  },
+  {
+   "n": 356,
+   "tema": "animales",
+   "ronda": "vf",
+   "p": "Los elefantes tienen mucho miedo de los ratones.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 1,
+   "d": "Es un mito que viene de cuentos y dibujos animados.",
+   "tp": "¿Verdadero o falso? Los elefantes tienen mucho miedo de los ratones.",
+   "tr": "¡Falso! Eso es un cuento.",
+   "td": "Es un mito que viene de cuentos y dibujos animados."
+  },
+  {
+   "n": 357,
+   "tema": "naturaleza",
+   "ronda": "vf",
+   "p": "Puede haber truenos y rayos durante una tormenta de nieve.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "d": "Se llama «trueno de nieve» y es un fenómeno poco común.",
+   "tp": "¿Verdadero o falso? Puede haber truenos y rayos durante una tormenta de nieve.",
+   "tr": "¡Verdadero! Es poco común, pero ocurre.",
+   "td": "Se llama «trueno de nieve» y es un fenómeno poco común."
+  },
+  {
+   "n": 358,
+   "tema": "ciencia",
+   "ronda": "vf",
+   "p": "Los diamantes y el grafito del lápiz están hechos del mismo elemento.",
+   "o": [
+    "Verdadero",
+    "Falso"
+   ],
+   "c": 0,
+   "d": "Ambos son carbono, pero con los átomos ordenados de forma distinta.",
+   "tp": "¿Verdadero o falso? Los diamantes y el grafito del lápiz están hechos del mismo elemento.",
+   "tr": "¡Verdadero! Los dos son carbono.",
+   "td": "Ambos son carbono, pero con los átomos ordenados de forma distinta."
+  },
+  {
+   "n": 359,
+   "tema": "geografía",
+   "p": "¿Cuál es la capital de Tanzania, aunque mucha gente piensa en Dar es Salaam?",
+   "o": [
+    "Arusha",
+    "Dodoma",
+    "Zanzíbar",
+    "Mombasa"
+   ],
+   "c": 1,
+   "d": "En 1973 se decidió convertirla en la nueva capital del país.",
+   "tp": "¿Cuál es la capital de Tanzania, aunque mucha gente piensa en Dar es Salaam? ¿Arusha, Dodoma, Zanzíbar o Mombasa?",
+   "tr": "¡Dodoma!",
+   "td": "En mil novecientos setenta y tres se decidió convertirla en la nueva capital del país."
+  },
+  {
+   "n": 360,
+   "tema": "geografía",
+   "p": "¿Cuál es la capital de Camboya?",
+   "o": [
+    "Bangkok",
+    "Hanói",
+    "Vientián",
+    "Nom Pen"
+   ],
+   "c": 3,
+   "d": "Está junto al gran río Mekong.",
+   "tp": "¿Cuál es la capital de Camboya? ¿Bangkok, Hanói, Vientián o Nom Pen?",
+   "tr": "¡Nom Pen!",
+   "td": "Está junto al gran río Mekong."
+  },
+  {
+   "n": 361,
+   "tema": "lengua",
+   "p": "¿Cómo se llama un grupo de abejas?",
+   "o": [
+    "Rebaño",
+    "Manada",
+    "Cardumen",
+    "Enjambre"
+   ],
+   "c": 3,
+   "d": "Una colmena puede tener decenas de miles de abejas.",
+   "tp": "¿Cómo se llama un grupo de abejas? ¿Rebaño, Manada, Cardumen o Enjambre?",
+   "tr": "¡Un enjambre!",
+   "td": "Una colmena puede tener decenas de miles de abejas."
+  },
+  {
+   "n": 362,
+   "tema": "lengua",
+   "p": "¿Qué alfabeto usa el idioma ruso?",
+   "o": [
+    "Latino",
+    "Griego",
+    "Cirílico",
+    "Hebreo"
+   ],
+   "c": 2,
+   "d": "Lleva el nombre de san Cirilo.",
+   "tp": "¿Qué alfabeto usa el idioma ruso? ¿Latino, Griego, Cirílico o Hebreo?",
+   "tr": "¡El cirílico!",
+   "td": "Lleva el nombre de san Cirilo."
+  },
+  {
+   "n": 363,
+   "tema": "inventos",
+   "p": "¿Qué sistema de lectura para personas ciegas inventó Louis Braille?",
+   "o": [
+    "Letras grandes",
+    "Señas",
+    "Claves de sonido",
+    "Sistema de puntos en relieve"
+   ],
+   "c": 3,
+   "d": "Lo inventó a los quince años, en Francia.",
+   "tp": "¿Qué sistema de lectura para personas ciegas inventó Louis Braille? ¿Letras grandes, Señas, Claves de sonido o Sistema de puntos en relieve?",
+   "tr": "¡Los puntos en relieve!",
+   "td": "Lo inventó a los quince años, en Francia."
+  },
+  {
+   "n": 364,
+   "tema": "lengua",
+   "p": "¿Cuántas sílabas tiene el primer verso de un haiku, el poema japonés?",
+   "o": [
+    "Tres",
+    "Cinco",
+    "Siete",
+    "Nueve"
+   ],
+   "c": 1,
+   "d": "Un haiku tiene tres versos de cinco, siete y cinco sílabas.",
+   "tp": "¿Cuántas sílabas tiene el primer verso de un haiku, el poema japonés? ¿Tres, Cinco, Siete o Nueve?",
+   "tr": "¡Cinco!",
+   "td": "Un haiku tiene tres versos de cinco, siete y cinco sílabas."
+  },
+  {
+   "n": 365,
+   "tema": "lengua",
+   "p": "¿De qué lengua indígena viene la palabra «jaguar»?",
+   "o": [
+    "Quechua",
+    "Guaraní",
+    "Náhuatl",
+    "Taíno"
+   ],
+   "c": 1,
+   "d": "Viene de «yaguará», nombre que le daban los guaraníes.",
+   "tp": "¿De qué lengua indígena viene la palabra «jaguar»? ¿Quechua, Guaraní, Náhuatl o Taíno?",
+   "tr": "¡Del guaraní!",
+   "td": "Viene de «yaguará», nombre que le daban los guaraníes."
+  },
+  {
+   "n": 366,
+   "tema": "lengua",
+   "p": "¿De qué lengua caribeña viene la palabra «huracán»?",
+   "o": [
+    "Guaraní",
+    "Quechua",
+    "Náhuatl",
+    "Taíno"
+   ],
+   "c": 3,
+   "d": "Los taínos vivían en las Antillas antes de Colón.",
+   "tp": "¿De qué lengua caribeña viene la palabra «huracán»? ¿Guaraní, Quechua, Náhuatl o Taíno?",
+   "tr": "¡Del taíno!",
+   "td": "Los taínos vivían en las Antillas antes de Colón."
+  },
+  {
+   "n": 367,
+   "tema": "geografía",
+   "p": "¿Cuál es el volcán más alto de México?",
+   "o": [
+    "Popocatépetl",
+    "Paricutín",
+    "Pico de Orizaba",
+    "Nevado de Toluca"
+   ],
+   "c": 2,
+   "d": "También se llama Citlaltépetl, «monte de la estrella».",
+   "tp": "¿Cuál es el volcán más alto de México? ¿Popocatépetl, Paricutín, Pico de Orizaba o Nevado de Toluca?",
+   "tr": "¡El Pico de Orizaba!",
+   "td": "También se llama Citlaltépetl, «monte de la estrella»."
+  },
+  {
+   "n": 368,
+   "tema": "historia",
+   "p": "¿Qué pueblo de Oaxaca, en México, construyó la ciudad de Monte Albán?",
+   "o": [
+    "Zapotecas",
+    "Mexicas",
+    "Mayas",
+    "Olmecas"
+   ],
+   "c": 0,
+   "d": "Monte Albán se levantó sobre una montaña aplanada.",
+   "tp": "¿Qué pueblo de Oaxaca, en México, construyó la ciudad de Monte Albán? ¿Zapotecas, Mexicas, Mayas o Olmecas?",
+   "tr": "¡Los zapotecas!",
+   "td": "Monte Albán se levantó sobre una montaña aplanada."
+  },
+  {
+   "n": 369,
+   "tema": "lengua",
+   "p": "¿De qué idioma viene la palabra «ojalá»?",
+   "o": [
+    "Inglés",
+    "Latín",
+    "Griego",
+    "Árabe"
+   ],
+   "c": 3,
+   "d": "Viene de una expresión que significa «si Dios quiere».",
+   "tp": "¿De qué idioma viene la palabra «ojalá»? ¿Inglés, Latín, Griego o Árabe?",
+   "tr": "¡Del árabe!",
+   "td": "Viene de una expresión que significa «si Dios quiere»."
+  },
+  {
+   "n": 370,
+   "tema": "animales",
+   "p": "¿Qué animalito microscópico sobrevivió al vacío del espacio en un experimento de 2007?",
+   "o": [
+    "Pulga",
+    "Tardígrado",
+    "Cucaracha",
+    "Hormiga"
+   ],
+   "c": 1,
+   "o_fotos": [
+    {
+     "q": "flea insect",
+     "src": "px"
+    },
+    {
+     "q": "tardigrade water bear microscope",
+     "src": "cm",
+     "must": "ardigrade",
+     "not": [
+      "diagram",
+      "drawing"
+     ]
+    },
+    {
+     "q": "cockroach",
+     "src": "px"
+    },
+    {
+     "q": "ant macro",
+     "src": "px"
+    }
+   ],
+   "d": "Los tardígrados, o «osos de agua», resisten frío, calor extremo y falta de agua.",
+   "tp": "¿Qué animalito microscópico sobrevivió al vacío del espacio en un experimento de dos mil siete? ¿Pulga, Tardígrado, Cucaracha o Hormiga?",
+   "tr": "¡El tardígrado!",
+   "td": "Los tardígrados, o «osos de agua», resisten frío, calor extremo y falta de agua."
   }
  ],
  "extra_tts": {
@@ -6684,6 +8101,110 @@
   "charla300_co": [
    "copresentadora",
    "Aplaudamos todos, MAX. Familia, revisen el ranking: ¡todavía hay mucho juego!"
+  ],
+  "charla305_pr": [
+   "presentador",
+   "¡El koala duerme veinte horas al día! Yo también, pero en modo ahorro de energía."
+  ],
+  "charla305_co": [
+   "copresentadora",
+   "Eso se llama apagarse, MAX. Familia, ¡sigan sumando puntos!"
+  ],
+  "charla310_pr": [
+   "presentador",
+   "¡Un chocolate derretido inventó el microondas! Yo solo he inventado excusas."
+  ],
+  "charla310_co": [
+   "copresentadora",
+   "Esas ya estaban inventadas, MAX. Atentos: ¡vienen fotos misteriosas!"
+  ],
+  "charla315_pr": [
+   "presentador",
+   "¡Paddington viene del Perú! Yo vengo de una fábrica, pero con mucho cariño."
+  ],
+  "charla315_co": [
+   "copresentadora",
+   "Qué orgullo peruano, MAX. Familia, revisen el ranking del celular."
+  ],
+  "charla320_pr": [
+   "presentador",
+   "¡El bufeo es rosado y el otorongo es un jaguar! Qué selva tan animada."
+  ],
+  "charla320_co": [
+   "copresentadora",
+   "Y ninguno usa celular, MAX. Atentos: ¡viene verdadero o falso!"
+  ],
+  "charla325_pr": [
+   "presentador",
+   "¡Los peces dorados recuerdan por meses! Yo olvido dónde dejé mi cargador cada hora."
+  ],
+  "charla325_co": [
+   "copresentadora",
+   "Eso no es memoria, MAX, es despiste. Sigan sumando, familia."
+  ],
+  "charla330_pr": [
+   "presentador",
+   "¡Veintisiete estrellas en la bandera de Brasil! Yo cuento hasta cien y me enredo."
+  ],
+  "charla330_co": [
+   "copresentadora",
+   "Cuenta con los dedos, MAX. Ah, no tienes. Familia, ¿cómo va el ranking?"
+  ],
+  "charla335_pr": [
+   "presentador",
+   "¡La luz del Sol tarda ocho minutos en llegar! Yo tardo ocho minutos en elegir un sombrero."
+  ],
+  "charla335_co": [
+   "copresentadora",
+   "Prepárense, familia: viene una ronda relámpago, solo cinco segundos por pregunta."
+  ],
+  "charla340_pr": [
+   "presentador",
+   "¡Cinco preguntas en un abrir y cerrar de ojos! Mis engranajes siguen girando."
+  ],
+  "charla340_co": [
+   "copresentadora",
+   "Qué rápidos, familia. Respiren, que seguimos con preguntas normales."
+  ],
+  "charla345_pr": [
+   "presentador",
+   "¡El caviar sale del esturión! Yo creía que venía de una latita misteriosa."
+  ],
+  "charla345_co": [
+   "copresentadora",
+   "Viene de una latita, MAX, pero con un pez adentro. Familia, ¿ya vieron el ranking?"
+  ],
+  "charla350_pr": [
+   "presentador",
+   "¡El quokka sonríe siempre y el kakapo es un loro gordito! Mis tipos de amigos."
+  ],
+  "charla350_co": [
+   "copresentadora",
+   "Seguro les caes bien, MAX. Sigan jugando, familia."
+  ],
+  "charla355_pr": [
+   "presentador",
+   "¡Sofía Mulanovich surfeó hasta ser campeona del mundo! Yo me mareo hasta en la bañera."
+  ],
+  "charla355_co": [
+   "copresentadora",
+   "Con tanta agua tus circuitos corren peligro, MAX. Atentos: otro verdadero o falso."
+  ],
+  "charla360_pr": [
+   "presentador",
+   "¡Los elefantes no temen a los ratones! Yo sí le temo a un cable pelado."
+  ],
+  "charla360_co": [
+   "copresentadora",
+   "Y haces bien, MAX. Familia, revisen el ranking: ¡ya casi llegamos!"
+  ],
+  "charla365_pr": [
+   "presentador",
+   "¡Louis Braille inventó su sistema a los quince años! Yo a esa edad ni existía."
+  ],
+  "charla365_co": [
+   "copresentadora",
+   "Ni ahora del todo, MAX. Familia, ¡faltan solo cinco preguntas!"
   ],
   "pr_cierre": [
    "presentador",
